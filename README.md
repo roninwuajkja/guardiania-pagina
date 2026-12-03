@@ -19,7 +19,7 @@ Abre <http://127.0.0.1:4173/> y <http://127.0.0.1:4173/legal.html>. Es la misma 
 
 | Ruta | Qué contiene |
 |---|---|
-| `index.html` | Home: ticker, nav, menú `<dialog>`, hero-collage, declaración, secuencia de 4 escenas ilustradas, señales, promos, privacidad, descarga y FAQ. |
+| `index.html` | Home: ticker, nav, menú `<dialog>`, hero-collage, declaración, secuencia de 4 fichas de producto, señales, promos, privacidad, descarga y FAQ. |
 | `legal.html` | Privacidad y términos, con enlaces desde el footer de la home. |
 | `styles/tokens.css` | Variables de color, tipografía, espaciado, tiempos y `@font-face`. |
 | `styles/base.css` | Reset, tipografía base, botones, foco, utilidades y grano. |

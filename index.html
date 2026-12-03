@@ -314,8 +314,38 @@
 
         <div class="sequence__frames">
           <article class="sequence__frame is-active" data-frame="0">
-            <div class="sequence__art">
-              <img src="assets/art/panel.svg" alt="Ilustración del panel del tutor" width="1600" height="1200" loading="lazy" decoding="async">
+            <div class="sequence__art" aria-hidden="true">
+              <div class="fic">
+                <header class="fic__head">
+                  <span class="fic__num">01</span>
+                  <span class="fic__kicker">PANEL DEL TUTOR</span>
+                  <span class="fic__glyph symbol-mask"></span>
+                </header>
+                <div class="fic__body fic-panel">
+                  <div class="fic-panel__main">
+                    <div class="fic-panel__today">
+                      <span class="fic-label">HOY</span>
+                      <strong class="fic-metric"><span>2</span> <span class="fic-metric__unit">h</span> <span>14</span> <span class="fic-metric__unit">min</span></strong>
+                      <span class="fic-note">de uso acompañado</span>
+                    </div>
+                    <dl class="fic-stats">
+                      <div class="fic-stat"><dt>SEÑALES</dt><dd>4</dd></div>
+                      <div class="fic-stat"><dt>EQUIPOS</dt><dd>2</dd></div>
+                      <div class="fic-stat"><dt>TEXTO ENVIADO</dt><dd>0</dd></div>
+                    </dl>
+                  </div>
+                  <div class="fic-bars">
+                    <span style="--h: 36%"></span>
+                    <span style="--h: 52%"></span>
+                    <span style="--h: 44%"></span>
+                    <span style="--h: 68%"></span>
+                    <span style="--h: 58%"></span>
+                    <span style="--h: 88%"></span>
+                    <span style="--h: 72%"></span>
+                  </div>
+                </div>
+                <footer class="fic__foot">IA GUARDIAN · SINTÉTICO</footer>
+              </div>
             </div>
             <div class="sequence__foot">
               <p class="eyebrow">Resumen</p>
@@ -325,8 +355,28 @@
           </article>
 
           <article class="sequence__frame" data-frame="1">
-            <div class="sequence__art">
-              <img src="assets/art/alerts.svg" alt="Ilustración de una alerta explicada" width="1600" height="1200" loading="lazy" decoding="async">
+            <div class="sequence__art" aria-hidden="true">
+              <div class="fic fic--alert">
+                <header class="fic__head">
+                  <span class="fic__num">02</span>
+                  <span class="fic__kicker">ALERTA</span>
+                  <span class="fic__glyph symbol-mask"></span>
+                </header>
+                <div class="fic__body fic-alert">
+                  <span class="fic-chip">SEVERIDAD MEDIA</span>
+                  <strong class="fic-alert__rule">NOCTURNO</strong>
+                  <ul class="fic-evidence">
+                    <li>23:40</li>
+                    <li>3 noches</li>
+                    <li>sin texto</li>
+                  </ul>
+                  <div class="fic-next">
+                    <span class="fic-label">Siguiente paso</span>
+                    <span class="fic-next__value">Conversar hoy</span>
+                  </div>
+                </div>
+                <footer class="fic__foot">REGLA 07 · EXPLICABLE</footer>
+              </div>
             </div>
             <div class="sequence__foot">
               <p class="eyebrow">Alertas</p>
@@ -336,8 +386,87 @@
           </article>
 
           <article class="sequence__frame" data-frame="2">
-            <div class="sequence__art">
-              <img src="assets/art/pairing.svg" alt="Ilustración de la vinculación entre tutor y menor" width="1600" height="1200" loading="lazy" decoding="async">
+            <div class="sequence__art" aria-hidden="true">
+              <div class="fic">
+                <header class="fic__head">
+                  <span class="fic__num">03</span>
+                  <span class="fic__kicker">VÍNCULO</span>
+                  <span class="fic__glyph symbol-mask"></span>
+                </header>
+                <div class="fic__body fic-pair">
+                  <div class="fic-pair__people">
+                    <div class="fic-tile">
+                      <span class="fic-label">TUTOR</span>
+                      <span class="fic-check">
+                        <svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 6.4 4.8 9 10 3.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        <span>Tutela declarada</span>
+                      </span>
+                    </div>
+                    <span class="fic-pair__link" aria-hidden="true"></span>
+                    <div class="fic-tile">
+                      <span class="fic-label">MENOR</span>
+                      <span class="fic-check">
+                        <svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 6.4 4.8 9 10 3.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        <span>Asentimiento otorgado</span>
+                      </span>
+                    </div>
+                  </div>
+                  <div class="fic-code">
+                    <div class="fic-qr">
+                      <svg viewBox="0 0 96 96" aria-hidden="true" focusable="false">
+                        <g fill="currentColor">
+                          <path fill-rule="evenodd" d="M4 4h24v24H4V4Zm5 5v14h14V9H9Z"/>
+                          <path fill-rule="evenodd" d="M68 4h24v24H68V4Zm5 5v14h14V9H73Z"/>
+                          <path fill-rule="evenodd" d="M4 68h24v24H4V68Zm5 5v14h14V73H9Z"/>
+                          <rect x="12" y="12" width="8" height="8"/>
+                          <rect x="76" y="12" width="8" height="8"/>
+                          <rect x="12" y="76" width="8" height="8"/>
+                          <rect x="36" y="8" width="6" height="6" rx="1"/>
+                          <rect x="46" y="8" width="6" height="6" rx="1"/>
+                          <rect x="56" y="8" width="6" height="6" rx="1"/>
+                          <rect x="36" y="18" width="6" height="6" rx="1"/>
+                          <rect x="50" y="18" width="6" height="6" rx="1"/>
+                          <rect x="60" y="18" width="6" height="6" rx="1"/>
+                          <rect x="40" y="28" width="6" height="6" rx="1"/>
+                          <rect x="52" y="28" width="6" height="6" rx="1"/>
+                          <rect x="62" y="28" width="6" height="6" rx="1"/>
+                          <rect x="34" y="38" width="6" height="6" rx="1"/>
+                          <rect x="44" y="38" width="6" height="6" rx="1"/>
+                          <rect x="58" y="38" width="6" height="6" rx="1"/>
+                          <rect x="72" y="38" width="6" height="6" rx="1"/>
+                          <rect x="84" y="38" width="6" height="6" rx="1"/>
+                          <rect x="38" y="48" width="6" height="6" rx="1"/>
+                          <rect x="50" y="48" width="6" height="6" rx="1"/>
+                          <rect x="62" y="48" width="6" height="6" rx="1"/>
+                          <rect x="78" y="48" width="6" height="6" rx="1"/>
+                          <rect x="34" y="58" width="6" height="6" rx="1"/>
+                          <rect x="48" y="58" width="6" height="6" rx="1"/>
+                          <rect x="58" y="58" width="6" height="6" rx="1"/>
+                          <rect x="72" y="58" width="6" height="6" rx="1"/>
+                          <rect x="82" y="58" width="6" height="6" rx="1"/>
+                          <rect x="34" y="72" width="6" height="6" rx="1"/>
+                          <rect x="44" y="72" width="6" height="6" rx="1"/>
+                          <rect x="56" y="72" width="6" height="6" rx="1"/>
+                          <rect x="68" y="72" width="6" height="6" rx="1"/>
+                          <rect x="80" y="72" width="6" height="6" rx="1"/>
+                          <rect x="36" y="82" width="6" height="6" rx="1"/>
+                          <rect x="50" y="82" width="6" height="6" rx="1"/>
+                          <rect x="62" y="82" width="6" height="6" rx="1"/>
+                          <rect x="74" y="82" width="6" height="6" rx="1"/>
+                          <rect x="86" y="82" width="6" height="6" rx="1"/>
+                        </g>
+                      </svg>
+                    </div>
+                    <span class="fic-label">CÓDIGO</span>
+                    <strong class="fic-code__value">482 190</strong>
+                  </div>
+                  <div class="fic-pair__status">
+                    <span class="fic-pair__state"><span class="fic-pair__dot"></span>Vínculo activo</span>
+                    <span class="fic-pair__revocable">Revocable</span>
+                  </div>
+                </div>
+                <footer class="fic__foot">DOS VOLUNTADES</footer>
+              </div>
             </div>
             <div class="sequence__foot">
               <p class="eyebrow">Vinculación</p>
@@ -347,8 +476,44 @@
           </article>
 
           <article class="sequence__frame" data-frame="3">
-            <div class="sequence__art">
-              <img src="assets/art/agent.svg" alt="Ilustración del agente del menor con permisos" width="1600" height="1200" loading="lazy" decoding="async">
+            <div class="sequence__art" aria-hidden="true">
+              <div class="fic">
+                <header class="fic__head">
+                  <span class="fic__num">04</span>
+                  <span class="fic__kicker">AGENTE DEL MENOR</span>
+                  <span class="fic__glyph symbol-mask"></span>
+                </header>
+                <div class="fic__body fic-agent">
+                  <div class="fic-perms">
+                    <div class="fic-perm">
+                      <span class="fic-perm__name">Notificaciones</span>
+                      <span class="fic-perm__control">
+                        <span class="fic-toggle is-on"></span>
+                        <span class="fic-state">ON</span>
+                      </span>
+                    </div>
+                    <div class="fic-perm">
+                      <span class="fic-perm__name">Uso de pantalla</span>
+                      <span class="fic-perm__control">
+                        <span class="fic-toggle is-on"></span>
+                        <span class="fic-state">ON</span>
+                      </span>
+                    </div>
+                    <div class="fic-perm">
+                      <span class="fic-perm__name">Micrófono</span>
+                      <span class="fic-perm__control">
+                        <span class="fic-toggle"></span>
+                        <span class="fic-state">OFF</span>
+                      </span>
+                    </div>
+                  </div>
+                  <div class="fic-agent__foot">
+                    <p class="fic-sync"><span class="fic-label">Última sincronización</span><span class="fic-sync__time">· 20:41</span></p>
+                    <span class="fic-ghost">Desvincular</span>
+                  </div>
+                </div>
+                <footer class="fic__foot">NADA OCULTO</footer>
+              </div>
             </div>
             <div class="sequence__foot">
               <p class="eyebrow">Agente</p>

@@ -735,6 +735,7 @@ html[data-motion="reduce"] .sequence__frames {
   margin-top: 36px;
   padding-inline: 16px;
   gap: 20px;
+  justify-items: center;
 }
 
 html[data-motion="reduce"] .sequence__frame {
@@ -743,7 +744,7 @@ html[data-motion="reduce"] .sequence__frame {
   display: grid;
   width: 100%;
   min-width: 0;
-  max-width: 100%;
+  max-width: 592px;
   padding: 16px;
   gap: 22px;
   border: 1px solid var(--line);
@@ -759,13 +760,7 @@ html[data-motion="reduce"] .sequence__art {
   right: auto;
   width: 100%;
   max-height: none;
-  aspect-ratio: 4 / 3;
   transform: none;
-}
-
-html[data-motion="reduce"] .sequence__art img {
-  width: 100%;
-  height: 100%;
 }
 
 html[data-motion="reduce"] .statement__steps {
@@ -932,6 +927,7 @@ html[data-motion="reduce"] .ticker__copy > span:nth-child(n + 4) {
     margin-top: 36px;
     padding-inline: 16px;
     gap: 20px;
+    justify-items: center;
   }
 
   .sequence__frame {
@@ -940,7 +936,7 @@ html[data-motion="reduce"] .ticker__copy > span:nth-child(n + 4) {
     display: grid;
     width: 100%;
     min-width: 0;
-    max-width: 100%;
+    max-width: 592px;
     padding: 16px;
     gap: 22px;
     border: 1px solid var(--line);
@@ -956,13 +952,7 @@ html[data-motion="reduce"] .ticker__copy > span:nth-child(n + 4) {
     left: auto;
     width: 100%;
     max-height: none;
-    aspect-ratio: 4 / 3;
     transform: none;
-  }
-
-  .sequence__art img {
-    width: 100%;
-    height: 100%;
   }
 
   .sequence__foot {
@@ -1104,6 +1094,7 @@ html.js-fallback .faq__trigger {
     margin-top: 36px;
     padding-inline: 16px;
     gap: 20px;
+    justify-items: center;
   }
 
   .sequence__frame {
@@ -1112,7 +1103,7 @@ html.js-fallback .faq__trigger {
     display: grid;
     width: 100%;
     min-width: 0;
-    max-width: 100%;
+    max-width: 592px;
     padding: 16px;
     gap: 22px;
     border: 1px solid var(--line);
@@ -1129,13 +1120,7 @@ html.js-fallback .faq__trigger {
     left: auto;
     width: 100%;
     max-height: none;
-    aspect-ratio: 4 / 3;
     transform: none;
-  }
-
-  .sequence__art img {
-    width: 100%;
-    height: 100%;
   }
 
   .sequence__foot {

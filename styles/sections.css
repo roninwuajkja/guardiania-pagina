@@ -1263,19 +1263,7 @@ html.is-loading .loader {
   width: var(--seq-art-w);
   max-height: min(420px, var(--seq-art-space));
   aspect-ratio: 4 / 3;
-  overflow: hidden;
-  border: 1px solid var(--line-strong);
-  border-radius: 18px;
-  background: var(--pine-900);
-  box-shadow: var(--shadow-card);
-}
-
-.sequence__art img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 50% 50%;
+  container-type: inline-size;
 }
 
 .sequence__foot {
@@ -1342,6 +1330,536 @@ html.is-loading .loader {
   font-size: 9.5px;
   letter-spacing: 0.18em;
   color: var(--muted);
+}
+
+/* --------------------------------------------------------------------------
+   Fichas de la guardia (sequence)
+   -------------------------------------------------------------------------- */
+
+.fic {
+  position: relative;
+  display: grid;
+  width: 100%;
+  height: 100%;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  overflow: hidden;
+  border: 1px solid var(--card-line);
+  border-radius: 20px;
+  background: var(--card-bg);
+  color: var(--ink);
+  box-shadow: var(--card-shadow);
+  font-family: var(--font-ui);
+  font-size: clamp(9px, 2cqi, 12px);
+  line-height: 1.35;
+}
+
+.fic__head {
+  display: flex;
+  align-items: center;
+  gap: 2.4cqi;
+  padding: 3.6cqi 5.4cqi 3.2cqi;
+  border-bottom: 1px solid var(--card-line);
+}
+
+.fic__num {
+  font-family: var(--font-mono);
+  font-size: clamp(8px, 1.7cqi, 10.5px);
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.fic__num::after {
+  content: "·";
+  margin-left: 2.2cqi;
+  color: var(--pine-600);
+  opacity: 0.55;
+}
+
+.fic__kicker {
+  font-family: var(--font-mono);
+  font-size: clamp(7.5px, 1.75cqi, 10.5px);
+  font-weight: 500;
+  letter-spacing: 0.17em;
+  color: var(--pine-700);
+}
+
+.fic__glyph {
+  width: clamp(12px, 3.4cqi, 19px);
+  height: clamp(12px, 3.4cqi, 19px);
+  margin-left: auto;
+  flex: 0 0 auto;
+  color: var(--pine-700);
+}
+
+.fic__body {
+  min-height: 0;
+  padding: 4.4cqi 5.4cqi 4.2cqi;
+}
+
+.fic__foot {
+  padding: 3cqi 5.4cqi;
+  border-top: 1px solid var(--card-line);
+  font-family: var(--font-mono);
+  font-size: clamp(7px, 1.5cqi, 9.5px);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  color: var(--ink-2);
+}
+
+.fic-label {
+  font-family: var(--font-mono);
+  font-size: clamp(7px, 1.6cqi, 9.5px);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--pine-700);
+}
+
+/* 01 — Panel del tutor */
+
+.fic-panel {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 3.4cqi;
+}
+
+.fic-panel__main {
+  display: grid;
+  min-height: 0;
+  grid-template-columns: 1.06fr 0.94fr;
+  gap: 4.2cqi;
+}
+
+.fic-panel__today {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.8cqi;
+}
+
+.fic-metric {
+  display: flex;
+  align-items: baseline;
+  gap: 0.7cqi;
+  font-family: var(--font-display);
+  font-size: clamp(24px, 7.2cqi, 42px);
+  font-weight: 650;
+  font-variation-settings: "wdth" 86, "wght" 650;
+  font-stretch: 86%;
+  line-height: 0.92;
+  letter-spacing: -0.035em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+.fic-metric__unit {
+  font-size: 0.46em;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--ink-2);
+}
+
+.fic-note {
+  font-size: clamp(8.5px, 1.9cqi, 11.5px);
+  line-height: 1.35;
+  color: var(--ink-2);
+}
+
+.fic-stats {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0;
+}
+
+.fic-stat {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2cqi;
+  padding: 2.2cqi 0;
+  border-bottom: 1px solid var(--card-line);
+}
+
+.fic-stat:first-child {
+  border-top: 1px solid var(--card-line);
+}
+
+.fic-stat dt {
+  font-family: var(--font-mono);
+  font-size: clamp(7px, 1.5cqi, 9px);
+  letter-spacing: 0.1em;
+  color: var(--ink-2);
+}
+
+.fic-stat dd {
+  margin: 0;
+  font-size: clamp(12px, 2.8cqi, 17px);
+  font-weight: 600;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+.fic-bars {
+  display: grid;
+  height: clamp(22px, 8cqi, 42px);
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  align-items: end;
+  gap: 1.2cqi;
+  padding-top: 2cqi;
+  border-bottom: 1px solid var(--card-line-strong);
+}
+
+.fic-bars span {
+  display: block;
+  height: var(--h, 50%);
+  border-radius: 2px 2px 0 0;
+  background: var(--sage-500);
+}
+
+/* 02 — Alerta */
+
+.fic--alert::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: clamp(4px, 1.2cqi, 7px);
+  background: var(--amber);
+}
+
+.fic-alert {
+  display: flex;
+  flex-direction: column;
+}
+
+.fic-chip {
+  display: inline-flex;
+  width: max-content;
+  align-items: center;
+  gap: 1.6cqi;
+  padding: 1.2cqi 2.6cqi;
+  border: 1px solid color-mix(in srgb, var(--amber) 50%, transparent);
+  border-radius: var(--r-pill);
+  font-family: var(--font-mono);
+  font-size: clamp(7px, 1.5cqi, 9.5px);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  color: var(--amber);
+}
+
+.fic-chip::before {
+  content: "";
+  width: 0.9cqi;
+  height: 0.9cqi;
+  border-radius: 50%;
+  background: var(--amber);
+}
+
+.fic-alert__rule {
+  display: block;
+  margin-top: 3.4cqi;
+  font-family: var(--font-display);
+  font-size: clamp(30px, 9cqi, 52px);
+  font-weight: 700;
+  font-variation-settings: "wdth" 82, "wght" 700;
+  font-stretch: 82%;
+  line-height: 0.88;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.fic-evidence {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 2.6cqi;
+  font-family: var(--font-mono);
+  font-size: clamp(7.5px, 1.7cqi, 10px);
+  letter-spacing: 0.06em;
+  color: var(--ink-2);
+}
+
+.fic-evidence li + li::before {
+  content: "·";
+  margin: 0 2.4cqi;
+  color: var(--pine-700);
+}
+
+.fic-next {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 3cqi;
+  margin-top: auto;
+  padding-top: 3.2cqi;
+  border-top: 1px solid var(--card-line);
+}
+
+.fic-next .fic-label {
+  text-transform: none;
+  letter-spacing: 0.08em;
+}
+
+.fic-next__value {
+  font-size: clamp(11px, 2.8cqi, 17px);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* 03 — Vínculo */
+
+.fic-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1.22fr) minmax(0, 0.78fr);
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 2.8cqi 4.2cqi;
+}
+
+.fic-pair__people {
+  display: flex;
+  min-height: 0;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.fic-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8cqi;
+  padding: 2.8cqi 3cqi;
+  border: 1px solid var(--card-line);
+  border-radius: clamp(8px, 2.2cqi, 12px);
+  background: color-mix(in srgb, var(--paper) 58%, var(--card-bg));
+}
+
+.fic-check {
+  display: flex;
+  align-items: center;
+  gap: 1.6cqi;
+  font-size: clamp(8.5px, 2cqi, 11.5px);
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+.fic-check svg {
+  width: clamp(9px, 2.2cqi, 13px);
+  height: auto;
+  flex: 0 0 auto;
+  color: var(--pine-600);
+}
+
+.fic-pair__link {
+  display: block;
+  width: 1px;
+  height: clamp(14px, 3.6cqi, 22px);
+  margin: 1.2cqi auto;
+  border-left: 1px dotted var(--card-line-strong);
+}
+
+.fic-code {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.4cqi;
+  padding-left: 4cqi;
+  border-left: 1px solid var(--card-line);
+}
+
+.fic-qr {
+  width: clamp(44px, 15cqi, 88px);
+  aspect-ratio: 1;
+  padding: clamp(4px, 1.1cqi, 7px);
+  border: 1px solid var(--card-line);
+  border-radius: clamp(6px, 1.8cqi, 10px);
+  background: var(--paper);
+  color: var(--pine-700);
+}
+
+.fic-qr svg {
+  width: 100%;
+  height: 100%;
+}
+
+.fic-code .fic-label {
+  font-size: clamp(6.5px, 1.4cqi, 8.5px);
+  letter-spacing: 0.14em;
+}
+
+.fic-code__value {
+  font-family: var(--font-mono);
+  font-size: clamp(11px, 2.7cqi, 17px);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+.fic-pair__status {
+  display: flex;
+  grid-column: 1 / -1;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3cqi;
+  padding-top: 2.4cqi;
+  border-top: 1px solid var(--card-line);
+  font-family: var(--font-mono);
+  font-size: clamp(8px, 1.55cqi, 9px);
+  line-height: 1.35;
+  letter-spacing: 0.08em;
+  color: var(--ink-2);
+}
+
+.fic-pair__state {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.4cqi;
+}
+
+.fic-pair__dot {
+  width: clamp(4px, 1.2cqi, 6px);
+  height: clamp(4px, 1.2cqi, 6px);
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--sage-500);
+}
+
+.fic-pair__revocable {
+  color: var(--pine-600);
+}
+
+/* 04 — Agente del menor */
+
+.fic-agent {
+  display: flex;
+  flex-direction: column;
+}
+
+.fic-perms {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.fic-perm {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3cqi;
+  padding: 2.5cqi 0;
+  border-bottom: 1px solid var(--card-line);
+}
+
+.fic-perm:first-child {
+  border-top: 1px solid var(--card-line);
+}
+
+.fic-perm__name {
+  font-size: clamp(9px, 2.1cqi, 12.5px);
+  color: var(--ink);
+}
+
+.fic-perm__control {
+  display: flex;
+  align-items: center;
+  gap: 1.8cqi;
+}
+
+.fic-toggle {
+  position: relative;
+  display: block;
+  width: clamp(22px, 6.4cqi, 36px);
+  height: clamp(12px, 3.4cqi, 19px);
+  border: 1px solid var(--card-line-strong);
+  border-radius: var(--r-pill);
+  background: transparent;
+}
+
+.fic-toggle::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 2px;
+  height: calc(100% - 4px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--pine-600);
+  transform: translateY(-50%);
+}
+
+.fic-toggle.is-on {
+  border-color: var(--pine-600);
+  background: var(--pine-600);
+}
+
+.fic-toggle.is-on::after {
+  right: 2px;
+  left: auto;
+  background: var(--card-bg);
+}
+
+.fic-state {
+  min-width: 2.4em;
+  font-family: var(--font-mono);
+  font-size: clamp(6.5px, 1.4cqi, 9px);
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  color: var(--ink-2);
+}
+
+.fic-toggle.is-on + .fic-state {
+  color: var(--pine-700);
+}
+
+.fic-agent__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3cqi;
+  margin-top: auto;
+  padding-top: 3.2cqi;
+  border-top: 1px solid var(--card-line);
+}
+
+.fic-sync {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4cqi 1.2cqi;
+  font-family: var(--font-mono);
+  font-size: clamp(6.5px, 1.45cqi, 8.5px);
+  letter-spacing: 0.04em;
+  color: var(--ink-2);
+}
+
+.fic-sync .fic-label {
+  font-size: inherit;
+  letter-spacing: inherit;
+  text-transform: none;
+  color: var(--ink-2);
+}
+
+.fic-sync__time {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+.fic-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.4cqi 2.8cqi;
+  border: 1px solid var(--card-line-strong);
+  border-radius: var(--r-pill);
+  font-size: clamp(7.5px, 1.7cqi, 10px);
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--pine-700);
 }
 
 /* --------------------------------------------------------------------------
@@ -2490,6 +3008,14 @@ html.is-loading .loader {
    -------------------------------------------------------------------------- */
 
 @media (min-width: 640px) and (max-width: 1023px) {
+  .sequence__frame {
+    --seq-art-w: min(
+      46vw,
+      calc(var(--seq-art-space) * 1.3333),
+      calc(100vw - (var(--edge) * 2) - 40vw - 28px)
+    );
+  }
+
   .sequence__foot {
     max-width: 40vw;
   }
@@ -2907,7 +3433,7 @@ html.is-loading .loader {
     display: grid;
     width: 100%;
     min-width: 0;
-    max-width: 100%;
+    max-width: 720px;
     padding: 16px;
     gap: 22px;
     border: 1px solid var(--line);
@@ -2922,12 +3448,7 @@ html.is-loading .loader {
     right: auto;
     width: 100%;
     max-height: none;
-    aspect-ratio: 4 / 3;
-  }
-
-  .sequence__art img {
-    width: 100%;
-    height: 100%;
+    aspect-ratio: 4 / 4.4;
   }
 
   .sequence__foot {

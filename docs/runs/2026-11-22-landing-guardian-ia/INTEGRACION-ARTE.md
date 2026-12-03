@@ -110,3 +110,8 @@ Mantén el póster 16:9, pero cambia la rejilla interior de 12×8 a **12×6** pa
 - Collage: 8 tiles, sin teléfonos estirados, lockup/placas sin solape, 1440/2560.
 - Fondo: la ambient carga, no introduce overflow ni tapa el contenido; el contraste del texto se mantiene.
 - Axe 0, sin consola, sin requests fallidos.
+
+
+## 7. IteraciÃ³n 2026-12-03 â€” secuencia de fichas
+
+La secuencia `#producto` dejÃ³ de usar las cuatro ilustraciones (`panel`, `alerts`, `pairing`, `agent`) y ahora usa cuatro fichas de producto en HTML/CSS, sobre papel verde niebla. Los seis SVG de `assets/art/` siguen en el hero y las promos. El pin, el crossfade, el contador/riel, los pies y el rÃ³tulo DEMO se mantienen; las fichas son decorativas (`aria-hidden`) y el pie es el contenido accesible.

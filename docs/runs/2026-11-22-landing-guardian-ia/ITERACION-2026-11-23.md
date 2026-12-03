@@ -188,3 +188,40 @@ El usuario pidió cambiar el papel cálido por un verde niebla frío y más amab
 - Movimiento reducido y sin JS: cards en `#E6EFE9` y texto legible; sin overflow.
 - `html-validate` 11.21.1 exit 0; `css-tree` 4/4; `node --check scripts/main.js` exit 0.
 - Evidencia: `capturas/verde-niebla/` (`reporte.json` y `RESUMEN.md` incluidos).
+
+## Iteración: cuatro fichas de la guardia
+
+El usuario pidió reemplazar los cuatro SVG abstractos de «Así se ve la guardia» por otro contenido visual. Se mantuvieron el pin, el crossfade, el contador/riel, los cuatro pies y `DEMO · DATOS SINTÉTICOS`; solo cambió el arte de los frames.
+
+### Concepto
+
+Cuatro fichas de producto en HTML/CSS, como hojas de papel verde niebla sobre el escenario pine. Cabecera numerada (`01`–`04`), cuerpo editorial y pie; sin chrome de navegador/teléfono, sin nombres, sin datos reales y sin estados de desarrollo. El escenario es `aria-hidden`; el pie sigue siendo el contenido accesible.
+
+| # | Ficha | Contenido |
+|---|---|---|
+| 01 | Panel del tutor | `HOY`, `2 h 14 min`, `de uso acompañado`; `SEÑALES 4`, `EQUIPOS 2`, `TEXTO ENVIADO 0`; sparkline de 7 barras sage. |
+| 02 | Alerta | Franja ámbar, `SEVERIDAD MEDIA`, `NOCTURNO`, `23:40 · 3 noches · sin texto`; `Siguiente paso` / `Conversar hoy`. |
+| 03 | Vínculo | Tiles `TUTOR` / `MENOR` con checks, conector punteado, QR decorativo, `482 190` y fila `Vínculo activo` / `Revocable`. |
+| 04 | Agente del menor | Toggles `Notificaciones` ON, `Uso de pantalla` ON, `Micrófono` OFF; `Última sincronización · 20:41`; pill `Desvincular`. |
+
+### Medidas
+
+- 1440/2560: escenario 560×420; 1366/1024: 442,6×332; 768: 340,6×255,5; 390: 324×356,4 (4:4.4).
+- Ficha interior: 558×418; 441×330; 339×253; 322×354. Cuerpo: 314 / 247 / 186 / 290 px.
+- 0 desborde de contenido (`scrollHeight = clientHeight`), 0 hijos fuera de la ficha, 0 solape arte↔pie, título↔arte y cabecera↔arte en los seis viewports.
+- Contador y riel sincronizados 01–04 en escritorio; ocultos en móvil y reduced como antes.
+- Contraste: ink 14,37; ink-2 8,12; pine-700 8,54; pine-600 6,24; amber 4,60; sage-500 3,14 (barras); card/pine 15,17.
+- axe-core 4.14.1 (reglas por defecto): 0 en home y legal a 1440 y 390.
+- Reduced y sin JS: cuatro fichas apiladas, `opacity: 1`, sin recortes; frames limitados a 592 px y centrados para conservar la proporción de la hoja.
+- `html-validate` 11.21.1 exit 0; `css-tree` 3.2.1 4/4; `node --check scripts/main.js` exit 0.
+
+### Concesiones
+
+- En 640–1023 el ancho del escenario se limita para dejar 28 px entre la ficha y el pie; a 768 mide 340,6 px. Sin el límite, el pie de 307 px se metía bajo el papel.
+- A 1024/1366 el ancho es 442,6 px, no 460: la altura disponible (332 px) y el 4:3 lo fijan. La ficha no se recorta.
+- El aire de la ficha 02 entre la evidencia y `Siguiente paso` es deliberado: el siguiente paso queda anclado al pie del cuerpo.
+
+Evidencia: `capturas/fichas/` (`reporte.json`, `RESUMEN.md` y capturas por viewport, reduced y sin JS).
+
+
+La ficha 03 cierra el cuerpo con una fila de estado `Vínculo activo` / `Revocable` sobre el pie; a 1440 mide 497,5 × 26,2 px, a 768 301,8 × 20 px y a 390 287 × 19,6 px, sin desbordes.

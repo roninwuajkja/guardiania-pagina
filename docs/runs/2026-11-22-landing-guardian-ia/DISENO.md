@@ -536,3 +536,8 @@ El pine sigue siendo el lienzo; las secciones de contenido ganan islas de papel 
 - Hero, declaración y secuencia permanecen oscuros: son el bloque cinematográfico.
 
 Reglas: ink/ink-2/pine-600/pine-700 sobre `--card-bg`; sage-500 no se usa para texto pequeño; el foco visible en papel es pine-700.
+
+
+## 1.8 Secuencia de fichas (2026-12-03)
+
+La secciÃ³n `#producto` ya no usa las cuatro ilustraciones SVG abstractas. Cada frame es una **ficha de producto en HTML/CSS** sobre el escenario pine: papel verde niebla, cabecera numerada, cuerpo editorial y pie. Cuatro composiciones: panel del tutor, alerta explicada, vÃ­nculo con asentimiento y agente del menor. No son capturas ni chrome de app; el escenario es `aria-hidden` y el pie de la secciÃ³n sigue siendo el contenido accesible. Los seis SVG de `assets/art/` se usan en el hero y las promos.
