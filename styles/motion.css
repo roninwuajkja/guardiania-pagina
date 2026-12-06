@@ -63,7 +63,7 @@
   }
 }
 
-@keyframes hero-meta-in {
+@keyframes hero-intro-in {
   from {
     opacity: 0;
     transform: translateY(20px);
@@ -157,8 +157,8 @@
     animation: hero-lockup-in 400ms var(--ease-out) both;
   }
 
-  html[data-motion="auto"].is-ready .hero__meta {
-    animation: hero-meta-in 900ms var(--ease-out) 850ms backwards;
+  html[data-motion="auto"].is-ready .hero__intro {
+    animation: hero-intro-in 560ms var(--ease-out) backwards;
   }
 
   html[data-motion="auto"] .hero__ring--outer {
@@ -207,10 +207,6 @@
       opacity: calc(1 - (var(--hp, 0) * 1.15));
     }
 
-    html[data-motion="auto"] .hero__meta {
-      transform: translateY(calc(var(--hp, 0) * -30px));
-      opacity: calc(1 - (var(--hp, 0) * 1.35));
-    }
   }
 
   html[data-motion="auto"] .nav__burger span {
@@ -646,7 +642,7 @@ html[data-motion="reduce"] .loader {
 
 html[data-motion="reduce"] .hero__tile,
 html[data-motion="reduce"] .hero__lockup,
-html[data-motion="reduce"] .hero__meta {
+html[data-motion="reduce"] .hero__intro {
   animation: none;
   opacity: 1;
   scale: 1;
@@ -852,7 +848,7 @@ html[data-motion="reduce"] .ticker__copy > span:nth-child(n + 4) {
 
   .hero__tile,
   .hero__lockup,
-  .hero__meta {
+  .hero__intro {
     animation: none;
     opacity: 1;
     scale: 1;
