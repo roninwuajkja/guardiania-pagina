@@ -19,7 +19,7 @@ Abre <http://127.0.0.1:4173/> y <http://127.0.0.1:4173/legal.html>. Es la misma 
 
 | Ruta | Qué contiene |
 |---|---|
-| `index.html` | Home: ticker, nav, menú `<dialog>`, hero-collage, declaración, secuencia de 4 fichas de producto, señales, promos, privacidad, descarga y FAQ. |
+| `index.html` | Portada fotográfica, navegación, cuatro fichas de producto, señales, privacidad, descarga y preguntas frecuentes. |
 | `legal.html` | Privacidad y términos, con enlaces desde el footer de la home. |
 | `styles/tokens.css` | Variables de color, tipografía, espaciado, tiempos y `@font-face`. |
 | `styles/base.css` | Reset, tipografía base, botones, foco, utilidades y grano. |
@@ -67,6 +67,8 @@ El workflow no publica `docs/runs/` ni el README, así que la evidencia interna 
 No hay service worker, redirecciones, variables de entorno ni reescrituras. Mantén juntos `index.html`, `legal.html`, `styles/`, `scripts/` y `assets/`. Los enlaces externos son a GitHub (release, changelog, repositorio, issues), al atlas del proyecto y, cuando el dominio esté habilitado, a los correos de `legal.html`.
 
 ## Assets y fuentes
+
+Las imágenes fotográficas de la familia, el portátil del tutor y el teléfono son escenas ilustrativas generadas con IA. Se sirven desde `assets/art/`. La portada ofrece archivos de 768 y 1536 píxeles de ancho mediante `srcset`.
 
 - **Ilustraciones:** seis escenas SVG (`panel`, `alerts`, `pairing`, `agent`, `signals`, `privacy`) de 1600 × 1200 y `ambient.svg` de 2560 × 1440 para los fondos, dibujadas por código desde `tools/art/build.mjs`. No hay capturas de la app ni imágenes de terceros: cada escena es un diagrama de la guardia sin texto, cuentas ni datos dentro de la imagen. La secuencia las rotula como «DEMO · DATOS SINTÉTICOS».
 - **Marca:** los archivos `b-vinculo-*`, favicons e iconos PWA son marca propia del proyecto.

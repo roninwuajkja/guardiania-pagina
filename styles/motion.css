@@ -155,6 +155,10 @@
     animation: hero-lockup-in 350ms var(--ease-out) 220ms backwards;
   }
 
+  html[data-motion="auto"].is-ready .hero__photo {
+    animation: hero-tile-in 560ms var(--ease-out) backwards;
+  }
+
   html[data-motion="auto"].is-ready .hero__intro > * {
     animation: hero-intro-in 400ms var(--ease-out) backwards;
   }
