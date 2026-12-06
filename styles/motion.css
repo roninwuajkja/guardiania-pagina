@@ -42,13 +42,11 @@
 @keyframes hero-tile-in {
   from {
     opacity: 0;
-    transform: translateY(26px) scale(1.03);
-    clip-path: inset(0 0 100% 0);
+    transform: translateY(12px) scale(0.98);
   }
   to {
     opacity: 1;
     transform: translateY(0) scale(1);
-    clip-path: inset(0);
   }
 }
 
@@ -66,7 +64,7 @@
 @keyframes hero-intro-in {
   from {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(12px);
   }
   to {
     opacity: 1;
@@ -149,16 +147,44 @@
   }
 
   html[data-motion="auto"].is-ready .hero__tile {
-    animation: hero-tile-in 1100ms var(--ease-out) both;
-    animation-delay: calc(var(--i) * 65ms);
+    animation: hero-tile-in 440ms var(--ease-out) backwards;
+    animation-delay: calc(80ms + var(--i) * 36ms);
   }
 
   html[data-motion="auto"].is-ready .hero__lockup {
-    animation: hero-lockup-in 400ms var(--ease-out) both;
+    animation: hero-lockup-in 350ms var(--ease-out) 220ms backwards;
   }
 
-  html[data-motion="auto"].is-ready .hero__intro {
-    animation: hero-intro-in 560ms var(--ease-out) backwards;
+  html[data-motion="auto"].is-ready .hero__intro > * {
+    animation: hero-intro-in 400ms var(--ease-out) backwards;
+  }
+
+  html[data-motion="auto"].is-ready .hero__intro h1 {
+    animation-delay: 45ms;
+  }
+
+  html[data-motion="auto"].is-ready .hero__lead {
+    animation-delay: 90ms;
+  }
+
+  html[data-motion="auto"].is-ready .hero__actions,
+  html[data-motion="auto"].is-ready .hero__version {
+    animation-delay: 135ms;
+  }
+
+  html[data-motion="auto"] .hero__download svg,
+  html[data-motion="auto"] .hero__explore span {
+    transition: transform 180ms var(--ease-out);
+  }
+
+  html[data-motion="auto"] .hero__actions a:focus-visible :is(svg, span) {
+    transform: translateY(3px);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    html[data-motion="auto"] .hero__actions a:hover :is(svg, span) {
+      transform: translateY(3px);
+    }
   }
 
   html[data-motion="auto"] .hero__ring--outer {
@@ -170,7 +196,7 @@
   }
 
   html[data-motion="auto"] .hero__scroll {
-    animation: scroll-pulse 1800ms var(--ease-in-out) infinite;
+    animation: scroll-pulse 1600ms var(--ease-in-out) 2;
   }
 
   html[data-motion="auto"].is-scrolled .hero__scroll {
