@@ -325,6 +325,54 @@
     });
   });
 
+  /* Acompañar carousel: one card per step, buttons mirror the rail position. */
+  const carouselRail = document.querySelector("#acompanar-rail");
+  const carouselPrev = document.querySelector("[data-carousel-prev]");
+  const carouselNext = document.querySelector("[data-carousel-next]");
+
+  if (carouselRail) {
+    const carouselTrack = carouselRail.querySelector(".scroll-landscape__track");
+    const carouselCards = carouselTrack ? Array.from(carouselTrack.children) : [];
+    const maxScroll = () => Math.max(0, carouselRail.scrollWidth - carouselRail.clientWidth);
+
+    function carouselStep() {
+      if (!carouselCards.length) return carouselRail.clientWidth;
+      const styles = window.getComputedStyle(carouselTrack);
+      const gap = parseFloat(styles.columnGap) || parseFloat(styles.gap) || 0;
+      return carouselCards[0].getBoundingClientRect().width + gap;
+    }
+
+    function syncCarousel() {
+      const max = maxScroll();
+      carouselRail.classList.toggle("is-scrollable", max > 1);
+      if (carouselPrev) carouselPrev.disabled = carouselRail.scrollLeft <= 1;
+      if (carouselNext) carouselNext.disabled = carouselRail.scrollLeft >= max - 1;
+    }
+
+    function moveCarousel(direction) {
+      carouselRail.scrollBy({
+        left: direction * carouselStep(),
+        behavior: motionEnabled() ? "smooth" : "auto"
+      });
+    }
+
+    if (carouselPrev) carouselPrev.addEventListener("click", () => moveCarousel(-1));
+    if (carouselNext) carouselNext.addEventListener("click", () => moveCarousel(1));
+
+    carouselRail.addEventListener("keydown", (event) => {
+      if (event.altKey || event.ctrlKey || event.metaKey) return;
+      if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+      event.preventDefault();
+      moveCarousel(event.key === "ArrowRight" ? 1 : -1);
+    });
+
+    carouselRail.addEventListener("scroll", syncCarousel, { passive: true });
+    window.addEventListener("resize", syncCarousel, { passive: true });
+    window.addEventListener("load", syncCarousel, { once: true });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(syncCarousel);
+    syncCarousel();
+  }
+
   /* Scene progress, counters and promo parallax. */
   const scenes = Array.from(document.querySelectorAll("[data-scene]"));
   const statement = document.querySelector(".statement");

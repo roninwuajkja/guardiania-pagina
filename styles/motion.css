@@ -67,19 +67,9 @@
   to { scale: 1; }
 }
 
-@keyframes media-frame {
-  from { clip-path: inset(0 100% 0 0); }
-  to { clip-path: inset(0); }
-}
-
 @keyframes landscape-depth {
   from { translate: 0 var(--depth); }
   to { translate: 0 calc(-1 * var(--depth)); }
-}
-
-@keyframes landscape-track {
-  from { translate: -14px 0; }
-  to { translate: 14px 0; }
 }
 
 @keyframes landscape-spiral {
@@ -165,17 +155,6 @@
       animation-range: entry 0% cover 55%;
     }
 
-    html[data-motion="auto"] .promo__media {
-      view-timeline-name: --promo-media;
-    }
-
-    html[data-motion="auto"] .promo__media .promo__media-frame {
-      display: block;
-      animation: media-frame linear both;
-      animation-timeline: --promo-media;
-      animation-range: cover 35% cover 72%;
-    }
-
     html[data-motion="auto"] .scroll-landscape {
       view-timeline-name: --landscape;
     }
@@ -206,13 +185,6 @@
         position: sticky;
         top: var(--nav-h);
         min-height: calc(100svh - var(--nav-h));
-      }
-
-      html[data-motion="auto"] .scroll-landscape__track {
-        animation: landscape-track linear both;
-        animation-timeline: --landscape;
-        animation-range: cover 36% cover 62%;
-        perspective: 1000px;
       }
 
       html[data-motion="auto"] .scroll-landscape__track img {
@@ -789,6 +761,14 @@
 
   html[data-motion="auto"] .promo__cta {
     transition: background-color 600ms var(--ease-out), border-color 600ms var(--ease-out), color 600ms var(--ease-out);
+  }
+
+  html[data-motion="auto"] .scroll-landscape__control {
+    transition:
+      background-color var(--t-fast) var(--ease-out),
+      border-color var(--t-fast) var(--ease-out),
+      color var(--t-fast) var(--ease-out),
+      opacity var(--t-fast) var(--ease-out);
   }
 
   html[data-motion="auto"] .promo:hover .promo__cta {

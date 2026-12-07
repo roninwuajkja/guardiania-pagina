@@ -1,0 +1,879 @@
+{
+  "generatedAt": "2026-12-07T22:20:57.907Z",
+  "base": "http://127.0.0.1:4199/",
+  "viewports": {
+    "1440x900": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "overflow": {
+        "docScrollWidth": 1440,
+        "docClientWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "innerWidth": 1440,
+        "overflowX": 0
+      },
+      "promoA": {
+        "rect": {
+          "x": 86.39,
+          "y": 5666.19,
+          "w": 1267.22,
+          "h": 720
+        },
+        "imgCount": 2,
+        "images": [
+          {
+            "src": "assets/art/panel-tutor.jpg",
+            "alt": "Un portátil muestra un ejemplo ilustrativo de actividad.",
+            "naturalWidth": 768,
+            "naturalHeight": 1024,
+            "rect": {
+              "x": 63.16,
+              "y": 5652.34,
+              "w": 744.32,
+              "h": 768
+            },
+            "display": "block",
+            "clipPath": "none",
+            "objectFit": "cover",
+            "zIndex": "auto"
+          },
+          {
+            "src": "assets/art/sobremesa.jpg",
+            "alt": "",
+            "naturalWidth": 900,
+            "naturalHeight": 600,
+            "rect": {
+              "x": 66.51,
+              "y": 5655.71,
+              "w": 737.61,
+              "h": 761.08
+            },
+            "display": "block",
+            "clipPath": "inset(0px 59.4577% 0px 0px)",
+            "objectFit": "cover",
+            "zIndex": "auto"
+          }
+        ],
+        "media": {
+          "rect": {
+            "x": 87.39,
+            "y": 5667.19,
+            "w": 695.86,
+            "h": 718
+          },
+          "background": "rgb(8, 27, 23)",
+          "overflow": "hidden"
+        }
+      },
+      "carousel": {
+        "section": {
+          "x": 0,
+          "y": 7259.78,
+          "w": 1440,
+          "h": 1044
+        },
+        "stage": {
+          "rect": {
+            "x": 0,
+            "y": 7259.78,
+            "w": 1440,
+            "h": 812
+          },
+          "overflow": "clip",
+          "overflowX": "clip"
+        },
+        "rail": {
+          "rect": {
+            "x": 0,
+            "y": 7591.02,
+            "w": 1440,
+            "h": 375.53
+          },
+          "clientWidth": 1440,
+          "scrollWidth": 1440,
+          "scrollLeft": 0,
+          "overflowX": "visible",
+          "scrollSnapType": "none",
+          "scrollPaddingInline": "auto",
+          "scrollbarWidth": "auto",
+          "role": "group",
+          "tabindex": "0",
+          "ariaLabel": "Tres momentos para acompañar"
+        },
+        "track": {
+          "rect": {
+            "x": 72.39,
+            "y": 7595.02,
+            "w": 1267.22,
+            "h": 359.53
+          },
+          "display": "grid",
+          "gridAutoFlow": "row",
+          "gridAutoColumns": "auto",
+          "width": "1267.22px",
+          "gap": "28px",
+          "transform": "none"
+        },
+        "articles": [
+          {
+            "rect": {
+              "x": 72.39,
+              "y": 7595.02,
+              "w": 403.73,
+              "h": 359.53
+            },
+            "snapAlign": "none",
+            "img": {
+              "x": 89.86,
+              "y": 7623,
+              "w": 385.69,
+              "h": 278.68
+            }
+          },
+          {
+            "rect": {
+              "x": 504.13,
+              "y": 7595.02,
+              "w": 403.73,
+              "h": 359.53
+            },
+            "snapAlign": "none",
+            "img": {
+              "x": 521.59,
+              "y": 7623,
+              "w": 385.69,
+              "h": 278.68
+            }
+          },
+          {
+            "rect": {
+              "x": 935.86,
+              "y": 7595.02,
+              "w": 403.75,
+              "h": 359.53
+            },
+            "snapAlign": "none",
+            "img": {
+              "x": 953.33,
+              "y": 7623,
+              "w": 385.71,
+              "h": 278.69
+            }
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    "2048x1080": {
+      "viewport": {
+        "w": 2048,
+        "h": 1080
+      },
+      "overflow": {
+        "docScrollWidth": 2048,
+        "docClientWidth": 2048,
+        "bodyScrollWidth": 2048,
+        "innerWidth": 2048,
+        "overflowX": 0
+      },
+      "promoA": {
+        "rect": {
+          "x": 144,
+          "y": 6635.25,
+          "w": 1760,
+          "h": 720
+        },
+        "imgCount": 2,
+        "images": [
+          {
+            "src": "assets/art/panel-tutor.jpg",
+            "alt": "Un portátil muestra un ejemplo ilustrativo de actividad.",
+            "naturalWidth": 768,
+            "naturalHeight": 1024,
+            "rect": {
+              "x": 111.33,
+              "y": 6621.41,
+              "w": 1034.22,
+              "h": 768
+            },
+            "display": "block",
+            "clipPath": "none",
+            "objectFit": "cover",
+            "zIndex": "auto"
+          },
+          {
+            "src": "assets/art/sobremesa.jpg",
+            "alt": "",
+            "naturalWidth": 900,
+            "naturalHeight": 600,
+            "rect": {
+              "x": 115.99,
+              "y": 6624.77,
+              "w": 1024.9,
+              "h": 761.08
+            },
+            "display": "block",
+            "clipPath": "inset(0px 59.4577% 0px 0px)",
+            "objectFit": "cover",
+            "zIndex": "auto"
+          }
+        ],
+        "media": {
+          "rect": {
+            "x": 145,
+            "y": 6636.25,
+            "w": 966.89,
+            "h": 718
+          },
+          "background": "rgb(8, 27, 23)",
+          "overflow": "hidden"
+        }
+      },
+      "carousel": {
+        "section": {
+          "x": 0,
+          "y": 8235.25,
+          "w": 2048,
+          "h": 1252.8
+        },
+        "stage": {
+          "rect": {
+            "x": 0,
+            "y": 8235.25,
+            "w": 2048,
+            "h": 992
+          },
+          "overflow": "clip",
+          "overflowX": "clip"
+        },
+        "rail": {
+          "rect": {
+            "x": 144,
+            "y": 8643.09,
+            "w": 1760,
+            "h": 422.92
+          },
+          "clientWidth": 1760,
+          "scrollWidth": 1760,
+          "scrollLeft": 0,
+          "overflowX": "visible",
+          "scrollSnapType": "none",
+          "scrollPaddingInline": "auto",
+          "scrollbarWidth": "auto",
+          "role": "group",
+          "tabindex": "0",
+          "ariaLabel": "Tres momentos para acompañar"
+        },
+        "track": {
+          "rect": {
+            "x": 250,
+            "y": 8647.09,
+            "w": 1520,
+            "h": 406.92
+          },
+          "display": "grid",
+          "gridAutoFlow": "row",
+          "gridAutoColumns": "auto",
+          "width": "1520px",
+          "gap": "28px",
+          "transform": "none"
+        },
+        "articles": [
+          {
+            "rect": {
+              "x": 250,
+              "y": 8647.09,
+              "w": 488,
+              "h": 406.92
+            },
+            "snapAlign": "none",
+            "img": {
+              "x": 269.15,
+              "y": 8669.55,
+              "w": 466.59,
+              "h": 337.14
+            }
+          },
+          {
+            "rect": {
+              "x": 766,
+              "y": 8647.09,
+              "w": 488,
+              "h": 406.92
+            },
+            "snapAlign": "none",
+            "img": {
+              "x": 785.15,
+              "y": 8669.55,
+              "w": 466.59,
+              "h": 337.14
+            }
+          },
+          {
+            "rect": {
+              "x": 1282,
+              "y": 8647.09,
+              "w": 488,
+              "h": 406.92
+            },
+            "snapAlign": "none",
+            "img": {
+              "x": 1301.15,
+              "y": 8669.55,
+              "w": 466.59,
+              "h": 337.14
+            }
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    "390x844": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "overflow": {
+        "docScrollWidth": 390,
+        "docClientWidth": 390,
+        "bodyScrollWidth": 390,
+        "innerWidth": 390,
+        "overflowX": 0
+      },
+      "promoA": {
+        "rect": {
+          "x": 20,
+          "y": 4982.08,
+          "w": 350,
+          "h": 737.56
+        },
+        "imgCount": 2,
+        "images": [
+          {
+            "src": "assets/art/panel-tutor.jpg",
+            "alt": "Un portátil muestra un ejemplo ilustrativo de actividad.",
+            "naturalWidth": 768,
+            "naturalHeight": 1024,
+            "rect": {
+              "x": 8.88,
+              "y": 4971.94,
+              "w": 372.23,
+              "h": 342.28
+            },
+            "display": "block",
+            "clipPath": "none",
+            "objectFit": "cover",
+            "zIndex": "auto"
+          },
+          {
+            "src": "assets/art/sobremesa.jpg",
+            "alt": "",
+            "naturalWidth": 900,
+            "naturalHeight": 600,
+            "rect": {
+              "x": 10.56,
+              "y": 4973.48,
+              "w": 368.88,
+              "h": 339.2
+            },
+            "display": "block",
+            "clipPath": "inset(0px 6.257% 0px 0px)",
+            "objectFit": "cover",
+            "zIndex": "auto"
+          }
+        ],
+        "media": {
+          "rect": {
+            "x": 21,
+            "y": 4983.08,
+            "w": 348,
+            "h": 320
+          },
+          "background": "rgb(8, 27, 23)",
+          "overflow": "hidden"
+        }
+      },
+      "carousel": {
+        "section": {
+          "x": 0,
+          "y": 6524.73,
+          "w": 390,
+          "h": 609.66
+        },
+        "stage": {
+          "rect": {
+            "x": 0,
+            "y": 6524.73,
+            "w": 390,
+            "h": 609.66
+          },
+          "overflow": "clip",
+          "overflowX": "clip"
+        },
+        "rail": {
+          "rect": {
+            "x": 0,
+            "y": 6776.47,
+            "w": 390,
+            "h": 298.84
+          },
+          "clientWidth": 390,
+          "scrollWidth": 1022,
+          "scrollLeft": 0,
+          "overflowX": "auto",
+          "scrollSnapType": "x",
+          "scrollPaddingInline": "23.4px",
+          "scrollbarWidth": "auto",
+          "role": "group",
+          "tabindex": "0",
+          "ariaLabel": "Tres momentos para acompañar"
+        },
+        "track": {
+          "rect": {
+            "x": 23.39,
+            "y": 6780.47,
+            "w": 975.39,
+            "h": 282.84
+          },
+          "display": "grid",
+          "gridAutoFlow": "column",
+          "gridAutoColumns": "312px",
+          "width": "975.391px",
+          "gap": "8px",
+          "transform": "none"
+        },
+        "articles": [
+          {
+            "rect": {
+              "x": 23.39,
+              "y": 6780.47,
+              "w": 312,
+              "h": 282.84
+            },
+            "snapAlign": "start",
+            "img": {
+              "x": 24.39,
+              "y": 6781.47,
+              "w": 310,
+              "h": 174.38
+            }
+          },
+          {
+            "rect": {
+              "x": 343.39,
+              "y": 6780.47,
+              "w": 312,
+              "h": 282.84
+            },
+            "snapAlign": "start",
+            "img": {
+              "x": 344.39,
+              "y": 6781.47,
+              "w": 310,
+              "h": 174.38
+            }
+          },
+          {
+            "rect": {
+              "x": 663.39,
+              "y": 6780.47,
+              "w": 312,
+              "h": 282.84
+            },
+            "snapAlign": "start",
+            "img": {
+              "x": 664.39,
+              "y": 6781.47,
+              "w": 310,
+              "h": 174.38
+            }
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    "1024x768": {
+      "viewport": {
+        "w": 1024,
+        "h": 768
+      },
+      "overflow": {
+        "docScrollWidth": 1024,
+        "docClientWidth": 1024,
+        "bodyScrollWidth": 1024,
+        "innerWidth": 1024,
+        "overflowX": 0
+      },
+      "promoA": {
+        "rect": {
+          "x": 61.44,
+          "y": 4656.58,
+          "w": 901.13,
+          "h": 634.88
+        },
+        "imgCount": 2,
+        "images": [
+          {
+            "src": "assets/art/panel-tutor.jpg",
+            "alt": "Un portátil muestra un ejemplo ilustrativo de actividad.",
+            "naturalWidth": 0,
+            "naturalHeight": 0,
+            "rect": {
+              "x": 45.22,
+              "y": 4646.24,
+              "w": 528.95,
+              "h": 676.95
+            },
+            "display": "block",
+            "clipPath": "none",
+            "objectFit": "cover",
+            "zIndex": "auto"
+          },
+          {
+            "src": "assets/art/sobremesa.jpg",
+            "alt": "",
+            "naturalWidth": 0,
+            "naturalHeight": 0,
+            "rect": {
+              "x": 47.6,
+              "y": 4649.19,
+              "w": 524.19,
+              "h": 670.85
+            },
+            "display": "block",
+            "clipPath": "inset(0px 59.4568% 0px 0px)",
+            "objectFit": "cover",
+            "zIndex": "auto"
+          }
+        ],
+        "media": {
+          "rect": {
+            "x": 62.44,
+            "y": 4657.58,
+            "w": 494.52,
+            "h": 632.88
+          },
+          "background": "rgb(8, 27, 23)",
+          "overflow": "hidden"
+        }
+      },
+      "carousel": {
+        "section": {
+          "x": 0,
+          "y": 6038.95,
+          "w": 1024,
+          "h": 612.53
+        },
+        "stage": {
+          "rect": {
+            "x": 0,
+            "y": 6038.95,
+            "w": 1024,
+            "h": 612.53
+          },
+          "overflow": "clip",
+          "overflowX": "clip"
+        },
+        "rail": {
+          "rect": {
+            "x": 0,
+            "y": 6278.48,
+            "w": 1024,
+            "h": 319.25
+          },
+          "clientWidth": 1024,
+          "scrollWidth": 1024,
+          "scrollLeft": 0,
+          "overflowX": "visible",
+          "scrollSnapType": "none",
+          "scrollPaddingInline": "auto",
+          "scrollbarWidth": "auto",
+          "role": "group",
+          "tabindex": "0",
+          "ariaLabel": "Tres momentos para acompañar"
+        },
+        "track": {
+          "rect": {
+            "x": 61.44,
+            "y": 6282.48,
+            "w": 901.13,
+            "h": 303.25
+          },
+          "display": "grid",
+          "gridAutoFlow": "row",
+          "gridAutoColumns": "auto",
+          "width": "901.125px",
+          "gap": "20.48px",
+          "transform": "none"
+        },
+        "articles": [
+          {
+            "rect": {
+              "x": 61.44,
+              "y": 6282.48,
+              "w": 286.72,
+              "h": 303.25
+            },
+            "snapAlign": "none",
+            "img": {
+              "x": 62.44,
+              "y": 6283.48,
+              "w": 284.72,
+              "h": 160.14
+            }
+          },
+          {
+            "rect": {
+              "x": 368.63,
+              "y": 6282.48,
+              "w": 286.73,
+              "h": 303.25
+            },
+            "snapAlign": "none",
+            "img": {
+              "x": 369.63,
+              "y": 6283.48,
+              "w": 284.73,
+              "h": 160.16
+            }
+          },
+          {
+            "rect": {
+              "x": 675.83,
+              "y": 6282.48,
+              "w": 286.72,
+              "h": 303.25
+            },
+            "snapAlign": "none",
+            "img": {
+              "x": 676.83,
+              "y": 6283.48,
+              "w": 284.72,
+              "h": 160.14
+            }
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    "2560x1440": {
+      "viewport": {
+        "w": 2560,
+        "h": 1440
+      },
+      "overflow": {
+        "docScrollWidth": 2560,
+        "docClientWidth": 2560,
+        "bodyScrollWidth": 2560,
+        "innerWidth": 2560,
+        "overflowX": 0
+      },
+      "promoA": {
+        "rect": {
+          "x": 400,
+          "y": 7787.25,
+          "w": 1760,
+          "h": 720
+        },
+        "imgCount": 2,
+        "images": [
+          {
+            "src": "assets/art/panel-tutor.jpg",
+            "alt": "Un portátil muestra un ejemplo ilustrativo de actividad.",
+            "naturalWidth": 0,
+            "naturalHeight": 0,
+            "rect": {
+              "x": 367.33,
+              "y": 7773.95,
+              "w": 1034.22,
+              "h": 768
+            },
+            "display": "block",
+            "clipPath": "none",
+            "objectFit": "cover",
+            "zIndex": "auto"
+          },
+          {
+            "src": "assets/art/sobremesa.jpg",
+            "alt": "",
+            "naturalWidth": 0,
+            "naturalHeight": 0,
+            "rect": {
+              "x": 371.99,
+              "y": 7777.31,
+              "w": 1024.9,
+              "h": 761.08
+            },
+            "display": "block",
+            "clipPath": "inset(0px 59.4577% 0px 0px)",
+            "objectFit": "cover",
+            "zIndex": "auto"
+          }
+        ],
+        "media": {
+          "rect": {
+            "x": 401,
+            "y": 7788.25,
+            "w": 966.89,
+            "h": 718
+          },
+          "background": "rgb(8, 27, 23)",
+          "overflow": "hidden"
+        }
+      },
+      "carousel": {
+        "section": {
+          "x": 0,
+          "y": 9387.25,
+          "w": 2560,
+          "h": 1670.39
+        },
+        "stage": {
+          "rect": {
+            "x": 0,
+            "y": 9387.25,
+            "w": 2560,
+            "h": 1352
+          },
+          "overflow": "clip",
+          "overflowX": "clip"
+        },
+        "rail": {
+          "rect": {
+            "x": 400,
+            "y": 9985,
+            "w": 1760,
+            "h": 407.92
+          },
+          "clientWidth": 1760,
+          "scrollWidth": 1760,
+          "scrollLeft": 0,
+          "overflowX": "visible",
+          "scrollSnapType": "none",
+          "scrollPaddingInline": "auto",
+          "scrollbarWidth": "auto",
+          "role": "group",
+          "tabindex": "0",
+          "ariaLabel": "Tres momentos para acompañar"
+        },
+        "track": {
+          "rect": {
+            "x": 546,
+            "y": 9989,
+            "w": 1440,
+            "h": 391.92
+          },
+          "display": "grid",
+          "gridAutoFlow": "row",
+          "gridAutoColumns": "auto",
+          "width": "1440px",
+          "gap": "28px",
+          "transform": "none"
+        },
+        "articles": [
+          {
+            "rect": {
+              "x": 546,
+              "y": 9989,
+              "w": 461.33,
+              "h": 391.92
+            },
+            "snapAlign": "none",
+            "img": {
+              "x": 564.62,
+              "y": 10013.2,
+              "w": 440.99,
+              "h": 318.62
+            }
+          },
+          {
+            "rect": {
+              "x": 1035.33,
+              "y": 9989,
+              "w": 461.33,
+              "h": 391.92
+            },
+            "snapAlign": "none",
+            "img": {
+              "x": 1053.95,
+              "y": 10013.2,
+              "w": 440.99,
+              "h": 318.62
+            }
+          },
+          {
+            "rect": {
+              "x": 1524.66,
+              "y": 9989,
+              "w": 461.34,
+              "h": 391.92
+            },
+            "snapAlign": "none",
+            "img": {
+              "x": 1543.27,
+              "y": 10013.2,
+              "w": 441,
+              "h": 318.64
+            }
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "failedRequests": []
+    }
+  },
+  "axe": {
+    "1440x900": {
+      "acompanar": [],
+      "promoA": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".promo--a > .promo__body > .eyebrow"
+              ],
+              "html": "<p class=\"eyebrow\">Panel del tutor</p>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #19473d, background color: #96a39d, font size: 8.6pt (11.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    "390x844": {
+      "acompanar": [],
+      "promoA": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".promo--a > .promo__body > .eyebrow"
+              ],
+              "html": "<p class=\"eyebrow\">Panel del tutor</p>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #19473d, background color: #96a39d, font size: 8.6pt (11.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "screenshots": [
+    "C:\\Users\\Usuario\\Desktop\\Guardian IA Pagina\\docs\\runs\\2026-11-22-landing-guardian-ia\\capturas\\ajustes-carrusel\\antes-1440-promo-a.png",
+    "C:\\Users\\Usuario\\Desktop\\Guardian IA Pagina\\docs\\runs\\2026-11-22-landing-guardian-ia\\capturas\\ajustes-carrusel\\antes-1440-carrusel.png",
+    "C:\\Users\\Usuario\\Desktop\\Guardian IA Pagina\\docs\\runs\\2026-11-22-landing-guardian-ia\\capturas\\ajustes-carrusel\\antes-2048-promo-a.png",
+    "C:\\Users\\Usuario\\Desktop\\Guardian IA Pagina\\docs\\runs\\2026-11-22-landing-guardian-ia\\capturas\\ajustes-carrusel\\antes-2048-carrusel.png",
+    "C:\\Users\\Usuario\\Desktop\\Guardian IA Pagina\\docs\\runs\\2026-11-22-landing-guardian-ia\\capturas\\ajustes-carrusel\\antes-390-promo-a.png",
+    "C:\\Users\\Usuario\\Desktop\\Guardian IA Pagina\\docs\\runs\\2026-11-22-landing-guardian-ia\\capturas\\ajustes-carrusel\\antes-390-carrusel.png"
+  ]
+}

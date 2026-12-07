@@ -1,0 +1,4254 @@
+{
+  "generatedAt": "2026-12-07T22:33:00.093Z",
+  "base": "http://127.0.0.1:4199/",
+  "axeVersion": "4.14.1",
+  "viewports": {
+    "1440x900": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "consoleErrors": [],
+      "failedRequests": [],
+      "promo": {
+        "imgCount": 1,
+        "img": {
+          "src": "assets/art/panel-tutor.jpg",
+          "alt": "Un portátil muestra un ejemplo ilustrativo de actividad.",
+          "naturalWidth": 768,
+          "naturalHeight": 1024,
+          "complete": true,
+          "display": "block",
+          "clipPath": "none",
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "rect": {
+            "x": 63.16,
+            "y": 86.46,
+            "w": 744.32,
+            "h": 768
+          }
+        },
+        "coversMedia": false,
+        "containsMedia": true,
+        "media": {
+          "rect": {
+            "x": 87.39,
+            "y": 111.19,
+            "w": 695.86,
+            "h": 718
+          },
+          "background": "rgb(8, 27, 23)",
+          "overflow": "hidden",
+          "gradient": "linear-gradient(90deg, rgba(0, 0, 0, 0) 42%, color(srgb 0.0313726 0.105882 0.0901961 / 0.62) 100%)"
+        },
+        "overlayPresent": false,
+        "bodyBackground": "rgb(230, 239, 233)",
+        "eyebrowColor": "rgb(35, 96, 82)"
+      },
+      "carousel": {
+        "initial": {
+          "overflowX": 0,
+          "docScrollWidth": 1440,
+          "docClientWidth": 1440,
+          "rail": {
+            "x": 0,
+            "w": 1440,
+            "scrollWidth": 2043,
+            "max": 603,
+            "scrollLeft": 0,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "86.4px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "604.8px",
+            "width": "1870.39px",
+            "gap": "28px",
+            "step": 632.8,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": 86.39,
+              "right": 691.19,
+              "w": 604.8,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 719.19,
+              "right": 1323.98,
+              "w": 604.8,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 1351.98,
+              "right": 1956.78,
+              "w": 604.8,
+              "fullyVisible": false,
+              "inViewport": false
+            }
+          ],
+          "prevDisabled": true,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterNext": [
+          {
+            "overflowX": 0,
+            "docScrollWidth": 1440,
+            "docClientWidth": 1440,
+            "rail": {
+              "x": 0,
+              "w": 1440,
+              "scrollWidth": 2043,
+              "max": 603,
+              "scrollLeft": 603,
+              "overflowX": "auto",
+              "overflowY": "hidden",
+              "scrollSnapType": "x mandatory",
+              "scrollPaddingInline": "86.4px",
+              "scrollbarWidth": "thin",
+              "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+              "overscrollBehaviorInline": "contain"
+            },
+            "track": {
+              "display": "grid",
+              "gridAutoFlow": "column",
+              "gridAutoColumns": "604.8px",
+              "width": "1870.39px",
+              "gap": "28px",
+              "step": 632.8,
+              "perspective": "1000px"
+            },
+            "cards": [
+              {
+                "x": -516.61,
+                "right": 88.19,
+                "w": 604.8,
+                "fullyVisible": false,
+                "inViewport": false
+              },
+              {
+                "x": 116.19,
+                "right": 720.98,
+                "w": 604.8,
+                "fullyVisible": true,
+                "inViewport": true
+              },
+              {
+                "x": 748.98,
+                "right": 1353.78,
+                "w": 604.8,
+                "fullyVisible": true,
+                "inViewport": true
+              }
+            ],
+            "prevDisabled": false,
+            "nextDisabled": true,
+            "controls": {
+              "display": "flex",
+              "width": 246.45,
+              "height": 44,
+              "buttons": [
+                {
+                  "label": "Anterior",
+                  "controls": "acompanar-rail",
+                  "disabled": false,
+                  "w": 113.69,
+                  "h": 44,
+                  "color": "rgb(238, 242, 237)",
+                  "background": "rgb(11, 36, 30)",
+                  "borderColor": "rgba(226, 236, 229, 0.28)"
+                },
+                {
+                  "label": "Siguiente",
+                  "controls": "acompanar-rail",
+                  "disabled": true,
+                  "w": 122.77,
+                  "h": 44,
+                  "color": "rgb(238, 242, 237)",
+                  "background": "rgb(11, 36, 30)",
+                  "borderColor": "rgba(226, 236, 229, 0.28)"
+                }
+              ]
+            }
+          }
+        ],
+        "atEnd": {
+          "overflowX": 0,
+          "docScrollWidth": 1440,
+          "docClientWidth": 1440,
+          "rail": {
+            "x": 0,
+            "w": 1440,
+            "scrollWidth": 2043,
+            "max": 603,
+            "scrollLeft": 603,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "86.4px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "604.8px",
+            "width": "1870.39px",
+            "gap": "28px",
+            "step": 632.8,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": -516.61,
+              "right": 88.19,
+              "w": 604.8,
+              "fullyVisible": false,
+              "inViewport": false
+            },
+            {
+              "x": 116.19,
+              "right": 720.98,
+              "w": 604.8,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 748.98,
+              "right": 1353.78,
+              "w": 604.8,
+              "fullyVisible": true,
+              "inViewport": true
+            }
+          ],
+          "prevDisabled": false,
+          "nextDisabled": true,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterPrev": {
+          "overflowX": 0,
+          "docScrollWidth": 1440,
+          "docClientWidth": 1440,
+          "rail": {
+            "x": 0,
+            "w": 1440,
+            "scrollWidth": 2043,
+            "max": 603,
+            "scrollLeft": 0,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "86.4px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "604.8px",
+            "width": "1870.39px",
+            "gap": "28px",
+            "step": 632.8,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": 86.39,
+              "right": 691.19,
+              "w": 604.8,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 719.19,
+              "right": 1323.98,
+              "w": 604.8,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 1351.98,
+              "right": 1956.78,
+              "w": 604.8,
+              "fullyVisible": false,
+              "inViewport": false
+            }
+          ],
+          "prevDisabled": true,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterArrowRight": {
+          "overflowX": 0,
+          "docScrollWidth": 1440,
+          "docClientWidth": 1440,
+          "rail": {
+            "x": 0,
+            "w": 1440,
+            "scrollWidth": 2043,
+            "max": 603,
+            "scrollLeft": 603,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "86.4px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "604.8px",
+            "width": "1870.39px",
+            "gap": "28px",
+            "step": 632.8,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": -516.61,
+              "right": 88.19,
+              "w": 604.8,
+              "fullyVisible": false,
+              "inViewport": false
+            },
+            {
+              "x": 116.19,
+              "right": 720.98,
+              "w": 604.8,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 748.98,
+              "right": 1353.78,
+              "w": 604.8,
+              "fullyVisible": true,
+              "inViewport": true
+            }
+          ],
+          "prevDisabled": false,
+          "nextDisabled": true,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(226, 236, 229)",
+                "background": "rgb(18, 48, 41)",
+                "borderColor": "rgb(169, 198, 184)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterArrowLeft": {
+          "overflowX": 0,
+          "docScrollWidth": 1440,
+          "docClientWidth": 1440,
+          "rail": {
+            "x": 0,
+            "w": 1440,
+            "scrollWidth": 2043,
+            "max": 603,
+            "scrollLeft": 0,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "86.4px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "604.8px",
+            "width": "1870.39px",
+            "gap": "28px",
+            "step": 632.8,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": 86.39,
+              "right": 691.19,
+              "w": 604.8,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 719.19,
+              "right": 1323.98,
+              "w": 604.8,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 1351.98,
+              "right": 1956.78,
+              "w": 604.8,
+              "fullyVisible": false,
+              "inViewport": false
+            }
+          ],
+          "prevDisabled": true,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "focusRail": {
+          "isFocused": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "2px",
+          "outlineColor": "rgb(169, 198, 184)",
+          "outlineOffset": "-2px"
+        },
+        "afterWheel": {
+          "overflowX": 0,
+          "docScrollWidth": 1440,
+          "docClientWidth": 1440,
+          "rail": {
+            "x": 0,
+            "w": 1440,
+            "scrollWidth": 2043,
+            "max": 603,
+            "scrollLeft": 603,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "86.4px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "604.8px",
+            "width": "1870.39px",
+            "gap": "28px",
+            "step": 632.8,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": -516.61,
+              "right": 88.19,
+              "w": 604.8,
+              "fullyVisible": false,
+              "inViewport": false
+            },
+            {
+              "x": 116.19,
+              "right": 720.98,
+              "w": 604.8,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 748.98,
+              "right": 1353.78,
+              "w": 604.8,
+              "fullyVisible": true,
+              "inViewport": true
+            }
+          ],
+          "prevDisabled": false,
+          "nextDisabled": true,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterSnap": {
+          "overflowX": 0,
+          "docScrollWidth": 1440,
+          "docClientWidth": 1440,
+          "rail": {
+            "x": 0,
+            "w": 1440,
+            "scrollWidth": 2043,
+            "max": 603,
+            "scrollLeft": 0,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "86.4px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "604.8px",
+            "width": "1870.39px",
+            "gap": "28px",
+            "step": 632.8,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": 86.39,
+              "right": 691.19,
+              "w": 604.8,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 719.19,
+              "right": 1323.98,
+              "w": 604.8,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 1351.98,
+              "right": 1956.78,
+              "w": 604.8,
+              "fullyVisible": false,
+              "inViewport": false
+            }
+          ],
+          "prevDisabled": true,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterTouch": null
+      },
+      "axe": {
+        "promoA": [],
+        "acompanar": []
+      }
+    },
+    "2048x1080": {
+      "viewport": {
+        "w": 2048,
+        "h": 1080
+      },
+      "consoleErrors": [],
+      "failedRequests": [],
+      "promo": {
+        "imgCount": 1,
+        "img": {
+          "src": "assets/art/panel-tutor.jpg",
+          "alt": "Un portátil muestra un ejemplo ilustrativo de actividad.",
+          "naturalWidth": 768,
+          "naturalHeight": 1024,
+          "complete": true,
+          "display": "block",
+          "clipPath": "none",
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "rect": {
+            "x": 111.33,
+            "y": 85.43,
+            "w": 1034.22,
+            "h": 768
+          }
+        },
+        "coversMedia": false,
+        "containsMedia": true,
+        "media": {
+          "rect": {
+            "x": 145,
+            "y": 111.25,
+            "w": 966.89,
+            "h": 718
+          },
+          "background": "rgb(8, 27, 23)",
+          "overflow": "hidden",
+          "gradient": "linear-gradient(90deg, rgba(0, 0, 0, 0) 42%, color(srgb 0.0313726 0.105882 0.0901961 / 0.62) 100%)"
+        },
+        "overlayPresent": false,
+        "bodyBackground": "rgb(230, 239, 233)",
+        "eyebrowColor": "rgb(35, 96, 82)"
+      },
+      "carousel": {
+        "initial": {
+          "overflowX": 0,
+          "docScrollWidth": 2048,
+          "docClientWidth": 2048,
+          "rail": {
+            "x": 24,
+            "w": 2000,
+            "scrollWidth": 2216,
+            "max": 216,
+            "scrollLeft": 0,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "120px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "640px",
+            "width": "1976px",
+            "gap": "28px",
+            "step": 668,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": 144,
+              "right": 784,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 812,
+              "right": 1452,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 1480,
+              "right": 2120,
+              "w": 640,
+              "fullyVisible": false,
+              "inViewport": false
+            }
+          ],
+          "prevDisabled": true,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterNext": [
+          {
+            "overflowX": 0,
+            "docScrollWidth": 2048,
+            "docClientWidth": 2048,
+            "rail": {
+              "x": 24,
+              "w": 2000,
+              "scrollWidth": 2216,
+              "max": 216,
+              "scrollLeft": 216,
+              "overflowX": "auto",
+              "overflowY": "hidden",
+              "scrollSnapType": "x mandatory",
+              "scrollPaddingInline": "120px",
+              "scrollbarWidth": "thin",
+              "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+              "overscrollBehaviorInline": "contain"
+            },
+            "track": {
+              "display": "grid",
+              "gridAutoFlow": "column",
+              "gridAutoColumns": "640px",
+              "width": "1976px",
+              "gap": "28px",
+              "step": 668,
+              "perspective": "1000px"
+            },
+            "cards": [
+              {
+                "x": -72,
+                "right": 568,
+                "w": 640,
+                "fullyVisible": false,
+                "inViewport": false
+              },
+              {
+                "x": 596,
+                "right": 1236,
+                "w": 640,
+                "fullyVisible": true,
+                "inViewport": true
+              },
+              {
+                "x": 1264,
+                "right": 1904,
+                "w": 640,
+                "fullyVisible": true,
+                "inViewport": true
+              }
+            ],
+            "prevDisabled": false,
+            "nextDisabled": true,
+            "controls": {
+              "display": "flex",
+              "width": 246.45,
+              "height": 44,
+              "buttons": [
+                {
+                  "label": "Anterior",
+                  "controls": "acompanar-rail",
+                  "disabled": false,
+                  "w": 113.69,
+                  "h": 44,
+                  "color": "rgb(238, 242, 237)",
+                  "background": "rgb(11, 36, 30)",
+                  "borderColor": "rgba(226, 236, 229, 0.28)"
+                },
+                {
+                  "label": "Siguiente",
+                  "controls": "acompanar-rail",
+                  "disabled": true,
+                  "w": 122.77,
+                  "h": 44,
+                  "color": "rgb(238, 242, 237)",
+                  "background": "rgb(11, 36, 30)",
+                  "borderColor": "rgba(226, 236, 229, 0.28)"
+                }
+              ]
+            }
+          }
+        ],
+        "atEnd": {
+          "overflowX": 0,
+          "docScrollWidth": 2048,
+          "docClientWidth": 2048,
+          "rail": {
+            "x": 24,
+            "w": 2000,
+            "scrollWidth": 2216,
+            "max": 216,
+            "scrollLeft": 216,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "120px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "640px",
+            "width": "1976px",
+            "gap": "28px",
+            "step": 668,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": -72,
+              "right": 568,
+              "w": 640,
+              "fullyVisible": false,
+              "inViewport": false
+            },
+            {
+              "x": 596,
+              "right": 1236,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 1264,
+              "right": 1904,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            }
+          ],
+          "prevDisabled": false,
+          "nextDisabled": true,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterPrev": {
+          "overflowX": 0,
+          "docScrollWidth": 2048,
+          "docClientWidth": 2048,
+          "rail": {
+            "x": 24,
+            "w": 2000,
+            "scrollWidth": 2216,
+            "max": 216,
+            "scrollLeft": 0,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "120px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "640px",
+            "width": "1976px",
+            "gap": "28px",
+            "step": 668,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": 144,
+              "right": 784,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 812,
+              "right": 1452,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 1480,
+              "right": 2120,
+              "w": 640,
+              "fullyVisible": false,
+              "inViewport": false
+            }
+          ],
+          "prevDisabled": true,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterArrowRight": {
+          "overflowX": 0,
+          "docScrollWidth": 2048,
+          "docClientWidth": 2048,
+          "rail": {
+            "x": 24,
+            "w": 2000,
+            "scrollWidth": 2216,
+            "max": 216,
+            "scrollLeft": 216,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "120px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "640px",
+            "width": "1976px",
+            "gap": "28px",
+            "step": 668,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": -72,
+              "right": 568,
+              "w": 640,
+              "fullyVisible": false,
+              "inViewport": false
+            },
+            {
+              "x": 596,
+              "right": 1236,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 1264,
+              "right": 1904,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            }
+          ],
+          "prevDisabled": false,
+          "nextDisabled": true,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(226, 236, 229)",
+                "background": "rgb(18, 48, 41)",
+                "borderColor": "rgb(169, 198, 184)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterArrowLeft": {
+          "overflowX": 0,
+          "docScrollWidth": 2048,
+          "docClientWidth": 2048,
+          "rail": {
+            "x": 24,
+            "w": 2000,
+            "scrollWidth": 2216,
+            "max": 216,
+            "scrollLeft": 0,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "120px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "640px",
+            "width": "1976px",
+            "gap": "28px",
+            "step": 668,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": 144,
+              "right": 784,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 812,
+              "right": 1452,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 1480,
+              "right": 2120,
+              "w": 640,
+              "fullyVisible": false,
+              "inViewport": false
+            }
+          ],
+          "prevDisabled": true,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "focusRail": {
+          "isFocused": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "2px",
+          "outlineColor": "rgb(169, 198, 184)",
+          "outlineOffset": "-2px"
+        },
+        "afterWheel": {
+          "overflowX": 0,
+          "docScrollWidth": 2048,
+          "docClientWidth": 2048,
+          "rail": {
+            "x": 24,
+            "w": 2000,
+            "scrollWidth": 2216,
+            "max": 216,
+            "scrollLeft": 216,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "120px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "640px",
+            "width": "1976px",
+            "gap": "28px",
+            "step": 668,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": -72,
+              "right": 568,
+              "w": 640,
+              "fullyVisible": false,
+              "inViewport": false
+            },
+            {
+              "x": 596,
+              "right": 1236,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 1264,
+              "right": 1904,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            }
+          ],
+          "prevDisabled": false,
+          "nextDisabled": true,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterSnap": {
+          "overflowX": 0,
+          "docScrollWidth": 2048,
+          "docClientWidth": 2048,
+          "rail": {
+            "x": 24,
+            "w": 2000,
+            "scrollWidth": 2216,
+            "max": 216,
+            "scrollLeft": 0,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "120px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "640px",
+            "width": "1976px",
+            "gap": "28px",
+            "step": 668,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": 144,
+              "right": 784,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 812,
+              "right": 1452,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 1480,
+              "right": 2120,
+              "w": 640,
+              "fullyVisible": false,
+              "inViewport": false
+            }
+          ],
+          "prevDisabled": true,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterTouch": null
+      },
+      "axe": {}
+    },
+    "390x844": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "consoleErrors": [],
+      "failedRequests": [],
+      "promo": {
+        "imgCount": 1,
+        "img": {
+          "src": "assets/art/panel-tutor.jpg",
+          "alt": "Un portátil muestra un ejemplo ilustrativo de actividad.",
+          "naturalWidth": 768,
+          "naturalHeight": 1024,
+          "complete": true,
+          "display": "block",
+          "clipPath": "none",
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "rect": {
+            "x": 8.88,
+            "y": 99.94,
+            "w": 372.23,
+            "h": 342.28
+          }
+        },
+        "coversMedia": false,
+        "containsMedia": true,
+        "media": {
+          "rect": {
+            "x": 21,
+            "y": 111.08,
+            "w": 348,
+            "h": 320
+          },
+          "background": "rgb(8, 27, 23)",
+          "overflow": "hidden",
+          "gradient": "linear-gradient(rgba(0, 0, 0, 0) 45%, color(srgb 0.0431373 0.141176 0.117647 / 0.72) 100%)"
+        },
+        "overlayPresent": false,
+        "bodyBackground": "rgb(230, 239, 233)",
+        "eyebrowColor": "rgb(35, 96, 82)"
+      },
+      "carousel": {
+        "initial": {
+          "overflowX": 0,
+          "docScrollWidth": 390,
+          "docClientWidth": 390,
+          "rail": {
+            "x": 0,
+            "w": 390,
+            "scrollWidth": 1023,
+            "max": 633,
+            "scrollLeft": 0,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "23.4px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "320px",
+            "width": "976px",
+            "gap": "8px",
+            "step": 328,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": 23.39,
+              "right": 343.39,
+              "w": 320,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 351.39,
+              "right": 671.39,
+              "w": 320,
+              "fullyVisible": false,
+              "inViewport": false
+            },
+            {
+              "x": 679.39,
+              "right": 999.39,
+              "w": 320,
+              "fullyVisible": false,
+              "inViewport": false
+            }
+          ],
+          "prevDisabled": true,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterNext": [
+          {
+            "overflowX": 0,
+            "docScrollWidth": 390,
+            "docClientWidth": 390,
+            "rail": {
+              "x": 0,
+              "w": 390,
+              "scrollWidth": 1023,
+              "max": 633,
+              "scrollLeft": 328,
+              "overflowX": "auto",
+              "overflowY": "hidden",
+              "scrollSnapType": "x mandatory",
+              "scrollPaddingInline": "23.4px",
+              "scrollbarWidth": "thin",
+              "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+              "overscrollBehaviorInline": "contain"
+            },
+            "track": {
+              "display": "grid",
+              "gridAutoFlow": "column",
+              "gridAutoColumns": "320px",
+              "width": "976px",
+              "gap": "8px",
+              "step": 328,
+              "perspective": "1000px"
+            },
+            "cards": [
+              {
+                "x": -304.61,
+                "right": 15.39,
+                "w": 320,
+                "fullyVisible": false,
+                "inViewport": false
+              },
+              {
+                "x": 23.39,
+                "right": 343.39,
+                "w": 320,
+                "fullyVisible": true,
+                "inViewport": true
+              },
+              {
+                "x": 351.39,
+                "right": 671.39,
+                "w": 320,
+                "fullyVisible": false,
+                "inViewport": false
+              }
+            ],
+            "prevDisabled": false,
+            "nextDisabled": false,
+            "controls": {
+              "display": "flex",
+              "width": 246.45,
+              "height": 44,
+              "buttons": [
+                {
+                  "label": "Anterior",
+                  "controls": "acompanar-rail",
+                  "disabled": false,
+                  "w": 113.69,
+                  "h": 44,
+                  "color": "rgb(238, 242, 237)",
+                  "background": "rgb(11, 36, 30)",
+                  "borderColor": "rgba(226, 236, 229, 0.28)"
+                },
+                {
+                  "label": "Siguiente",
+                  "controls": "acompanar-rail",
+                  "disabled": false,
+                  "w": 122.77,
+                  "h": 44,
+                  "color": "rgb(226, 236, 229)",
+                  "background": "rgb(18, 48, 41)",
+                  "borderColor": "rgb(169, 198, 184)"
+                }
+              ]
+            }
+          },
+          {
+            "overflowX": 0,
+            "docScrollWidth": 390,
+            "docClientWidth": 390,
+            "rail": {
+              "x": 0,
+              "w": 390,
+              "scrollWidth": 1023,
+              "max": 633,
+              "scrollLeft": 633,
+              "overflowX": "auto",
+              "overflowY": "hidden",
+              "scrollSnapType": "x mandatory",
+              "scrollPaddingInline": "23.4px",
+              "scrollbarWidth": "thin",
+              "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+              "overscrollBehaviorInline": "contain"
+            },
+            "track": {
+              "display": "grid",
+              "gridAutoFlow": "column",
+              "gridAutoColumns": "320px",
+              "width": "976px",
+              "gap": "8px",
+              "step": 328,
+              "perspective": "1000px"
+            },
+            "cards": [
+              {
+                "x": -609.61,
+                "right": -289.61,
+                "w": 320,
+                "fullyVisible": false,
+                "inViewport": false
+              },
+              {
+                "x": -281.61,
+                "right": 38.39,
+                "w": 320,
+                "fullyVisible": false,
+                "inViewport": false
+              },
+              {
+                "x": 46.39,
+                "right": 366.39,
+                "w": 320,
+                "fullyVisible": true,
+                "inViewport": true
+              }
+            ],
+            "prevDisabled": false,
+            "nextDisabled": true,
+            "controls": {
+              "display": "flex",
+              "width": 246.45,
+              "height": 44,
+              "buttons": [
+                {
+                  "label": "Anterior",
+                  "controls": "acompanar-rail",
+                  "disabled": false,
+                  "w": 113.69,
+                  "h": 44,
+                  "color": "rgb(238, 242, 237)",
+                  "background": "rgb(11, 36, 30)",
+                  "borderColor": "rgba(226, 236, 229, 0.28)"
+                },
+                {
+                  "label": "Siguiente",
+                  "controls": "acompanar-rail",
+                  "disabled": true,
+                  "w": 122.77,
+                  "h": 44,
+                  "color": "rgb(238, 242, 237)",
+                  "background": "rgb(11, 36, 30)",
+                  "borderColor": "rgba(226, 236, 229, 0.28)"
+                }
+              ]
+            }
+          }
+        ],
+        "atEnd": {
+          "overflowX": 0,
+          "docScrollWidth": 390,
+          "docClientWidth": 390,
+          "rail": {
+            "x": 0,
+            "w": 390,
+            "scrollWidth": 1023,
+            "max": 633,
+            "scrollLeft": 633,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "23.4px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "320px",
+            "width": "976px",
+            "gap": "8px",
+            "step": 328,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": -609.61,
+              "right": -289.61,
+              "w": 320,
+              "fullyVisible": false,
+              "inViewport": false
+            },
+            {
+              "x": -281.61,
+              "right": 38.39,
+              "w": 320,
+              "fullyVisible": false,
+              "inViewport": false
+            },
+            {
+              "x": 46.39,
+              "right": 366.39,
+              "w": 320,
+              "fullyVisible": true,
+              "inViewport": true
+            }
+          ],
+          "prevDisabled": false,
+          "nextDisabled": true,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterPrev": {
+          "overflowX": 0,
+          "docScrollWidth": 390,
+          "docClientWidth": 390,
+          "rail": {
+            "x": 0,
+            "w": 390,
+            "scrollWidth": 1023,
+            "max": 633,
+            "scrollLeft": 328,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "23.4px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "320px",
+            "width": "976px",
+            "gap": "8px",
+            "step": 328,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": -304.61,
+              "right": 15.39,
+              "w": 320,
+              "fullyVisible": false,
+              "inViewport": false
+            },
+            {
+              "x": 23.39,
+              "right": 343.39,
+              "w": 320,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 351.39,
+              "right": 671.39,
+              "w": 320,
+              "fullyVisible": false,
+              "inViewport": false
+            }
+          ],
+          "prevDisabled": false,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(226, 236, 229)",
+                "background": "rgb(18, 48, 41)",
+                "borderColor": "rgb(169, 198, 184)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterArrowRight": {
+          "overflowX": 0,
+          "docScrollWidth": 390,
+          "docClientWidth": 390,
+          "rail": {
+            "x": 0,
+            "w": 390,
+            "scrollWidth": 1023,
+            "max": 633,
+            "scrollLeft": 328,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "23.4px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "320px",
+            "width": "976px",
+            "gap": "8px",
+            "step": 328,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": -304.61,
+              "right": 15.39,
+              "w": 320,
+              "fullyVisible": false,
+              "inViewport": false
+            },
+            {
+              "x": 23.39,
+              "right": 343.39,
+              "w": 320,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 351.39,
+              "right": 671.39,
+              "w": 320,
+              "fullyVisible": false,
+              "inViewport": false
+            }
+          ],
+          "prevDisabled": false,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(226, 236, 229)",
+                "background": "rgb(18, 48, 41)",
+                "borderColor": "rgb(169, 198, 184)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterArrowLeft": {
+          "overflowX": 0,
+          "docScrollWidth": 390,
+          "docClientWidth": 390,
+          "rail": {
+            "x": 0,
+            "w": 390,
+            "scrollWidth": 1023,
+            "max": 633,
+            "scrollLeft": 0,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "23.4px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "320px",
+            "width": "976px",
+            "gap": "8px",
+            "step": 328,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": 23.39,
+              "right": 343.39,
+              "w": 320,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 351.39,
+              "right": 671.39,
+              "w": 320,
+              "fullyVisible": false,
+              "inViewport": false
+            },
+            {
+              "x": 679.39,
+              "right": 999.39,
+              "w": 320,
+              "fullyVisible": false,
+              "inViewport": false
+            }
+          ],
+          "prevDisabled": true,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "focusRail": {
+          "isFocused": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "2px",
+          "outlineColor": "rgb(169, 198, 184)",
+          "outlineOffset": "-2px"
+        },
+        "afterWheel": {
+          "overflowX": 0,
+          "docScrollWidth": 390,
+          "docClientWidth": 390,
+          "rail": {
+            "x": 0,
+            "w": 390,
+            "scrollWidth": 1023,
+            "max": 633,
+            "scrollLeft": 328,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "23.4px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "320px",
+            "width": "976px",
+            "gap": "8px",
+            "step": 328,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": -304.61,
+              "right": 15.39,
+              "w": 320,
+              "fullyVisible": false,
+              "inViewport": false
+            },
+            {
+              "x": 23.39,
+              "right": 343.39,
+              "w": 320,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 351.39,
+              "right": 671.39,
+              "w": 320,
+              "fullyVisible": false,
+              "inViewport": false
+            }
+          ],
+          "prevDisabled": false,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterSnap": {
+          "overflowX": 0,
+          "docScrollWidth": 390,
+          "docClientWidth": 390,
+          "rail": {
+            "x": 0,
+            "w": 390,
+            "scrollWidth": 1023,
+            "max": 633,
+            "scrollLeft": 0,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "23.4px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "320px",
+            "width": "976px",
+            "gap": "8px",
+            "step": 328,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": 23.39,
+              "right": 343.39,
+              "w": 320,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 351.39,
+              "right": 671.39,
+              "w": 320,
+              "fullyVisible": false,
+              "inViewport": false
+            },
+            {
+              "x": 679.39,
+              "right": 999.39,
+              "w": 320,
+              "fullyVisible": false,
+              "inViewport": false
+            }
+          ],
+          "prevDisabled": true,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterTouch": {
+          "overflowX": 0,
+          "docScrollWidth": 390,
+          "docClientWidth": 390,
+          "rail": {
+            "x": 0,
+            "w": 390,
+            "scrollWidth": 1023,
+            "max": 633,
+            "scrollLeft": 328,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "23.4px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "320px",
+            "width": "976px",
+            "gap": "8px",
+            "step": 328,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": -304.61,
+              "right": 15.39,
+              "w": 320,
+              "fullyVisible": false,
+              "inViewport": false
+            },
+            {
+              "x": 23.39,
+              "right": 343.39,
+              "w": 320,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 351.39,
+              "right": 671.39,
+              "w": 320,
+              "fullyVisible": false,
+              "inViewport": false
+            }
+          ],
+          "prevDisabled": false,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        }
+      },
+      "axe": {
+        "promoA": [],
+        "acompanar": []
+      }
+    },
+    "1024x768": {
+      "viewport": {
+        "w": 1024,
+        "h": 768
+      },
+      "consoleErrors": [],
+      "failedRequests": [],
+      "promo": {
+        "imgCount": 1,
+        "img": {
+          "src": "assets/art/panel-tutor.jpg",
+          "alt": "Un portátil muestra un ejemplo ilustrativo de actividad.",
+          "naturalWidth": 768,
+          "naturalHeight": 1024,
+          "complete": true,
+          "display": "block",
+          "clipPath": "none",
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "rect": {
+            "x": 45.22,
+            "y": 89.2,
+            "w": 528.95,
+            "h": 676.95
+          }
+        },
+        "coversMedia": false,
+        "containsMedia": true,
+        "media": {
+          "rect": {
+            "x": 62.44,
+            "y": 110.58,
+            "w": 494.52,
+            "h": 632.88
+          },
+          "background": "rgb(8, 27, 23)",
+          "overflow": "hidden",
+          "gradient": "linear-gradient(90deg, rgba(0, 0, 0, 0) 42%, color(srgb 0.0313726 0.105882 0.0901961 / 0.62) 100%)"
+        },
+        "overlayPresent": false,
+        "bodyBackground": "rgb(230, 239, 233)",
+        "eyebrowColor": "rgb(35, 96, 82)"
+      },
+      "carousel": {
+        "initial": {
+          "overflowX": 0,
+          "docScrollWidth": 1024,
+          "docClientWidth": 1024,
+          "rail": {
+            "x": 0,
+            "w": 1024,
+            "scrollWidth": 1454,
+            "max": 430,
+            "scrollLeft": 0,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "61.44px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "430.08px",
+            "width": "1331.17px",
+            "gap": "20.48px",
+            "step": 450.56,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": 61.44,
+              "right": 491.52,
+              "w": 430.08,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 511.98,
+              "right": 942.06,
+              "w": 430.08,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 962.53,
+              "right": 1392.61,
+              "w": 430.08,
+              "fullyVisible": false,
+              "inViewport": false
+            }
+          ],
+          "prevDisabled": true,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterNext": [
+          {
+            "overflowX": 0,
+            "docScrollWidth": 1024,
+            "docClientWidth": 1024,
+            "rail": {
+              "x": 0,
+              "w": 1024,
+              "scrollWidth": 1454,
+              "max": 430,
+              "scrollLeft": 430,
+              "overflowX": "auto",
+              "overflowY": "hidden",
+              "scrollSnapType": "x mandatory",
+              "scrollPaddingInline": "61.44px",
+              "scrollbarWidth": "thin",
+              "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+              "overscrollBehaviorInline": "contain"
+            },
+            "track": {
+              "display": "grid",
+              "gridAutoFlow": "column",
+              "gridAutoColumns": "430.08px",
+              "width": "1331.17px",
+              "gap": "20.48px",
+              "step": 450.56,
+              "perspective": "1000px"
+            },
+            "cards": [
+              {
+                "x": -368.56,
+                "right": 61.52,
+                "w": 430.08,
+                "fullyVisible": false,
+                "inViewport": false
+              },
+              {
+                "x": 81.98,
+                "right": 512.06,
+                "w": 430.08,
+                "fullyVisible": true,
+                "inViewport": true
+              },
+              {
+                "x": 532.53,
+                "right": 962.61,
+                "w": 430.08,
+                "fullyVisible": true,
+                "inViewport": true
+              }
+            ],
+            "prevDisabled": false,
+            "nextDisabled": true,
+            "controls": {
+              "display": "flex",
+              "width": 246.45,
+              "height": 44,
+              "buttons": [
+                {
+                  "label": "Anterior",
+                  "controls": "acompanar-rail",
+                  "disabled": false,
+                  "w": 113.69,
+                  "h": 44,
+                  "color": "rgb(238, 242, 237)",
+                  "background": "rgb(11, 36, 30)",
+                  "borderColor": "rgba(226, 236, 229, 0.28)"
+                },
+                {
+                  "label": "Siguiente",
+                  "controls": "acompanar-rail",
+                  "disabled": true,
+                  "w": 122.77,
+                  "h": 44,
+                  "color": "rgb(238, 242, 237)",
+                  "background": "rgb(11, 36, 30)",
+                  "borderColor": "rgba(226, 236, 229, 0.28)"
+                }
+              ]
+            }
+          }
+        ],
+        "atEnd": {
+          "overflowX": 0,
+          "docScrollWidth": 1024,
+          "docClientWidth": 1024,
+          "rail": {
+            "x": 0,
+            "w": 1024,
+            "scrollWidth": 1454,
+            "max": 430,
+            "scrollLeft": 430,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "61.44px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "430.08px",
+            "width": "1331.17px",
+            "gap": "20.48px",
+            "step": 450.56,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": -368.56,
+              "right": 61.52,
+              "w": 430.08,
+              "fullyVisible": false,
+              "inViewport": false
+            },
+            {
+              "x": 81.98,
+              "right": 512.06,
+              "w": 430.08,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 532.53,
+              "right": 962.61,
+              "w": 430.08,
+              "fullyVisible": true,
+              "inViewport": true
+            }
+          ],
+          "prevDisabled": false,
+          "nextDisabled": true,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterPrev": {
+          "overflowX": 0,
+          "docScrollWidth": 1024,
+          "docClientWidth": 1024,
+          "rail": {
+            "x": 0,
+            "w": 1024,
+            "scrollWidth": 1454,
+            "max": 430,
+            "scrollLeft": 0,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "61.44px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "430.08px",
+            "width": "1331.17px",
+            "gap": "20.48px",
+            "step": 450.56,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": 61.44,
+              "right": 491.52,
+              "w": 430.08,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 511.98,
+              "right": 942.06,
+              "w": 430.08,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 962.53,
+              "right": 1392.61,
+              "w": 430.08,
+              "fullyVisible": false,
+              "inViewport": false
+            }
+          ],
+          "prevDisabled": true,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterArrowRight": {
+          "overflowX": 0,
+          "docScrollWidth": 1024,
+          "docClientWidth": 1024,
+          "rail": {
+            "x": 0,
+            "w": 1024,
+            "scrollWidth": 1454,
+            "max": 430,
+            "scrollLeft": 430,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "61.44px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "430.08px",
+            "width": "1331.17px",
+            "gap": "20.48px",
+            "step": 450.56,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": -368.56,
+              "right": 61.52,
+              "w": 430.08,
+              "fullyVisible": false,
+              "inViewport": false
+            },
+            {
+              "x": 81.98,
+              "right": 512.06,
+              "w": 430.08,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 532.53,
+              "right": 962.61,
+              "w": 430.08,
+              "fullyVisible": true,
+              "inViewport": true
+            }
+          ],
+          "prevDisabled": false,
+          "nextDisabled": true,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(226, 236, 229)",
+                "background": "rgb(18, 48, 41)",
+                "borderColor": "rgb(169, 198, 184)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterArrowLeft": {
+          "overflowX": 0,
+          "docScrollWidth": 1024,
+          "docClientWidth": 1024,
+          "rail": {
+            "x": 0,
+            "w": 1024,
+            "scrollWidth": 1454,
+            "max": 430,
+            "scrollLeft": 0,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "61.44px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "430.08px",
+            "width": "1331.17px",
+            "gap": "20.48px",
+            "step": 450.56,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": 61.44,
+              "right": 491.52,
+              "w": 430.08,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 511.98,
+              "right": 942.06,
+              "w": 430.08,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 962.53,
+              "right": 1392.61,
+              "w": 430.08,
+              "fullyVisible": false,
+              "inViewport": false
+            }
+          ],
+          "prevDisabled": true,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "focusRail": {
+          "isFocused": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "2px",
+          "outlineColor": "rgb(169, 198, 184)",
+          "outlineOffset": "-2px"
+        },
+        "afterWheel": {
+          "overflowX": 0,
+          "docScrollWidth": 1024,
+          "docClientWidth": 1024,
+          "rail": {
+            "x": 0,
+            "w": 1024,
+            "scrollWidth": 1454,
+            "max": 430,
+            "scrollLeft": 430,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "61.44px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "430.08px",
+            "width": "1331.17px",
+            "gap": "20.48px",
+            "step": 450.56,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": -368.56,
+              "right": 61.52,
+              "w": 430.08,
+              "fullyVisible": false,
+              "inViewport": false
+            },
+            {
+              "x": 81.98,
+              "right": 512.06,
+              "w": 430.08,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 532.53,
+              "right": 962.61,
+              "w": 430.08,
+              "fullyVisible": true,
+              "inViewport": true
+            }
+          ],
+          "prevDisabled": false,
+          "nextDisabled": true,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterSnap": {
+          "overflowX": 0,
+          "docScrollWidth": 1024,
+          "docClientWidth": 1024,
+          "rail": {
+            "x": 0,
+            "w": 1024,
+            "scrollWidth": 1454,
+            "max": 430,
+            "scrollLeft": 0,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "61.44px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "430.08px",
+            "width": "1331.17px",
+            "gap": "20.48px",
+            "step": 450.56,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": 61.44,
+              "right": 491.52,
+              "w": 430.08,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 511.98,
+              "right": 942.06,
+              "w": 430.08,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 962.53,
+              "right": 1392.61,
+              "w": 430.08,
+              "fullyVisible": false,
+              "inViewport": false
+            }
+          ],
+          "prevDisabled": true,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterTouch": null
+      },
+      "axe": {}
+    },
+    "2560x1440": {
+      "viewport": {
+        "w": 2560,
+        "h": 1440
+      },
+      "consoleErrors": [],
+      "failedRequests": [],
+      "promo": {
+        "imgCount": 1,
+        "img": {
+          "src": "assets/art/panel-tutor.jpg",
+          "alt": "Un portátil muestra un ejemplo ilustrativo de actividad.",
+          "naturalWidth": 768,
+          "naturalHeight": 1024,
+          "complete": true,
+          "display": "block",
+          "clipPath": "none",
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "rect": {
+            "x": 367.33,
+            "y": 83.78,
+            "w": 1034.22,
+            "h": 768
+          }
+        },
+        "coversMedia": false,
+        "containsMedia": true,
+        "media": {
+          "rect": {
+            "x": 401,
+            "y": 111.25,
+            "w": 966.89,
+            "h": 718
+          },
+          "background": "rgb(8, 27, 23)",
+          "overflow": "hidden",
+          "gradient": "linear-gradient(90deg, rgba(0, 0, 0, 0) 42%, color(srgb 0.0313726 0.105882 0.0901961 / 0.62) 100%)"
+        },
+        "overlayPresent": false,
+        "bodyBackground": "rgb(230, 239, 233)",
+        "eyebrowColor": "rgb(35, 96, 82)"
+      },
+      "carousel": {
+        "initial": {
+          "overflowX": 0,
+          "docScrollWidth": 2560,
+          "docClientWidth": 2560,
+          "rail": {
+            "x": 240,
+            "w": 2080,
+            "scrollWidth": 2296,
+            "max": 216,
+            "scrollLeft": 0,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "160px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "640px",
+            "width": "1976px",
+            "gap": "28px",
+            "step": 668,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": 400,
+              "right": 1040,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 1068,
+              "right": 1708,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 1736,
+              "right": 2376,
+              "w": 640,
+              "fullyVisible": false,
+              "inViewport": true
+            }
+          ],
+          "prevDisabled": true,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterNext": [
+          {
+            "overflowX": 0,
+            "docScrollWidth": 2560,
+            "docClientWidth": 2560,
+            "rail": {
+              "x": 240,
+              "w": 2080,
+              "scrollWidth": 2296,
+              "max": 216,
+              "scrollLeft": 216,
+              "overflowX": "auto",
+              "overflowY": "hidden",
+              "scrollSnapType": "x mandatory",
+              "scrollPaddingInline": "160px",
+              "scrollbarWidth": "thin",
+              "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+              "overscrollBehaviorInline": "contain"
+            },
+            "track": {
+              "display": "grid",
+              "gridAutoFlow": "column",
+              "gridAutoColumns": "640px",
+              "width": "1976px",
+              "gap": "28px",
+              "step": 668,
+              "perspective": "1000px"
+            },
+            "cards": [
+              {
+                "x": 184,
+                "right": 824,
+                "w": 640,
+                "fullyVisible": false,
+                "inViewport": true
+              },
+              {
+                "x": 852,
+                "right": 1492,
+                "w": 640,
+                "fullyVisible": true,
+                "inViewport": true
+              },
+              {
+                "x": 1520,
+                "right": 2160,
+                "w": 640,
+                "fullyVisible": true,
+                "inViewport": true
+              }
+            ],
+            "prevDisabled": false,
+            "nextDisabled": true,
+            "controls": {
+              "display": "flex",
+              "width": 246.45,
+              "height": 44,
+              "buttons": [
+                {
+                  "label": "Anterior",
+                  "controls": "acompanar-rail",
+                  "disabled": false,
+                  "w": 113.69,
+                  "h": 44,
+                  "color": "rgb(238, 242, 237)",
+                  "background": "rgb(11, 36, 30)",
+                  "borderColor": "rgba(226, 236, 229, 0.28)"
+                },
+                {
+                  "label": "Siguiente",
+                  "controls": "acompanar-rail",
+                  "disabled": true,
+                  "w": 122.77,
+                  "h": 44,
+                  "color": "rgb(238, 242, 237)",
+                  "background": "rgb(11, 36, 30)",
+                  "borderColor": "rgba(226, 236, 229, 0.28)"
+                }
+              ]
+            }
+          }
+        ],
+        "atEnd": {
+          "overflowX": 0,
+          "docScrollWidth": 2560,
+          "docClientWidth": 2560,
+          "rail": {
+            "x": 240,
+            "w": 2080,
+            "scrollWidth": 2296,
+            "max": 216,
+            "scrollLeft": 216,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "160px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "640px",
+            "width": "1976px",
+            "gap": "28px",
+            "step": 668,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": 184,
+              "right": 824,
+              "w": 640,
+              "fullyVisible": false,
+              "inViewport": true
+            },
+            {
+              "x": 852,
+              "right": 1492,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 1520,
+              "right": 2160,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            }
+          ],
+          "prevDisabled": false,
+          "nextDisabled": true,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterPrev": {
+          "overflowX": 0,
+          "docScrollWidth": 2560,
+          "docClientWidth": 2560,
+          "rail": {
+            "x": 240,
+            "w": 2080,
+            "scrollWidth": 2296,
+            "max": 216,
+            "scrollLeft": 0,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "160px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "640px",
+            "width": "1976px",
+            "gap": "28px",
+            "step": 668,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": 400,
+              "right": 1040,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 1068,
+              "right": 1708,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 1736,
+              "right": 2376,
+              "w": 640,
+              "fullyVisible": false,
+              "inViewport": true
+            }
+          ],
+          "prevDisabled": true,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterArrowRight": {
+          "overflowX": 0,
+          "docScrollWidth": 2560,
+          "docClientWidth": 2560,
+          "rail": {
+            "x": 240,
+            "w": 2080,
+            "scrollWidth": 2296,
+            "max": 216,
+            "scrollLeft": 216,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "160px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "640px",
+            "width": "1976px",
+            "gap": "28px",
+            "step": 668,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": 184,
+              "right": 824,
+              "w": 640,
+              "fullyVisible": false,
+              "inViewport": true
+            },
+            {
+              "x": 852,
+              "right": 1492,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 1520,
+              "right": 2160,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            }
+          ],
+          "prevDisabled": false,
+          "nextDisabled": true,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(226, 236, 229)",
+                "background": "rgb(18, 48, 41)",
+                "borderColor": "rgb(169, 198, 184)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterArrowLeft": {
+          "overflowX": 0,
+          "docScrollWidth": 2560,
+          "docClientWidth": 2560,
+          "rail": {
+            "x": 240,
+            "w": 2080,
+            "scrollWidth": 2296,
+            "max": 216,
+            "scrollLeft": 0,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "160px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "640px",
+            "width": "1976px",
+            "gap": "28px",
+            "step": 668,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": 400,
+              "right": 1040,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 1068,
+              "right": 1708,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 1736,
+              "right": 2376,
+              "w": 640,
+              "fullyVisible": false,
+              "inViewport": true
+            }
+          ],
+          "prevDisabled": true,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "focusRail": {
+          "isFocused": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "2px",
+          "outlineColor": "rgb(169, 198, 184)",
+          "outlineOffset": "-2px"
+        },
+        "afterWheel": {
+          "overflowX": 0,
+          "docScrollWidth": 2560,
+          "docClientWidth": 2560,
+          "rail": {
+            "x": 240,
+            "w": 2080,
+            "scrollWidth": 2296,
+            "max": 216,
+            "scrollLeft": 216,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "160px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "640px",
+            "width": "1976px",
+            "gap": "28px",
+            "step": 668,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": 184,
+              "right": 824,
+              "w": 640,
+              "fullyVisible": false,
+              "inViewport": true
+            },
+            {
+              "x": 852,
+              "right": 1492,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 1520,
+              "right": 2160,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            }
+          ],
+          "prevDisabled": false,
+          "nextDisabled": true,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterSnap": {
+          "overflowX": 0,
+          "docScrollWidth": 2560,
+          "docClientWidth": 2560,
+          "rail": {
+            "x": 240,
+            "w": 2080,
+            "scrollWidth": 2296,
+            "max": 216,
+            "scrollLeft": 0,
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "scrollSnapType": "x mandatory",
+            "scrollPaddingInline": "160px",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+            "overscrollBehaviorInline": "contain"
+          },
+          "track": {
+            "display": "grid",
+            "gridAutoFlow": "column",
+            "gridAutoColumns": "640px",
+            "width": "1976px",
+            "gap": "28px",
+            "step": 668,
+            "perspective": "1000px"
+          },
+          "cards": [
+            {
+              "x": 400,
+              "right": 1040,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 1068,
+              "right": 1708,
+              "w": 640,
+              "fullyVisible": true,
+              "inViewport": true
+            },
+            {
+              "x": 1736,
+              "right": 2376,
+              "w": 640,
+              "fullyVisible": false,
+              "inViewport": true
+            }
+          ],
+          "prevDisabled": true,
+          "nextDisabled": false,
+          "controls": {
+            "display": "flex",
+            "width": 246.45,
+            "height": 44,
+            "buttons": [
+              {
+                "label": "Anterior",
+                "controls": "acompanar-rail",
+                "disabled": true,
+                "w": 113.69,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              },
+              {
+                "label": "Siguiente",
+                "controls": "acompanar-rail",
+                "disabled": false,
+                "w": 122.77,
+                "h": 44,
+                "color": "rgb(238, 242, 237)",
+                "background": "rgb(11, 36, 30)",
+                "borderColor": "rgba(226, 236, 229, 0.28)"
+              }
+            ]
+          }
+        },
+        "afterTouch": null
+      },
+      "axe": {}
+    }
+  },
+  "reducedMotion": {
+    "motion": "reduce",
+    "initial": {
+      "overflowX": 0,
+      "docScrollWidth": 1440,
+      "docClientWidth": 1440,
+      "rail": {
+        "x": 0,
+        "w": 1440,
+        "scrollWidth": 2043,
+        "max": 603,
+        "scrollLeft": 0,
+        "overflowX": "auto",
+        "overflowY": "hidden",
+        "scrollSnapType": "x mandatory",
+        "scrollPaddingInline": "86.4px",
+        "scrollbarWidth": "thin",
+        "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+        "overscrollBehaviorInline": "contain"
+      },
+      "track": {
+        "display": "grid",
+        "gridAutoFlow": "column",
+        "gridAutoColumns": "604.8px",
+        "width": "1870.39px",
+        "gap": "28px",
+        "step": 632.8,
+        "perspective": "1000px"
+      },
+      "cards": [
+        {
+          "x": 86.39,
+          "right": 691.19,
+          "w": 604.8,
+          "fullyVisible": true,
+          "inViewport": true
+        },
+        {
+          "x": 719.19,
+          "right": 1323.98,
+          "w": 604.8,
+          "fullyVisible": true,
+          "inViewport": true
+        },
+        {
+          "x": 1351.98,
+          "right": 1956.78,
+          "w": 604.8,
+          "fullyVisible": false,
+          "inViewport": false
+        }
+      ],
+      "prevDisabled": true,
+      "nextDisabled": false,
+      "controls": {
+        "display": "flex",
+        "width": 246.45,
+        "height": 44,
+        "buttons": [
+          {
+            "label": "Anterior",
+            "controls": "acompanar-rail",
+            "disabled": true,
+            "w": 113.69,
+            "h": 44,
+            "color": "rgb(238, 242, 237)",
+            "background": "rgb(11, 36, 30)",
+            "borderColor": "rgba(226, 236, 229, 0.28)"
+          },
+          {
+            "label": "Siguiente",
+            "controls": "acompanar-rail",
+            "disabled": false,
+            "w": 122.77,
+            "h": 44,
+            "color": "rgb(238, 242, 237)",
+            "background": "rgb(11, 36, 30)",
+            "borderColor": "rgba(226, 236, 229, 0.28)"
+          }
+        ]
+      }
+    },
+    "afterNext": {
+      "overflowX": 0,
+      "docScrollWidth": 1440,
+      "docClientWidth": 1440,
+      "rail": {
+        "x": 0,
+        "w": 1440,
+        "scrollWidth": 2043,
+        "max": 603,
+        "scrollLeft": 603,
+        "overflowX": "auto",
+        "overflowY": "hidden",
+        "scrollSnapType": "x mandatory",
+        "scrollPaddingInline": "86.4px",
+        "scrollbarWidth": "thin",
+        "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+        "overscrollBehaviorInline": "contain"
+      },
+      "track": {
+        "display": "grid",
+        "gridAutoFlow": "column",
+        "gridAutoColumns": "604.8px",
+        "width": "1870.39px",
+        "gap": "28px",
+        "step": 632.8,
+        "perspective": "1000px"
+      },
+      "cards": [
+        {
+          "x": -516.61,
+          "right": 88.19,
+          "w": 604.8,
+          "fullyVisible": false,
+          "inViewport": false
+        },
+        {
+          "x": 116.19,
+          "right": 720.98,
+          "w": 604.8,
+          "fullyVisible": true,
+          "inViewport": true
+        },
+        {
+          "x": 748.98,
+          "right": 1353.78,
+          "w": 604.8,
+          "fullyVisible": true,
+          "inViewport": true
+        }
+      ],
+      "prevDisabled": false,
+      "nextDisabled": true,
+      "controls": {
+        "display": "flex",
+        "width": 246.45,
+        "height": 44,
+        "buttons": [
+          {
+            "label": "Anterior",
+            "controls": "acompanar-rail",
+            "disabled": false,
+            "w": 113.69,
+            "h": 44,
+            "color": "rgb(238, 242, 237)",
+            "background": "rgb(11, 36, 30)",
+            "borderColor": "rgba(226, 236, 229, 0.28)"
+          },
+          {
+            "label": "Siguiente",
+            "controls": "acompanar-rail",
+            "disabled": true,
+            "w": 122.77,
+            "h": 44,
+            "color": "rgb(238, 242, 237)",
+            "background": "rgb(11, 36, 30)",
+            "borderColor": "rgba(226, 236, 229, 0.28)"
+          }
+        ]
+      }
+    },
+    "imageTransforms": [
+      "none",
+      "none",
+      "none",
+      "none",
+      "none",
+      "none"
+    ]
+  },
+  "fullPageAxe": {
+    "1440x900": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": [
+          {
+            "target": [
+              ".product-gallery__head > div > .eyebrow"
+            ],
+            "html": "<p class=\"eyebrow\">El producto</p>",
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.13 (foreground color: #6f887e, background color: #253b34, font size: 8.6pt (11.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "#sequence-title"
+            ],
+            "html": "<h2 class=\"section-head__title\" id=\"sequence-title\">ASÍ SE VE LA GUARDIA.</h2>",
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.01 (foreground color: #596762, background color: #253b34, font size: 69.1pt (92.16px), font weight: bold). Expected contrast ratio of 3:1"
+          },
+          {
+            "target": [
+              ".product-gallery__sub"
+            ],
+            "html": "<p class=\"product-gallery__sub\">Cuatro escenas de la guardia. Datos sintéticos.</p>",
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.46 (foreground color: #94a19b, background color: #253b34, font size: 12.8pt (17px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "#signals-title"
+            ],
+            "html": "<h2 class=\"section-head__title will-reveal\" id=\"signals-title\" data-reveal=\"\" style=\"--d: 70ms\">POCAS, CLARAS, EXPLICABLES.</h2>",
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.01 (foreground color: #596762, background color: #253b34, font size: 69.1pt (92.16px), font weight: bold). Expected contrast ratio of 3:1"
+          },
+          {
+            "target": [
+              ".promo--a > .promo__body > .eyebrow"
+            ],
+            "html": "<p class=\"eyebrow\">Panel del tutor</p>",
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #19473d, background color: #96a39d, font size: 8.6pt (11.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".promo--b > .promo__body > .eyebrow"
+            ],
+            "html": "<p class=\"eyebrow\">Agente del menor</p>",
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #19473d, background color: #96a39d, font size: 8.6pt (11.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "#send-title"
+            ],
+            "html": "<p class=\"eyebrow\" id=\"send-title\">Lo que sí envía</p>",
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.41 (foreground color: #6f887e, background color: #0a211b, font size: 8.6pt (11.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".limits__close"
+            ],
+            "html": "<p class=\"limits__close\">Un vector. Sin texto, sin fotos, sin contactos en claro.</p>",
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.38 (foreground color: #64736e, background color: #0a211b, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ],
+    "390x844": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": [
+          {
+            "target": [
+              "#sequence-title"
+            ],
+            "html": "<h2 class=\"section-head__title\" id=\"sequence-title\">ASÍ SE VE LA GUARDIA.</h2>",
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.01 (foreground color: #596762, background color: #253b34, font size: 32.4pt (43.2px), font weight: bold). Expected contrast ratio of 3:1"
+          },
+          {
+            "target": [
+              ".product-gallery__sub"
+            ],
+            "html": "<p class=\"product-gallery__sub\">Cuatro escenas de la guardia. Datos sintéticos.</p>",
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.46 (foreground color: #94a19b, background color: #253b34, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "#signals-title"
+            ],
+            "html": "<h2 class=\"section-head__title will-reveal\" id=\"signals-title\" data-reveal=\"\" style=\"--d: 70ms\">POCAS, CLARAS, EXPLICABLES.</h2>",
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.01 (foreground color: #596762, background color: #253b34, font size: 32.4pt (43.2px), font weight: bold). Expected contrast ratio of 3:1"
+          },
+          {
+            "target": [
+              ".promo--a > .promo__body > .eyebrow"
+            ],
+            "html": "<p class=\"eyebrow\">Panel del tutor</p>",
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #19473d, background color: #96a39d, font size: 8.6pt (11.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".promo--b > .promo__body > .eyebrow"
+            ],
+            "html": "<p class=\"eyebrow\">Agente del menor</p>",
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #19473d, background color: #96a39d, font size: 8.6pt (11.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "#send-title"
+            ],
+            "html": "<p class=\"eyebrow\" id=\"send-title\">Lo que sí envía</p>",
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.41 (foreground color: #6f887e, background color: #0a211b, font size: 8.6pt (11.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".limits__close"
+            ],
+            "html": "<p class=\"limits__close\">Un vector. Sin texto, sin fotos, sin contactos en claro.</p>",
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.38 (foreground color: #64736e, background color: #0a211b, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ]
+  },
+  "screenshots": [
+    "despues-1440-promo-a.png",
+    "despues-1440-carrusel.png",
+    "despues-2048-promo-a.png",
+    "despues-2048-carrusel.png",
+    "despues-390-promo-a.png",
+    "despues-390-carrusel.png",
+    "despues-1024-promo-a.png",
+    "despues-1024-carrusel.png",
+    "despues-2560-promo-a.png",
+    "despues-2560-carrusel.png",
+    "detalle-1440-rail-scrollbar.png",
+    "despues-1440-carrusel-final.png",
+    "despues-2048-carrusel-final.png",
+    "despues-390-carrusel-final.png"
+  ],
+  "scrollbar": {
+    "offsetHeight": 480,
+    "clientHeight": 470,
+    "scrollbarHeight": 10,
+    "offsetWidth": 1425,
+    "clientWidth": 1425,
+    "scrollbarWidth": "thin",
+    "scrollbarColor": "rgb(169, 198, 184) rgb(11, 36, 30)",
+    "overflowX": 0,
+    "note": "Main screenshots use Playwright's default hidden scrollbars. Detail capture and these metrics use ignoreDefaultArgs: ['--hide-scrollbars'].",
+    "withVisibleScrollbars": {
+      "1440x900": {
+        "railClientWidth": 1425,
+        "railScrollWidth": 2043,
+        "railMaxScroll": 618,
+        "pageOverflowX": 0,
+        "railScrollbarHeight": 10,
+        "controlsOverlapParagraph": false
+      },
+      "390x844": {
+        "railClientWidth": 375,
+        "railScrollWidth": 1023,
+        "railMaxScroll": 648,
+        "pageOverflowX": 0,
+        "railScrollbarHeight": 10,
+        "controlsOverlapParagraph": false
+      }
+    }
+  },
+  "staticChecks": {
+    "htmlValidate": {
+      "command": "npx --yes html-validate@11.21.1 index.html legal.html",
+      "exitCode": 0
+    },
+    "cssTree": {
+      "version": "3.2.1",
+      "files": [
+        "styles/tokens.css",
+        "styles/base.css",
+        "styles/sections.css",
+        "styles/motion.css"
+      ],
+      "result": "4/4 OK"
+    },
+    "nodeCheck": {
+      "command": "node --check scripts/main.js",
+      "exitCode": 0
+    }
+  },
+  "before": {
+    "1440x900": {
+      "promo": {
+        "imgCount": 2,
+        "images": [
+          {
+            "src": "assets/art/panel-tutor.jpg",
+            "naturalWidth": 768
+          },
+          {
+            "src": "assets/art/sobremesa.jpg",
+            "naturalWidth": 900
+          }
+        ],
+        "secondImageClipPath": "inset(0px 59.4577% 0px 0px)"
+      },
+      "carousel": {
+        "railClientWidth": 1440,
+        "railScrollWidth": 1440,
+        "railScrollLeft": 0,
+        "overflowX": "visible",
+        "scrollSnapType": "none",
+        "trackDisplay": "grid",
+        "trackGridTemplate": "row",
+        "articleWidths": [
+          403.73,
+          403.73,
+          403.75
+        ]
+      }
+    },
+    "2048x1080": {
+      "promo": {
+        "imgCount": 2,
+        "images": [
+          {
+            "src": "assets/art/panel-tutor.jpg",
+            "naturalWidth": 768
+          },
+          {
+            "src": "assets/art/sobremesa.jpg",
+            "naturalWidth": 900
+          }
+        ],
+        "secondImageClipPath": "inset(0px 59.4577% 0px 0px)"
+      },
+      "carousel": {
+        "railClientWidth": 1760,
+        "railScrollWidth": 1760,
+        "railScrollLeft": 0,
+        "overflowX": "visible",
+        "scrollSnapType": "none",
+        "trackDisplay": "grid",
+        "trackGridTemplate": "row",
+        "articleWidths": [
+          488,
+          488,
+          488
+        ]
+      }
+    },
+    "390x844": {
+      "promo": {
+        "imgCount": 2,
+        "images": [
+          {
+            "src": "assets/art/panel-tutor.jpg",
+            "naturalWidth": 768
+          },
+          {
+            "src": "assets/art/sobremesa.jpg",
+            "naturalWidth": 900
+          }
+        ],
+        "secondImageClipPath": "inset(0px 6.257% 0px 0px)"
+      },
+      "carousel": {
+        "railClientWidth": 390,
+        "railScrollWidth": 1022,
+        "railScrollLeft": 0,
+        "overflowX": "auto",
+        "scrollSnapType": "x",
+        "trackDisplay": "grid",
+        "trackGridTemplate": "column",
+        "articleWidths": [
+          312,
+          312,
+          312
+        ]
+      }
+    }
+  },
+  "axeBaseline": {
+    "note": "Full-page axe at the top of the page; the off-screen section-arrival opacity produces the same pre-existing color-contrast nodes before and after.",
+    "before": {
+      "1440x900": {
+        "violations": 1,
+        "nodes": 8,
+        "ids": [
+          "color-contrast"
+        ]
+      },
+      "390x844": {
+        "violations": 1,
+        "nodes": 7,
+        "ids": [
+          "color-contrast"
+        ]
+      }
+    },
+    "after": {
+      "1440x900": {
+        "violations": 1,
+        "nodes": 8,
+        "ids": [
+          "color-contrast"
+        ]
+      },
+      "390x844": {
+        "violations": 1,
+        "nodes": 7,
+        "ids": [
+          "color-contrast"
+        ]
+      }
+    }
+  },
+  "verification": {
+    "1440x900": {
+      "pageOverflowX": 0,
+      "railClientWidth": 1440,
+      "railScrollWidth": 2043,
+      "railMaxScroll": 603,
+      "thirdCardFullyVisibleAtEnd": true,
+      "thirdCardInViewportAtEnd": true,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "axePromoA": 0,
+      "axeAcompanar": 0,
+      "promoImgCount": 1,
+      "promoNaturalWidth": 768,
+      "promoOverlay": false
+    },
+    "2048x1080": {
+      "pageOverflowX": 0,
+      "railClientWidth": 2000,
+      "railScrollWidth": 2216,
+      "railMaxScroll": 216,
+      "thirdCardFullyVisibleAtEnd": true,
+      "thirdCardInViewportAtEnd": true,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "axePromoA": null,
+      "axeAcompanar": null,
+      "promoImgCount": 1,
+      "promoNaturalWidth": 768,
+      "promoOverlay": false
+    },
+    "390x844": {
+      "pageOverflowX": 0,
+      "railClientWidth": 390,
+      "railScrollWidth": 1023,
+      "railMaxScroll": 633,
+      "thirdCardFullyVisibleAtEnd": true,
+      "thirdCardInViewportAtEnd": true,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "axePromoA": 0,
+      "axeAcompanar": 0,
+      "promoImgCount": 1,
+      "promoNaturalWidth": 768,
+      "promoOverlay": false
+    },
+    "1024x768": {
+      "pageOverflowX": 0,
+      "railClientWidth": 1024,
+      "railScrollWidth": 1454,
+      "railMaxScroll": 430,
+      "thirdCardFullyVisibleAtEnd": true,
+      "thirdCardInViewportAtEnd": true,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "axePromoA": null,
+      "axeAcompanar": null,
+      "promoImgCount": 1,
+      "promoNaturalWidth": 768,
+      "promoOverlay": false
+    },
+    "2560x1440": {
+      "pageOverflowX": 0,
+      "railClientWidth": 2080,
+      "railScrollWidth": 2296,
+      "railMaxScroll": 216,
+      "thirdCardFullyVisibleAtEnd": true,
+      "thirdCardInViewportAtEnd": true,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "axePromoA": null,
+      "axeAcompanar": null,
+      "promoImgCount": 1,
+      "promoNaturalWidth": 768,
+      "promoOverlay": false
+    }
+  },
+  "motionEvidence": {
+    "1440x900": {
+      "trackTransform": "none",
+      "perspective": "1000px",
+      "imgTransform": "matrix3d(0.994882, 0.0299082, -0.0965113, 0, -0.0300485, 0.999548, 0, 0, 0.0964677, 0.00290002, 0.995332, 0, 0.181547, -6.03906, -15.1045, 1)",
+      "layerTranslates": [
+        "0px 1.39413px",
+        "0px 4.18238px",
+        "0px 6.73828px"
+      ]
+    },
+    "2048x1080": {
+      "trackTransform": "none",
+      "perspective": "1000px",
+      "imgTransform": "matrix3d(0.995374, 0.0284486, -0.0917722, 0, -0.0285691, 0.999592, 0, 0, 0.0917348, 0.00262185, 0.99578, 0, 0.164109, -5.74191, -14.3606, 1)",
+      "layerTranslates": [
+        "0px 1.31128px",
+        "0px 3.93385px",
+        "0px 6.33786px"
+      ]
+    },
+    "390x844": {
+      "trackTransform": "none",
+      "perspective": "1000px",
+      "imgTransform": "none",
+      "layerTranslates": [
+        "0px -0.630872px",
+        "0px -1.89262px",
+        "0px -3.04922px"
+      ]
+    }
+  }
+}
