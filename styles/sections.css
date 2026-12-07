@@ -1916,6 +1916,56 @@ html.is-loading .loader {
    Signals
    -------------------------------------------------------------------------- */
 
+.product-gallery {
+  padding-block: max(var(--section), calc(var(--nav-h) + 16px)) var(--section);
+  background: var(--field);
+}
+
+.product-gallery__head h2 {
+  margin-block: 12px;
+}
+
+.product-gallery__sub,
+.product-gallery__caption > p:last-child {
+  color: var(--sage-100);
+}
+
+.product-gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(28px, 3vw, 48px);
+  margin-top: clamp(28px, 3vw, 48px);
+}
+
+.product-gallery__item {
+  min-width: 0;
+  border-top: 1px solid var(--line-strong);
+  padding-top: 16px;
+}
+
+.product-gallery__art {
+  aspect-ratio: 4 / 3;
+  container-type: inline-size;
+}
+
+.product-gallery__caption {
+  padding-top: 18px;
+}
+
+.product-gallery__caption h3 {
+  margin-block: 6px 8px;
+  font-size: var(--d-s);
+  line-height: 1.1;
+}
+
+.product-gallery__caption > p:last-child {
+  max-width: 50ch;
+}
+
+@media (max-width: 700px) {
+  .product-gallery__grid { grid-template-columns: 1fr; }
+}
+
 .signals {
   padding-top: max(var(--section), calc(var(--nav-h) + 16px));
   border-top: 1px solid var(--line);

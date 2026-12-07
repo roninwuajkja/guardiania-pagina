@@ -258,21 +258,20 @@
       <span class="statement__enter" id="idea-enter" aria-hidden="true"></span>
     </section>
 
-    <section class="sequence" id="producto" tabindex="-1" data-scene aria-labelledby="sequence-title">
-      <div class="sequence__pin">
-        <div class="sequence__head container">
-          <div class="sequence__head-text">
+    <section class="product-gallery" id="producto" tabindex="-1" aria-labelledby="sequence-title">
+      <div class="container">
+        <div class="product-gallery__head">
+          <div>
             <p class="eyebrow">El producto</p>
-            <h2 class="sequence__title" id="sequence-title">ASÍ SE VE LA GUARDIA.</h2>
-            <p class="sequence__sub">Cuatro escenas de la guardia. Datos sintéticos.</p>
+            <h2 class="section-head__title" id="sequence-title">ASÍ SE VE LA GUARDIA.</h2>
+            <p class="product-gallery__sub">Cuatro escenas de la guardia. Datos sintéticos.</p>
           </div>
         </div>
 
-        <p class="sequence__counter"><span class="sr-only">Escena actual: </span><span data-sequence-current>01</span><span class="sequence__counter-total"> / 04</span></p>
 
-        <div class="sequence__frames">
-          <article class="sequence__frame is-active" data-frame="0">
-            <div class="sequence__art" aria-hidden="true">
+        <div class="product-gallery__grid">
+          <article class="product-gallery__item">
+            <div class="product-gallery__art" aria-hidden="true">
               <div class="fic">
                 <header class="fic__head">
                   <span class="fic__num">01</span>
@@ -305,15 +304,15 @@
                 <footer class="fic__foot">IA GUARDIAN · SINTÉTICO</footer>
               </div>
             </div>
-            <div class="sequence__foot">
+            <div class="product-gallery__caption">
               <p class="eyebrow">Resumen</p>
               <h3>El día, en una mirada.</h3>
               <p>Minutos de uso, señales abiertas y dispositivos activos. Sin transcribir una sola conversación.</p>
             </div>
           </article>
 
-          <article class="sequence__frame" data-frame="1">
-            <div class="sequence__art" aria-hidden="true">
+          <article class="product-gallery__item">
+            <div class="product-gallery__art" aria-hidden="true">
               <div class="fic fic--alert">
                 <header class="fic__head">
                   <span class="fic__num">02</span>
@@ -336,15 +335,15 @@
                 <footer class="fic__foot">REGLA 07 · EXPLICABLE</footer>
               </div>
             </div>
-            <div class="sequence__foot">
+            <div class="product-gallery__caption">
               <p class="eyebrow">Alertas</p>
               <h3>Cada alerta explica por qué.</h3>
               <p>La regla que la generó, la severidad y un siguiente paso concreto. Nunca el texto.</p>
             </div>
           </article>
 
-          <article class="sequence__frame" data-frame="2">
-            <div class="sequence__art" aria-hidden="true">
+          <article class="product-gallery__item">
+            <div class="product-gallery__art" aria-hidden="true">
               <div class="fic">
                 <header class="fic__head">
                   <span class="fic__num">03</span>
@@ -426,15 +425,15 @@
                 <footer class="fic__foot">DOS VOLUNTADES</footer>
               </div>
             </div>
-            <div class="sequence__foot">
+            <div class="product-gallery__caption">
               <p class="eyebrow">Vinculación</p>
               <h3>Dos voluntades, un vínculo.</h3>
               <p>El tutor declara tutela; el menor otorga asentimiento. QR o código de seis dígitos.</p>
             </div>
           </article>
 
-          <article class="sequence__frame" data-frame="3">
-            <div class="sequence__art" aria-hidden="true">
+          <article class="product-gallery__item">
+            <div class="product-gallery__art" aria-hidden="true">
               <div class="fic">
                 <header class="fic__head">
                   <span class="fic__num">04</span>
@@ -473,7 +472,7 @@
                 <footer class="fic__foot">NADA OCULTO</footer>
               </div>
             </div>
-            <div class="sequence__foot">
+            <div class="product-gallery__caption">
               <p class="eyebrow">Agente</p>
               <h3>El agente muestra lo que ve.</h3>
               <p>Permisos, última sincronización y un botón para desvincular. Nada oculto.</p>
@@ -481,11 +480,6 @@
           </article>
         </div>
 
-        <div class="sequence__rail" aria-hidden="true">
-          <span class="is-active"></span><span></span><span></span><span></span>
-        </div>
-
-        <p class="sequence__demo">DEMO · DATOS SINTÉTICOS</p>
       </div>
     </section>
 

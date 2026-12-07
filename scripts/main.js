@@ -218,7 +218,6 @@
       doc.classList.remove("is-loading");
     }
 
-    syncSequenceExposure(window.innerWidth < 640 || !motionEnabled(), activeSequence);
     measure();
     requestUpdate();
   }
@@ -326,12 +325,8 @@
     });
   });
 
-  /* Scene progress, sequence crossfade and promo parallax. */
+  /* Scene progress, counters and promo parallax. */
   const scenes = Array.from(document.querySelectorAll("[data-scene]"));
-  const sequence = document.querySelector(".sequence");
-  const sequenceFrames = sequence ? Array.from(sequence.querySelectorAll(".sequence__frame")) : [];
-  const sequenceTicks = sequence ? Array.from(sequence.querySelectorAll(".sequence__rail span")) : [];
-  const sequenceCurrent = sequence ? sequence.querySelector("[data-sequence-current]") : null;
   const statement = document.querySelector(".statement");
   const statementCounter38 = statement ? statement.querySelector('[data-count="38"]') : null;
   const statementCounter1 = statement ? statement.querySelector('[data-count="1"]') : null;
@@ -342,11 +337,9 @@
   let sceneMetrics = [];
   let promoMetrics = [];
   let sectionMetrics = [];
-  let activeSequence = 0;
   let activeNav = "";
   let frameRequest = 0;
   let resizeTimer = 0;
-  let sequenceExposure = "";
   let statementScrub = false;
 
   function syncStatement(progress) {
@@ -396,24 +389,6 @@
     }
   }
 
-  function syncSequenceExposure(stacked, index) {
-    if (!sequenceFrames.length) return;
-    const mode = stacked ? "all" : String(index);
-    if (mode === sequenceExposure) return;
-    sequenceExposure = mode;
-
-    sequenceFrames.forEach((frame, i) => {
-      const hidden = !stacked && i !== index;
-      if (hidden) {
-        frame.setAttribute("aria-hidden", "true");
-        frame.setAttribute("inert", "");
-      } else {
-        frame.removeAttribute("aria-hidden");
-        frame.removeAttribute("inert");
-      }
-    });
-  }
-
   function measure() {
     const y = window.scrollY;
     sceneMetrics = scenes.map((scene) => {
@@ -428,24 +403,6 @@
       const rect = section.getBoundingClientRect();
       return { id: section.id, top: rect.top + y };
     });
-  }
-
-  function updateSequence(progress) {
-    if (!sequence || !sequenceFrames.length) return;
-    const stacked = window.innerWidth < 640 || !motionEnabled();
-    if (stacked) {
-      syncSequenceExposure(true, activeSequence);
-      return;
-    }
-
-    const index = clamp(Math.floor(progress * 4), 0, 3);
-    if (index !== activeSequence) {
-      activeSequence = index;
-      sequenceFrames.forEach((frame, i) => frame.classList.toggle("is-active", i === index));
-      sequenceTicks.forEach((tick, i) => tick.classList.toggle("is-active", i === index));
-      if (sequenceCurrent) sequenceCurrent.textContent = String(index + 1).padStart(2, "0");
-    }
-    syncSequenceExposure(false, index);
   }
 
   function updateActiveNav(y) {
@@ -482,7 +439,6 @@
       const travel = Math.max(1, metric.height - viewport);
       const progress = clamp((y - metric.top) / travel, 0, 1);
       metric.el.style.setProperty("--p", progress.toFixed(3));
-      if (metric.el === sequence) updateSequence(progress);
       if (metric.el === statement) syncStatement(progress);
     });
 

@@ -24,7 +24,7 @@ Abre <http://127.0.0.1:4173/> y <http://127.0.0.1:4173/legal.html>. Es la misma 
 | `styles/tokens.css` | Variables de color, tipografía, espaciado, tiempos y `@font-face`. |
 | `styles/base.css` | Reset, tipografía base, botones, foco, utilidades y grano. |
 | `styles/sections.css` | Estilos por sección y responsive. |
-| `styles/motion.css` | Loader, reveals, secuencia fijada, parallax y estados de movimiento reducido. |
+| `styles/motion.css` | Entrada de la portada, transiciones de sección, efectos de desplazamiento y movimiento reducido. |
 | `scripts/main.js` | Loader, nav, menú, toggle de movimiento, reveals, contadores, secuencia y FAQ. |
 | `assets/brand/` | Marca propia: lockups, símbolos, favicons e iconos PWA. |
 | `assets/art/` | Seis ilustraciones vectoriales originales de 1600 × 1200 (`panel`, `alerts`, `pairing`, `agent`, `signals`, `privacy`) y `ambient.svg` (2560 × 1440) para los fondos. Son diagramas de la guardia, sin texto ni datos dentro de la imagen. |
@@ -81,7 +81,7 @@ Las imágenes fotográficas de la familia, el portátil del tutor y el teléfono
 - `lang="es-CL"`, skip link, un solo `<h1>`, foco visible y jerarquía de encabezados sin saltos.
 - Menú con `<dialog>` nativo: foco atrapado, cierre con Escape, retorno de foco y bloqueo de scroll.
 - FAQ con `aria-expanded`, una respuesta abierta a la vez e `inert` en paneles cerrados.
-- `prefers-reduced-motion` desactiva loader animado, pin y reveals; los 4 frames quedan apilados y todo el contenido es legible.
+- La galería de producto muestra las cuatro fichas en dos columnas desde 701 px y en una columna en pantallas más estrechas. Cada ficha se lee con su descripción, también sin JavaScript o con movimiento reducido.
 - La declaración `#idea` usa un track de 320vh en escritorio: líneas, regla, párrafo, cifras y órbita avanzan con el scroll (scrubbed). En móvil, movimiento reducido y sin JS se muestra estática y completa.
 - El toggle «Movimiento» persiste en `localStorage` (`ia-guardian-motion`) y actualiza `aria-pressed`.
 - Sin JS, el fallback retira el loader a los 3 s y muestra el contenido. El loader se muestra una vez por sesión (`sessionStorage`).
