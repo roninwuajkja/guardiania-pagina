@@ -2207,6 +2207,10 @@ html.is-loading .loader {
   filter: saturate(0.98) contrast(1.02);
 }
 
+.promo__media-frame {
+  display: none;
+}
+
 .promo__body {
   display: flex;
   min-width: 0;
@@ -2270,6 +2274,60 @@ html.is-loading .loader {
 /* --------------------------------------------------------------------------
    Limits
    -------------------------------------------------------------------------- */
+
+.scroll-landscape {
+  background: var(--pine-950);
+}
+
+.scroll-landscape__stage {
+  position: relative;
+  display: grid;
+  min-height: clamp(380px, 70svh, 720px);
+  align-items: end;
+  overflow: clip;
+  isolation: isolate;
+}
+
+.scroll-landscape__scene,
+.scroll-landscape__layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.scroll-landscape__layer {
+  object-fit: cover;
+  object-position: center 57%;
+}
+
+.scroll-landscape__layer--ridge,
+.scroll-landscape__layer--trees {
+  display: none;
+}
+
+.scroll-landscape__rail {
+  z-index: 1;
+  width: min(100%, var(--max));
+  margin-inline: auto;
+  padding: 24px var(--gutter) clamp(28px, 5vh, 64px);
+  container-type: inline-size;
+}
+
+.scroll-landscape__track {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(8px, 2vw, 28px);
+}
+
+.scroll-landscape__track img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border: 1px solid var(--line-strong);
+  border-radius: clamp(8px, 1.4vw, 20px);
+  box-shadow: var(--shadow-card);
+}
 
 .limits {
   padding: 0;

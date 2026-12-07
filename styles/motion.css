@@ -67,6 +67,30 @@
   to { scale: 1; }
 }
 
+@keyframes media-frame {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0); }
+}
+
+@keyframes landscape-depth {
+  from { translate: 0 var(--depth); }
+  to { translate: 0 calc(-1 * var(--depth)); }
+}
+
+@keyframes landscape-track {
+  to { transform: translateX(calc(100cqi - 100%)); }
+}
+
+@keyframes landscape-spiral {
+  0% {
+    transform: rotateZ(var(--arc)) translateY(54px) translateZ(-110px) rotateY(-28deg);
+  }
+  36% {
+    transform: rotateZ(calc(-0.38 * var(--arc))) translateY(-12px) translateZ(-30px) rotateY(11deg);
+  }
+  65%, 100% { transform: none; }
+}
+
 @keyframes gallery-bars {
   from { transform: scaleY(0.08); }
   to { transform: scaleY(1); }
@@ -138,6 +162,68 @@
       animation: scroll-photo linear both;
       animation-timeline: view();
       animation-range: entry 0% cover 55%;
+    }
+
+    html[data-motion="auto"] .promo__media {
+      view-timeline-name: --promo-media;
+    }
+
+    html[data-motion="auto"] .promo__media .promo__media-frame {
+      display: block;
+      animation: media-frame linear both;
+      animation-timeline: --promo-media;
+      animation-range: cover 35% cover 72%;
+    }
+
+    html[data-motion="auto"] .scroll-landscape {
+      view-timeline-name: --landscape;
+    }
+
+    html[data-motion="auto"] .scroll-landscape__layer {
+      display: block;
+      scale: 1.18;
+      animation: landscape-depth linear both;
+      animation-timeline: --landscape;
+    }
+
+    .scroll-landscape__layer--sky { --depth: 12px; }
+    .scroll-landscape__layer--ridge {
+      --depth: 36px;
+      mask-image: linear-gradient(transparent 37%, black 56%, black 73%, transparent 88%);
+    }
+    .scroll-landscape__layer--trees {
+      --depth: 58px;
+      mask-image: linear-gradient(transparent 60%, black 81%);
+    }
+
+    @media (min-width: 900px) and (min-height: 650px) {
+      html[data-motion="auto"] .scroll-landscape {
+        min-height: 128svh;
+      }
+
+      html[data-motion="auto"] .scroll-landscape__stage {
+        position: sticky;
+        top: var(--nav-h);
+        min-height: calc(100svh - var(--nav-h));
+      }
+
+      html[data-motion="auto"] .scroll-landscape__track {
+        width: 122%;
+        animation: landscape-track linear both;
+        animation-timeline: --landscape;
+        animation-range: cover 36% cover 62%;
+        perspective: 1000px;
+      }
+
+      html[data-motion="auto"] .scroll-landscape__track img {
+        --arc: -9deg;
+        animation: landscape-spiral linear both;
+        animation-timeline: --landscape;
+        animation-range: cover 20% cover 68%;
+      }
+
+      html[data-motion="auto"] .scroll-landscape__track img:nth-child(2) { --arc: 7deg; }
+      html[data-motion="auto"] .scroll-landscape__track img:nth-child(3) { --arc: 14deg; }
     }
 
     html[data-motion="auto"] .hero__portrait {
