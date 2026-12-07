@@ -38,6 +38,8 @@
   color-scheme: dark;
 
   --pine-950: #081b17;
+  --field: #354d45;
+  --ivory: #f4efe5;
   --pine-900: #0b241e;
   --pine-800: #123029;
   --pine-700: #1b4a3e;
@@ -72,7 +74,7 @@
   --gutter: clamp(20px, 6vw, 120px);
   --max: 1760px;
   --edge: max(var(--gutter), calc((100vw - var(--max)) / 2));
-  --section: clamp(96px, 13vw, 190px);
+  --section: clamp(48px, 7vw, 96px);
   --r-card: 28px;
   --r-media: 18px;
   --r-pill: 999px;

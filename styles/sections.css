@@ -907,7 +907,7 @@ html.is-loading .loader {
 .statement {
   position: relative;
   height: auto;
-  background: transparent;
+  background: var(--pine-950);
 }
 
 .statement__pin {
@@ -1165,7 +1165,7 @@ html.is-loading .loader {
 
 @media (min-width: 1024px) {
   html[data-motion="auto"] .statement {
-    height: 320vh;
+    height: 220vh;
   }
 
   html[data-motion="auto"] .statement__pin {
@@ -1217,8 +1217,8 @@ html.is-loading .loader {
 
 .sequence {
   position: relative;
-  height: 380vh;
-  background: transparent;
+  height: 290vh;
+  background: var(--field);
 }
 
 .sequence__pin {
@@ -1917,8 +1917,9 @@ html.is-loading .loader {
    -------------------------------------------------------------------------- */
 
 .signals {
+  padding-top: max(var(--section), calc(var(--nav-h) + 16px));
   border-top: 1px solid var(--line);
-  background: transparent;
+  background: var(--field);
 }
 
 .signals__head {
@@ -2090,7 +2091,7 @@ html.is-loading .loader {
 
 .promos {
   padding-top: 0;
-  background: transparent;
+  background: var(--field);
 }
 
 .promo {
@@ -2221,18 +2222,13 @@ html.is-loading .loader {
    -------------------------------------------------------------------------- */
 
 .limits {
-  padding-inline: 16px;
-  padding-top: clamp(24px, 3vw, 48px);
-  padding-bottom: var(--section);
-  background: transparent;
+  padding: 0;
+  background: var(--ivory);
 }
 
 .limits__sheet {
-  width: 100%;
-  padding-block: clamp(64px, 9vw, 130px);
-  overflow: hidden;
-  border-radius: 32px;
-  background: var(--paper);
+  padding-block: var(--section);
+  padding-top: max(var(--section), calc(var(--nav-h) + 16px));
   color: var(--ink);
 }
 
@@ -2380,8 +2376,10 @@ html.is-loading .loader {
   position: relative;
   padding-block: var(--section);
   overflow: hidden;
-  background: transparent;
+  background: var(--pine-950);
 }
+
+.download__rings { display: none; }
 
 .download__watermark {
   position: absolute;
@@ -2680,9 +2678,14 @@ html.is-loading .loader {
    -------------------------------------------------------------------------- */
 
 .faq {
+  padding-top: max(var(--section), calc(var(--nav-h) + 16px));
   border-top: 1px solid var(--line);
-  background: transparent;
+  background: var(--ivory);
 }
+
+.faq { color: var(--ink); }
+
+.faq__intro .eyebrow { color: var(--pine-700); }
 
 .faq__inner {
   display: grid;
@@ -3548,15 +3551,6 @@ html.is-loading .loader {
     border-top: 1px solid var(--card-line);
   }
 
-  .limits {
-    padding-inline: 16px;
-    padding-block: 64px;
-  }
-
-  .limits__sheet {
-    padding-block: 56px;
-    border-radius: 26px;
-  }
 
   .limits__inner {
     padding-inline: 24px;
@@ -3710,7 +3704,7 @@ html.is-loading .loader {
 
 @media (min-width: 1440px) {
   .sequence {
-    height: 420vh;
+    height: 310vh;
   }
 
   .promo {
