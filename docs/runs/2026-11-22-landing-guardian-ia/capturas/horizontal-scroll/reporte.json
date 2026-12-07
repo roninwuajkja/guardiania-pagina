@@ -1,0 +1,3137 @@
+{
+  "run": "2026-11-22-landing-guardian-ia",
+  "fecha": "2026-12-07",
+  "url": "http://127.0.0.1:4173",
+  "referencia": "https://framer.university/blog/10-scroll-animations-to-make-your-website-stand-out (#9 horizontal sticky, #8 tarjetas 3D, #10 parallax de cordillera conservado)",
+  "alcance": "#acompanar: rail de cuatro momentos gobernado por el scroll vertical en desktop alto; carrusel nativo en móvil y alturas cortas; grid estático con movimiento reducido o sin JS.",
+  "mapeo": {
+    "recorrido": "travel = round(trackWidth - (rail.clientWidth - paddingLeft - paddingRight))",
+    "progreso": "p = clamp((scrollY - (sectionTop - navH)) / travel, 0, 1)",
+    "traslacion": "translate3d(calc(p * travel * -1), 0, 0)",
+    "altura": "100svh - navH + travel + 26svh de margen final",
+    "giro": "rotateY = clamp(distancia al centro / mitad del viewport, -1, 1) * 14deg",
+    "escala": "scale = 1 - |d| * 0.07 (1 en el centro, 0.93 en los bordes)",
+    "profundidad": "translateZ = -|d| * 58px",
+    "perspectiva": "1000px",
+    "texto": "solo la imagen se transforma; el cuerpo de la tarjeta y el heading conservan transform: none"
+  },
+  "resumen": {
+    "1440x900": {
+      "pinned": true,
+      "stageHeight": 812,
+      "sectionHeight": 2282,
+      "travel": "1236px",
+      "controls": "none",
+      "nativeHorizontalScroll": "wheel -> scrollLeft 0",
+      "finalCard": {
+        "x": 748.8,
+        "right": 1353.6,
+        "width": 604.8,
+        "center": 1051.2,
+        "d": 0.46,
+        "full": true,
+        "ry": "6.44deg",
+        "sc": "0.968",
+        "tz": "-26.7px",
+        "offset": "50% 44%",
+        "bodyTransform": "none",
+        "headingTransform": "none",
+        "natural": "900x600",
+        "complete": true
+      },
+      "pageOverflow": 0,
+      "consoleErrors": 0,
+      "snap": null,
+      "swipe": "no aplica"
+    },
+    "2048x1080": {
+      "pinned": true,
+      "stageHeight": 992,
+      "sectionHeight": 2156.8,
+      "travel": "884px",
+      "controls": "none",
+      "nativeHorizontalScroll": "wheel -> scrollLeft 0",
+      "finalCard": {
+        "x": 1264.3,
+        "right": 1904.3,
+        "width": 640,
+        "center": 1584.3,
+        "d": 0.547,
+        "full": true,
+        "ry": "7.66deg",
+        "sc": "0.962",
+        "tz": "-31.7px",
+        "offset": "50% 44%",
+        "bodyTransform": "none",
+        "headingTransform": "none",
+        "natural": "900x600",
+        "complete": true
+      },
+      "pageOverflow": 0,
+      "consoleErrors": 0,
+      "snap": null,
+      "swipe": "no aplica"
+    },
+    "2560x1440": {
+      "pinned": true,
+      "stageHeight": 1352,
+      "sectionHeight": 2610.4,
+      "travel": "884px",
+      "controls": "none",
+      "nativeHorizontalScroll": "wheel -> scrollLeft 0",
+      "finalCard": {
+        "x": 1520.3,
+        "right": 2160.3,
+        "width": 640,
+        "center": 1840.3,
+        "d": 0.438,
+        "full": true,
+        "ry": "6.13deg",
+        "sc": "0.969",
+        "tz": "-25.4px",
+        "offset": "50% 44%",
+        "bodyTransform": "none",
+        "headingTransform": "none",
+        "natural": "900x600",
+        "complete": true
+      },
+      "pageOverflow": 0,
+      "consoleErrors": 0,
+      "snap": null,
+      "swipe": "no aplica"
+    },
+    "1024x768": {
+      "pinned": false,
+      "stageHeight": 666.4,
+      "sectionHeight": 666.4,
+      "travel": "carrusel nativo",
+      "controls": "flex",
+      "nativeHorizontalScroll": "no aplica",
+      "finalCard": {
+        "x": 532.1,
+        "right": 962.2,
+        "width": 430.1,
+        "center": 747.1,
+        "d": 0.459,
+        "full": true,
+        "ry": "0deg",
+        "sc": "1",
+        "tz": "0px",
+        "offset": "50% 44%",
+        "bodyTransform": "none",
+        "headingTransform": "none",
+        "natural": "900x600",
+        "complete": true
+      },
+      "pageOverflow": 0,
+      "consoleErrors": 0,
+      "snap": {
+        "scrollLeft": 0,
+        "snap": "x mandatory"
+      },
+      "swipe": "no aplica"
+    },
+    "390x844": {
+      "pinned": false,
+      "stageHeight": 671.4,
+      "sectionHeight": 671.4,
+      "travel": "carrusel nativo",
+      "controls": "flex",
+      "nativeHorizontalScroll": "no aplica",
+      "finalCard": {
+        "x": 46.4,
+        "right": 366.4,
+        "width": 320,
+        "center": 206.4,
+        "d": 0.058,
+        "full": true,
+        "ry": "0deg",
+        "sc": "1",
+        "tz": "0px",
+        "offset": "50% 44%",
+        "bodyTransform": "none",
+        "headingTransform": "none",
+        "natural": "900x600",
+        "complete": true
+      },
+      "pageOverflow": 0,
+      "consoleErrors": 0,
+      "snap": {
+        "scrollLeft": 0,
+        "snap": "x mandatory"
+      },
+      "swipe": 328
+    }
+  },
+  "viewports": {
+    "1440x900": {
+      "base": {
+        "scrollY": 0,
+        "pinned": true,
+        "p": "0.0000",
+        "travel": "1236px",
+        "section": {
+          "top": 7259.8,
+          "height": 2282
+        },
+        "stageTop": 7259.8,
+        "stageHeight": 812,
+        "nav": 88,
+        "track": {
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "x": 86.4
+        },
+        "rail": {
+          "contentLeft": 86.4,
+          "contentRight": 1353.6,
+          "overflowX": "clip",
+          "snap": "none",
+          "scrollLeft": 0,
+          "maxScroll": 1150
+        },
+        "cards": [
+          {
+            "x": 86.4,
+            "right": 691.2,
+            "width": 604.8,
+            "center": 388.8,
+            "d": -0.46,
+            "full": true,
+            "ry": "-6.44deg",
+            "sc": "0.968",
+            "tz": "-26.7px",
+            "offset": "50% 44%",
+            "bodyTransform": "none",
+            "headingTransform": "none",
+            "natural": "768x512",
+            "complete": true
+          },
+          {
+            "x": 719.2,
+            "right": 1324,
+            "width": 604.8,
+            "center": 1021.6,
+            "d": 0.419,
+            "full": true,
+            "ry": "5.86deg",
+            "sc": "0.971",
+            "tz": "-24.3px",
+            "offset": "50% 44%",
+            "bodyTransform": "none",
+            "headingTransform": "none",
+            "natural": "0x0",
+            "complete": false
+          },
+          {
+            "x": 1352,
+            "right": 1956.8,
+            "width": 604.8,
+            "center": 1654.4,
+            "d": 1.298,
+            "full": false,
+            "ry": "14.00deg",
+            "sc": "0.930",
+            "tz": "-58.0px",
+            "offset": "50% 44%",
+            "bodyTransform": "none",
+            "headingTransform": "none",
+            "natural": "0x0",
+            "complete": false
+          },
+          {
+            "x": 1984.8,
+            "right": 2589.6,
+            "width": 604.8,
+            "center": 2287.2,
+            "d": 2.177,
+            "full": false,
+            "ry": "14.00deg",
+            "sc": "0.930",
+            "tz": "-58.0px",
+            "offset": "50% 44%",
+            "bodyTransform": "none",
+            "headingTransform": "none",
+            "natural": "0x0",
+            "complete": false
+          }
+        ],
+        "doc": {
+          "overflowX": 0,
+          "scrollHeight": 13140,
+          "innerWidth": 1440
+        },
+        "controls": "none"
+      },
+      "stops": {
+        "inicio": {
+          "scrollY": 7172,
+          "pinned": true,
+          "p": "0.0002",
+          "travel": "1236px",
+          "section": {
+            "top": 7259.8,
+            "height": 2282
+          },
+          "stageTop": 88,
+          "stageHeight": 812,
+          "nav": 88,
+          "track": {
+            "transform": "matrix(1, 0, 0, 1, -0.2472, 0)",
+            "x": 86.1
+          },
+          "rail": {
+            "contentLeft": 86.4,
+            "contentRight": 1353.6,
+            "overflowX": "clip",
+            "snap": "none",
+            "scrollLeft": 0,
+            "maxScroll": 1149
+          },
+          "cards": [
+            {
+              "x": 86.1,
+              "right": 690.9,
+              "width": 604.8,
+              "center": 388.5,
+              "d": -0.46,
+              "full": true,
+              "ry": "-6.44deg",
+              "sc": "0.968",
+              "tz": "-26.7px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x512",
+              "complete": true
+            },
+            {
+              "x": 718.9,
+              "right": 1323.7,
+              "width": 604.8,
+              "center": 1021.3,
+              "d": 0.419,
+              "full": true,
+              "ry": "5.86deg",
+              "sc": "0.971",
+              "tz": "-24.3px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 1351.7,
+              "right": 1956.5,
+              "width": 604.8,
+              "center": 1654.1,
+              "d": 1.297,
+              "full": false,
+              "ry": "14.00deg",
+              "sc": "0.930",
+              "tz": "-58.0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 1984.5,
+              "right": 2589.3,
+              "width": 604.8,
+              "center": 2286.9,
+              "d": 2.176,
+              "full": false,
+              "ry": "14.00deg",
+              "sc": "0.930",
+              "tz": "-58.0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "900x600",
+              "complete": true
+            }
+          ],
+          "doc": {
+            "overflowX": 0,
+            "scrollHeight": 13140,
+            "innerWidth": 1440
+          },
+          "controls": "none"
+        },
+        "centro": {
+          "scrollY": 7790,
+          "pinned": true,
+          "p": "0.5002",
+          "travel": "1236px",
+          "section": {
+            "top": 7259.8,
+            "height": 2282
+          },
+          "stageTop": 88,
+          "stageHeight": 812,
+          "nav": 88,
+          "track": {
+            "transform": "matrix(1, 0, 0, 1, -618.247, 0)",
+            "x": -531.9
+          },
+          "rail": {
+            "contentLeft": 86.4,
+            "contentRight": 1353.6,
+            "overflowX": "clip",
+            "snap": "none",
+            "scrollLeft": 0,
+            "maxScroll": 531
+          },
+          "cards": [
+            {
+              "x": -531.9,
+              "right": 72.9,
+              "width": 604.8,
+              "center": -229.5,
+              "d": -1.319,
+              "full": false,
+              "ry": "-14.00deg",
+              "sc": "0.930",
+              "tz": "-58.0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x512",
+              "complete": true
+            },
+            {
+              "x": 100.9,
+              "right": 705.7,
+              "width": 604.8,
+              "center": 403.3,
+              "d": -0.44,
+              "full": true,
+              "ry": "-6.16deg",
+              "sc": "0.969",
+              "tz": "-25.5px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 733.7,
+              "right": 1338.5,
+              "width": 604.8,
+              "center": 1036.1,
+              "d": 0.439,
+              "full": true,
+              "ry": "6.15deg",
+              "sc": "0.969",
+              "tz": "-25.5px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 1366.5,
+              "right": 1971.3,
+              "width": 604.8,
+              "center": 1668.9,
+              "d": 1.318,
+              "full": false,
+              "ry": "14.00deg",
+              "sc": "0.930",
+              "tz": "-58.0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "900x600",
+              "complete": true
+            }
+          ],
+          "doc": {
+            "overflowX": 0,
+            "scrollHeight": 13140,
+            "innerWidth": 1440
+          },
+          "controls": "none"
+        },
+        "final": {
+          "scrollY": 8408,
+          "pinned": true,
+          "p": "1.0000",
+          "travel": "1236px",
+          "section": {
+            "top": 7259.8,
+            "height": 2282
+          },
+          "stageTop": 88,
+          "stageHeight": 812,
+          "nav": 88,
+          "track": {
+            "transform": "matrix(1, 0, 0, 1, -1236, 0)",
+            "x": -1149.6
+          },
+          "rail": {
+            "contentLeft": 86.4,
+            "contentRight": 1353.6,
+            "overflowX": "clip",
+            "snap": "none",
+            "scrollLeft": 0,
+            "maxScroll": 0
+          },
+          "cards": [
+            {
+              "x": -1149.6,
+              "right": -544.8,
+              "width": 604.8,
+              "center": -847.2,
+              "d": -2.177,
+              "full": false,
+              "ry": "-14.00deg",
+              "sc": "0.930",
+              "tz": "-58.0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x512",
+              "complete": true
+            },
+            {
+              "x": -516.8,
+              "right": 88,
+              "width": 604.8,
+              "center": -214.4,
+              "d": -1.298,
+              "full": false,
+              "ry": "-14.00deg",
+              "sc": "0.930",
+              "tz": "-58.0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 116,
+              "right": 720.8,
+              "width": 604.8,
+              "center": 418.4,
+              "d": -0.419,
+              "full": true,
+              "ry": "-5.86deg",
+              "sc": "0.971",
+              "tz": "-24.3px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 748.8,
+              "right": 1353.6,
+              "width": 604.8,
+              "center": 1051.2,
+              "d": 0.46,
+              "full": true,
+              "ry": "6.44deg",
+              "sc": "0.968",
+              "tz": "-26.7px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "900x600",
+              "complete": true
+            }
+          ],
+          "doc": {
+            "overflowX": 0,
+            "scrollHeight": 13140,
+            "innerWidth": 1440
+          },
+          "controls": "none"
+        },
+        "liberado": {
+          "scrollY": 9038,
+          "pinned": true,
+          "p": "1.0000",
+          "travel": "1236px",
+          "section": {
+            "top": 7259.8,
+            "height": 2282
+          },
+          "stageTop": -308.2,
+          "stageHeight": 812,
+          "nav": 88,
+          "track": {
+            "transform": "matrix(1, 0, 0, 1, -1236, 0)",
+            "x": -1149.6
+          },
+          "rail": {
+            "contentLeft": 86.4,
+            "contentRight": 1353.6,
+            "overflowX": "clip",
+            "snap": "none",
+            "scrollLeft": 0,
+            "maxScroll": 0
+          },
+          "cards": [
+            {
+              "x": -1149.6,
+              "right": -544.8,
+              "width": 604.8,
+              "center": -847.2,
+              "d": -2.177,
+              "full": false,
+              "ry": "-14.00deg",
+              "sc": "0.930",
+              "tz": "-58.0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x512",
+              "complete": true
+            },
+            {
+              "x": -516.8,
+              "right": 88,
+              "width": 604.8,
+              "center": -214.4,
+              "d": -1.298,
+              "full": false,
+              "ry": "-14.00deg",
+              "sc": "0.930",
+              "tz": "-58.0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 116,
+              "right": 720.8,
+              "width": 604.8,
+              "center": 418.4,
+              "d": -0.419,
+              "full": true,
+              "ry": "-5.86deg",
+              "sc": "0.971",
+              "tz": "-24.3px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 748.8,
+              "right": 1353.6,
+              "width": 604.8,
+              "center": 1051.2,
+              "d": 0.46,
+              "full": true,
+              "ry": "6.44deg",
+              "sc": "0.968",
+              "tz": "-26.7px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "900x600",
+              "complete": true
+            }
+          ],
+          "doc": {
+            "overflowX": 0,
+            "scrollHeight": 13140,
+            "innerWidth": 1440
+          },
+          "controls": "none"
+        }
+      },
+      "errors": [],
+      "wheelHorizontal": 0,
+      "finalCheck": {
+        "stageTop": 88,
+        "p": "1.0000",
+        "card4": {
+          "x": 748.8,
+          "right": 1353.6,
+          "width": 604.8,
+          "center": 1051.2,
+          "d": 0.46,
+          "full": true,
+          "ry": "6.44deg",
+          "sc": "0.968",
+          "tz": "-26.7px",
+          "offset": "50% 44%",
+          "bodyTransform": "none",
+          "headingTransform": "none",
+          "natural": "900x600",
+          "complete": true
+        },
+        "railRight": 1353.6,
+        "textUpright": true,
+        "pageOverflow": 0,
+        "navOverlap": 0
+      }
+    },
+    "2048x1080": {
+      "base": {
+        "scrollY": 0,
+        "pinned": true,
+        "p": "0.0000",
+        "travel": "884px",
+        "section": {
+          "top": 8235.3,
+          "height": 2156.8
+        },
+        "stageTop": 8235.3,
+        "stageHeight": 992,
+        "nav": 88,
+        "track": {
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "x": 144
+        },
+        "rail": {
+          "contentLeft": 144,
+          "contentRight": 1904,
+          "overflowX": "clip",
+          "snap": "none",
+          "scrollLeft": 0,
+          "maxScroll": 764
+        },
+        "cards": [
+          {
+            "x": 144,
+            "right": 784,
+            "width": 640,
+            "center": 464,
+            "d": -0.547,
+            "full": true,
+            "ry": "-7.66deg",
+            "sc": "0.962",
+            "tz": "-31.7px",
+            "offset": "50% 44%",
+            "bodyTransform": "none",
+            "headingTransform": "none",
+            "natural": "0x0",
+            "complete": false
+          },
+          {
+            "x": 812,
+            "right": 1452,
+            "width": 640,
+            "center": 1132,
+            "d": 0.105,
+            "full": true,
+            "ry": "1.48deg",
+            "sc": "0.993",
+            "tz": "-6.1px",
+            "offset": "50% 44%",
+            "bodyTransform": "none",
+            "headingTransform": "none",
+            "natural": "0x0",
+            "complete": false
+          },
+          {
+            "x": 1480,
+            "right": 2120,
+            "width": 640,
+            "center": 1800,
+            "d": 0.758,
+            "full": false,
+            "ry": "10.61deg",
+            "sc": "0.947",
+            "tz": "-44.0px",
+            "offset": "50% 44%",
+            "bodyTransform": "none",
+            "headingTransform": "none",
+            "natural": "0x0",
+            "complete": false
+          },
+          {
+            "x": 2148,
+            "right": 2788,
+            "width": 640,
+            "center": 2468,
+            "d": 1.41,
+            "full": false,
+            "ry": "14.00deg",
+            "sc": "0.930",
+            "tz": "-58.0px",
+            "offset": "50% 44%",
+            "bodyTransform": "none",
+            "headingTransform": "none",
+            "natural": "0x0",
+            "complete": false
+          }
+        ],
+        "doc": {
+          "overflowX": 0,
+          "scrollHeight": 14042,
+          "innerWidth": 2048
+        },
+        "controls": "none"
+      },
+      "stops": {
+        "inicio": {
+          "scrollY": 8147,
+          "pinned": true,
+          "p": "0.0000",
+          "travel": "884px",
+          "section": {
+            "top": 8235.3,
+            "height": 2156.8
+          },
+          "stageTop": 88.3,
+          "stageHeight": 992,
+          "nav": 88,
+          "track": {
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "x": 144
+          },
+          "rail": {
+            "contentLeft": 144,
+            "contentRight": 1904,
+            "overflowX": "clip",
+            "snap": "none",
+            "scrollLeft": 0,
+            "maxScroll": 764
+          },
+          "cards": [
+            {
+              "x": 144,
+              "right": 784,
+              "width": 640,
+              "center": 464,
+              "d": -0.547,
+              "full": true,
+              "ry": "-7.66deg",
+              "sc": "0.962",
+              "tz": "-31.7px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x512",
+              "complete": true
+            },
+            {
+              "x": 812,
+              "right": 1452,
+              "width": 640,
+              "center": 1132,
+              "d": 0.105,
+              "full": true,
+              "ry": "1.48deg",
+              "sc": "0.993",
+              "tz": "-6.1px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 1480,
+              "right": 2120,
+              "width": 640,
+              "center": 1800,
+              "d": 0.758,
+              "full": false,
+              "ry": "10.61deg",
+              "sc": "0.947",
+              "tz": "-44.0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 2148,
+              "right": 2788,
+              "width": 640,
+              "center": 2468,
+              "d": 1.41,
+              "full": false,
+              "ry": "14.00deg",
+              "sc": "0.930",
+              "tz": "-58.0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "900x600",
+              "complete": true
+            }
+          ],
+          "doc": {
+            "overflowX": 0,
+            "scrollHeight": 14042,
+            "innerWidth": 2048
+          },
+          "controls": "none"
+        },
+        "centro": {
+          "scrollY": 8589,
+          "pinned": true,
+          "p": "0.4997",
+          "travel": "884px",
+          "section": {
+            "top": 8235.3,
+            "height": 2156.8
+          },
+          "stageTop": 88,
+          "stageHeight": 992,
+          "nav": 88,
+          "track": {
+            "transform": "matrix(1, 0, 0, 1, -441.735, 0)",
+            "x": -297.7
+          },
+          "rail": {
+            "contentLeft": 144,
+            "contentRight": 1904,
+            "overflowX": "clip",
+            "snap": "none",
+            "scrollLeft": 0,
+            "maxScroll": 322
+          },
+          "cards": [
+            {
+              "x": -297.7,
+              "right": 342.3,
+              "width": 640,
+              "center": 22.3,
+              "d": -0.978,
+              "full": false,
+              "ry": "-13.70deg",
+              "sc": "0.932",
+              "tz": "-56.7px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x512",
+              "complete": true
+            },
+            {
+              "x": 370.3,
+              "right": 1010.3,
+              "width": 640,
+              "center": 690.3,
+              "d": -0.326,
+              "full": true,
+              "ry": "-4.56deg",
+              "sc": "0.977",
+              "tz": "-18.9px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 1038.3,
+              "right": 1678.3,
+              "width": 640,
+              "center": 1358.3,
+              "d": 0.326,
+              "full": true,
+              "ry": "4.57deg",
+              "sc": "0.977",
+              "tz": "-18.9px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 1706.3,
+              "right": 2346.3,
+              "width": 640,
+              "center": 2026.3,
+              "d": 0.979,
+              "full": false,
+              "ry": "13.70deg",
+              "sc": "0.931",
+              "tz": "-56.8px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "900x600",
+              "complete": true
+            }
+          ],
+          "doc": {
+            "overflowX": 0,
+            "scrollHeight": 14042,
+            "innerWidth": 2048
+          },
+          "controls": "none"
+        },
+        "final": {
+          "scrollY": 9031,
+          "pinned": true,
+          "p": "0.9997",
+          "travel": "884px",
+          "section": {
+            "top": 8235.3,
+            "height": 2156.8
+          },
+          "stageTop": 88,
+          "stageHeight": 992,
+          "nav": 88,
+          "track": {
+            "transform": "matrix(1, 0, 0, 1, -883.735, 0)",
+            "x": -739.7
+          },
+          "rail": {
+            "contentLeft": 144,
+            "contentRight": 1904,
+            "overflowX": "clip",
+            "snap": "none",
+            "scrollLeft": 0,
+            "maxScroll": 0
+          },
+          "cards": [
+            {
+              "x": -739.7,
+              "right": -99.7,
+              "width": 640,
+              "center": -419.7,
+              "d": -1.41,
+              "full": false,
+              "ry": "-14.00deg",
+              "sc": "0.930",
+              "tz": "-58.0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x512",
+              "complete": true
+            },
+            {
+              "x": -71.7,
+              "right": 568.3,
+              "width": 640,
+              "center": 248.3,
+              "d": -0.758,
+              "full": false,
+              "ry": "-10.61deg",
+              "sc": "0.947",
+              "tz": "-43.9px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 596.3,
+              "right": 1236.3,
+              "width": 640,
+              "center": 916.3,
+              "d": -0.105,
+              "full": true,
+              "ry": "-1.47deg",
+              "sc": "0.993",
+              "tz": "-6.1px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 1264.3,
+              "right": 1904.3,
+              "width": 640,
+              "center": 1584.3,
+              "d": 0.547,
+              "full": true,
+              "ry": "7.66deg",
+              "sc": "0.962",
+              "tz": "-31.7px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "900x600",
+              "complete": true
+            }
+          ],
+          "doc": {
+            "overflowX": 0,
+            "scrollHeight": 14042,
+            "innerWidth": 2048
+          },
+          "controls": "none"
+        },
+        "liberado": {
+          "scrollY": 9787,
+          "pinned": true,
+          "p": "1.0000",
+          "travel": "884px",
+          "section": {
+            "top": 8235.3,
+            "height": 2156.8
+          },
+          "stageTop": -387,
+          "stageHeight": 992,
+          "nav": 88,
+          "track": {
+            "transform": "matrix(1, 0, 0, 1, -884, 0)",
+            "x": -740
+          },
+          "rail": {
+            "contentLeft": 144,
+            "contentRight": 1904,
+            "overflowX": "clip",
+            "snap": "none",
+            "scrollLeft": 0,
+            "maxScroll": 0
+          },
+          "cards": [
+            {
+              "x": -740,
+              "right": -100,
+              "width": 640,
+              "center": -420,
+              "d": -1.41,
+              "full": false,
+              "ry": "-14.00deg",
+              "sc": "0.930",
+              "tz": "-58.0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x512",
+              "complete": true
+            },
+            {
+              "x": -72,
+              "right": 568,
+              "width": 640,
+              "center": 248,
+              "d": -0.758,
+              "full": false,
+              "ry": "-10.61deg",
+              "sc": "0.947",
+              "tz": "-44.0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 596,
+              "right": 1236,
+              "width": 640,
+              "center": 916,
+              "d": -0.105,
+              "full": true,
+              "ry": "-1.48deg",
+              "sc": "0.993",
+              "tz": "-6.1px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 1264,
+              "right": 1904,
+              "width": 640,
+              "center": 1584,
+              "d": 0.547,
+              "full": true,
+              "ry": "7.66deg",
+              "sc": "0.962",
+              "tz": "-31.7px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "900x600",
+              "complete": true
+            }
+          ],
+          "doc": {
+            "overflowX": 0,
+            "scrollHeight": 14042,
+            "innerWidth": 2048
+          },
+          "controls": "none"
+        }
+      },
+      "errors": [],
+      "wheelHorizontal": 0,
+      "finalCheck": {
+        "stageTop": 88,
+        "p": "0.9997",
+        "card4": {
+          "x": 1264.3,
+          "right": 1904.3,
+          "width": 640,
+          "center": 1584.3,
+          "d": 0.547,
+          "full": true,
+          "ry": "7.66deg",
+          "sc": "0.962",
+          "tz": "-31.7px",
+          "offset": "50% 44%",
+          "bodyTransform": "none",
+          "headingTransform": "none",
+          "natural": "900x600",
+          "complete": true
+        },
+        "railRight": 1904,
+        "textUpright": true,
+        "pageOverflow": 0,
+        "navOverlap": 0
+      }
+    },
+    "2560x1440": {
+      "base": {
+        "scrollY": 0,
+        "pinned": true,
+        "p": "0.0000",
+        "travel": "884px",
+        "section": {
+          "top": 9387.3,
+          "height": 2610.4
+        },
+        "stageTop": 9387.3,
+        "stageHeight": 1352,
+        "nav": 88,
+        "track": {
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "x": 400
+        },
+        "rail": {
+          "contentLeft": 400,
+          "contentRight": 2160,
+          "overflowX": "clip",
+          "snap": "none",
+          "scrollLeft": 0,
+          "maxScroll": 724
+        },
+        "cards": [
+          {
+            "x": 400,
+            "right": 1040,
+            "width": 640,
+            "center": 720,
+            "d": -0.438,
+            "full": true,
+            "ry": "-6.13deg",
+            "sc": "0.969",
+            "tz": "-25.4px",
+            "offset": "50% 44%",
+            "bodyTransform": "none",
+            "headingTransform": "none",
+            "natural": "0x0",
+            "complete": false
+          },
+          {
+            "x": 1068,
+            "right": 1708,
+            "width": 640,
+            "center": 1388,
+            "d": 0.084,
+            "full": true,
+            "ry": "1.18deg",
+            "sc": "0.994",
+            "tz": "-4.9px",
+            "offset": "50% 44%",
+            "bodyTransform": "none",
+            "headingTransform": "none",
+            "natural": "0x0",
+            "complete": false
+          },
+          {
+            "x": 1736,
+            "right": 2376,
+            "width": 640,
+            "center": 2056,
+            "d": 0.606,
+            "full": true,
+            "ry": "8.49deg",
+            "sc": "0.958",
+            "tz": "-35.2px",
+            "offset": "50% 44%",
+            "bodyTransform": "none",
+            "headingTransform": "none",
+            "natural": "0x0",
+            "complete": false
+          },
+          {
+            "x": 2404,
+            "right": 3044,
+            "width": 640,
+            "center": 2724,
+            "d": 1.128,
+            "full": false,
+            "ry": "14.00deg",
+            "sc": "0.930",
+            "tz": "-58.0px",
+            "offset": "50% 44%",
+            "bodyTransform": "none",
+            "headingTransform": "none",
+            "natural": "0x0",
+            "complete": false
+          }
+        ],
+        "doc": {
+          "overflowX": 0,
+          "scrollHeight": 15648,
+          "innerWidth": 2560
+        },
+        "controls": "none"
+      },
+      "stops": {
+        "inicio": {
+          "scrollY": 9299,
+          "pinned": true,
+          "p": "0.0000",
+          "travel": "884px",
+          "section": {
+            "top": 9387.3,
+            "height": 2610.4
+          },
+          "stageTop": 88.3,
+          "stageHeight": 1352,
+          "nav": 88,
+          "track": {
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "x": 400
+          },
+          "rail": {
+            "contentLeft": 400,
+            "contentRight": 2160,
+            "overflowX": "clip",
+            "snap": "none",
+            "scrollLeft": 0,
+            "maxScroll": 724
+          },
+          "cards": [
+            {
+              "x": 400,
+              "right": 1040,
+              "width": 640,
+              "center": 720,
+              "d": -0.438,
+              "full": true,
+              "ry": "-6.13deg",
+              "sc": "0.969",
+              "tz": "-25.4px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x512",
+              "complete": true
+            },
+            {
+              "x": 1068,
+              "right": 1708,
+              "width": 640,
+              "center": 1388,
+              "d": 0.084,
+              "full": true,
+              "ry": "1.18deg",
+              "sc": "0.994",
+              "tz": "-4.9px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 1736,
+              "right": 2376,
+              "width": 640,
+              "center": 2056,
+              "d": 0.606,
+              "full": true,
+              "ry": "8.49deg",
+              "sc": "0.958",
+              "tz": "-35.2px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 2404,
+              "right": 3044,
+              "width": 640,
+              "center": 2724,
+              "d": 1.128,
+              "full": false,
+              "ry": "14.00deg",
+              "sc": "0.930",
+              "tz": "-58.0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "900x600",
+              "complete": true
+            }
+          ],
+          "doc": {
+            "overflowX": 0,
+            "scrollHeight": 15648,
+            "innerWidth": 2560
+          },
+          "controls": "none"
+        },
+        "centro": {
+          "scrollY": 9741,
+          "pinned": true,
+          "p": "0.4997",
+          "travel": "884px",
+          "section": {
+            "top": 9387.3,
+            "height": 2610.4
+          },
+          "stageTop": 88,
+          "stageHeight": 1352,
+          "nav": 88,
+          "track": {
+            "transform": "matrix(1, 0, 0, 1, -441.735, 0)",
+            "x": -41.7
+          },
+          "rail": {
+            "contentLeft": 400,
+            "contentRight": 2160,
+            "overflowX": "clip",
+            "snap": "none",
+            "scrollLeft": 0,
+            "maxScroll": 282
+          },
+          "cards": [
+            {
+              "x": -41.7,
+              "right": 598.3,
+              "width": 640,
+              "center": 278.3,
+              "d": -0.783,
+              "full": false,
+              "ry": "-10.96deg",
+              "sc": "0.945",
+              "tz": "-45.4px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x512",
+              "complete": true
+            },
+            {
+              "x": 626.3,
+              "right": 1266.3,
+              "width": 640,
+              "center": 946.3,
+              "d": -0.261,
+              "full": true,
+              "ry": "-3.65deg",
+              "sc": "0.982",
+              "tz": "-15.1px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 1294.3,
+              "right": 1934.3,
+              "width": 640,
+              "center": 1614.3,
+              "d": 0.261,
+              "full": true,
+              "ry": "3.66deg",
+              "sc": "0.982",
+              "tz": "-15.1px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 1962.3,
+              "right": 2602.3,
+              "width": 640,
+              "center": 2282.3,
+              "d": 0.783,
+              "full": false,
+              "ry": "10.96deg",
+              "sc": "0.945",
+              "tz": "-45.4px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "900x600",
+              "complete": true
+            }
+          ],
+          "doc": {
+            "overflowX": 0,
+            "scrollHeight": 15648,
+            "innerWidth": 2560
+          },
+          "controls": "none"
+        },
+        "final": {
+          "scrollY": 10183,
+          "pinned": true,
+          "p": "0.9997",
+          "travel": "884px",
+          "section": {
+            "top": 9387.3,
+            "height": 2610.4
+          },
+          "stageTop": 88,
+          "stageHeight": 1352,
+          "nav": 88,
+          "track": {
+            "transform": "matrix(1, 0, 0, 1, -883.735, 0)",
+            "x": -483.7
+          },
+          "rail": {
+            "contentLeft": 400,
+            "contentRight": 2160,
+            "overflowX": "clip",
+            "snap": "none",
+            "scrollLeft": 0,
+            "maxScroll": 0
+          },
+          "cards": [
+            {
+              "x": -483.7,
+              "right": 156.3,
+              "width": 640,
+              "center": -163.7,
+              "d": -1.128,
+              "full": false,
+              "ry": "-14.00deg",
+              "sc": "0.930",
+              "tz": "-58.0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x512",
+              "complete": true
+            },
+            {
+              "x": 184.3,
+              "right": 824.3,
+              "width": 640,
+              "center": 504.3,
+              "d": -0.606,
+              "full": true,
+              "ry": "-8.48deg",
+              "sc": "0.958",
+              "tz": "-35.2px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 852.3,
+              "right": 1492.3,
+              "width": 640,
+              "center": 1172.3,
+              "d": -0.084,
+              "full": true,
+              "ry": "-1.18deg",
+              "sc": "0.994",
+              "tz": "-4.9px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 1520.3,
+              "right": 2160.3,
+              "width": 640,
+              "center": 1840.3,
+              "d": 0.438,
+              "full": true,
+              "ry": "6.13deg",
+              "sc": "0.969",
+              "tz": "-25.4px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "900x600",
+              "complete": true
+            }
+          ],
+          "doc": {
+            "overflowX": 0,
+            "scrollHeight": 15648,
+            "innerWidth": 2560
+          },
+          "controls": "none"
+        },
+        "liberado": {
+          "scrollY": 11191,
+          "pinned": true,
+          "p": "1.0000",
+          "travel": "884px",
+          "section": {
+            "top": 9387.3,
+            "height": 2610.4
+          },
+          "stageTop": -545.4,
+          "stageHeight": 1352,
+          "nav": 88,
+          "track": {
+            "transform": "matrix(1, 0, 0, 1, -884, 0)",
+            "x": -484
+          },
+          "rail": {
+            "contentLeft": 400,
+            "contentRight": 2160,
+            "overflowX": "clip",
+            "snap": "none",
+            "scrollLeft": 0,
+            "maxScroll": 0
+          },
+          "cards": [
+            {
+              "x": -484,
+              "right": 156,
+              "width": 640,
+              "center": -164,
+              "d": -1.128,
+              "full": false,
+              "ry": "-14.00deg",
+              "sc": "0.930",
+              "tz": "-58.0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x512",
+              "complete": true
+            },
+            {
+              "x": 184,
+              "right": 824,
+              "width": 640,
+              "center": 504,
+              "d": -0.606,
+              "full": true,
+              "ry": "-8.49deg",
+              "sc": "0.958",
+              "tz": "-35.2px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 852,
+              "right": 1492,
+              "width": 640,
+              "center": 1172,
+              "d": -0.084,
+              "full": true,
+              "ry": "-1.18deg",
+              "sc": "0.994",
+              "tz": "-4.9px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 1520,
+              "right": 2160,
+              "width": 640,
+              "center": 1840,
+              "d": 0.438,
+              "full": true,
+              "ry": "6.13deg",
+              "sc": "0.969",
+              "tz": "-25.4px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "900x600",
+              "complete": true
+            }
+          ],
+          "doc": {
+            "overflowX": 0,
+            "scrollHeight": 15648,
+            "innerWidth": 2560
+          },
+          "controls": "none"
+        }
+      },
+      "errors": [],
+      "wheelHorizontal": 0,
+      "finalCheck": {
+        "stageTop": 88,
+        "p": "0.9997",
+        "card4": {
+          "x": 1520.3,
+          "right": 2160.3,
+          "width": 640,
+          "center": 1840.3,
+          "d": 0.438,
+          "full": true,
+          "ry": "6.13deg",
+          "sc": "0.969",
+          "tz": "-25.4px",
+          "offset": "50% 44%",
+          "bodyTransform": "none",
+          "headingTransform": "none",
+          "natural": "900x600",
+          "complete": true
+        },
+        "railRight": 2160,
+        "textUpright": true,
+        "pageOverflow": 0,
+        "navOverlap": 0
+      }
+    },
+    "1024x768": {
+      "base": {
+        "scrollY": 0,
+        "pinned": false,
+        "p": "",
+        "travel": "",
+        "section": {
+          "top": 6039,
+          "height": 666.4
+        },
+        "stageTop": 6039,
+        "stageHeight": 666.4,
+        "nav": 88,
+        "track": {
+          "transform": "none",
+          "x": 61.4
+        },
+        "rail": {
+          "contentLeft": 61.4,
+          "contentRight": 962.6,
+          "overflowX": "auto",
+          "snap": "x mandatory",
+          "scrollLeft": 0,
+          "maxScroll": 881
+        },
+        "cards": [
+          {
+            "x": 61.4,
+            "right": 491.5,
+            "width": 430.1,
+            "center": 276.5,
+            "d": -0.46,
+            "full": true,
+            "ry": "0deg",
+            "sc": "1",
+            "tz": "0px",
+            "offset": "50% 44%",
+            "bodyTransform": "none",
+            "headingTransform": "none",
+            "natural": "768x512",
+            "complete": true
+          },
+          {
+            "x": 512,
+            "right": 942.1,
+            "width": 430.1,
+            "center": 727,
+            "d": 0.42,
+            "full": true,
+            "ry": "0deg",
+            "sc": "1",
+            "tz": "0px",
+            "offset": "50% 44%",
+            "bodyTransform": "none",
+            "headingTransform": "none",
+            "natural": "0x0",
+            "complete": false
+          },
+          {
+            "x": 962.5,
+            "right": 1392.6,
+            "width": 430.1,
+            "center": 1177.6,
+            "d": 1.3,
+            "full": false,
+            "ry": "0deg",
+            "sc": "1",
+            "tz": "0px",
+            "offset": "50% 44%",
+            "bodyTransform": "none",
+            "headingTransform": "none",
+            "natural": "0x0",
+            "complete": false
+          },
+          {
+            "x": 1413.1,
+            "right": 1843.2,
+            "width": 430.1,
+            "center": 1628.1,
+            "d": 2.18,
+            "full": false,
+            "ry": "0deg",
+            "sc": "1",
+            "tz": "0px",
+            "offset": "50% 44%",
+            "bodyTransform": "none",
+            "headingTransform": "none",
+            "natural": "0x0",
+            "complete": false
+          }
+        ],
+        "doc": {
+          "overflowX": 0,
+          "scrollHeight": 9915,
+          "innerWidth": 1024
+        },
+        "controls": "flex"
+      },
+      "stops": {
+        "inicio": {
+          "scrollY": 5951,
+          "pinned": false,
+          "p": "",
+          "travel": "",
+          "section": {
+            "top": 6039,
+            "height": 666.4
+          },
+          "stageTop": 88,
+          "stageHeight": 666.4,
+          "nav": 88,
+          "track": {
+            "transform": "none",
+            "x": 61.4
+          },
+          "rail": {
+            "contentLeft": 61.4,
+            "contentRight": 962.6,
+            "overflowX": "auto",
+            "snap": "x mandatory",
+            "scrollLeft": 0,
+            "maxScroll": 881
+          },
+          "cards": [
+            {
+              "x": 61.4,
+              "right": 491.5,
+              "width": 430.1,
+              "center": 276.5,
+              "d": -0.46,
+              "full": true,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x512",
+              "complete": true
+            },
+            {
+              "x": 512,
+              "right": 942.1,
+              "width": 430.1,
+              "center": 727,
+              "d": 0.42,
+              "full": true,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 962.5,
+              "right": 1392.6,
+              "width": 430.1,
+              "center": 1177.6,
+              "d": 1.3,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 1413.1,
+              "right": 1843.2,
+              "width": 430.1,
+              "center": 1628.1,
+              "d": 2.18,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "0x0",
+              "complete": false
+            }
+          ],
+          "doc": {
+            "overflowX": 0,
+            "scrollHeight": 9915,
+            "innerWidth": 1024
+          },
+          "controls": "flex"
+        },
+        "paso-1": {
+          "scrollY": 5951,
+          "pinned": false,
+          "p": "",
+          "travel": "",
+          "section": {
+            "top": 6039,
+            "height": 666.4
+          },
+          "stageTop": 88,
+          "stageHeight": 666.4,
+          "nav": 88,
+          "track": {
+            "transform": "none",
+            "x": -389.6
+          },
+          "rail": {
+            "contentLeft": 61.4,
+            "contentRight": 962.6,
+            "overflowX": "auto",
+            "snap": "x mandatory",
+            "scrollLeft": 451,
+            "maxScroll": 881
+          },
+          "cards": [
+            {
+              "x": -389.6,
+              "right": 40.5,
+              "width": 430.1,
+              "center": -174.5,
+              "d": -1.341,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x512",
+              "complete": true
+            },
+            {
+              "x": 61,
+              "right": 491.1,
+              "width": 430.1,
+              "center": 276,
+              "d": -0.461,
+              "full": true,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 511.5,
+              "right": 941.6,
+              "width": 430.1,
+              "center": 726.6,
+              "d": 0.419,
+              "full": true,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 962.1,
+              "right": 1392.2,
+              "width": 430.1,
+              "center": 1177.1,
+              "d": 1.299,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "900x600",
+              "complete": true
+            }
+          ],
+          "doc": {
+            "overflowX": 0,
+            "scrollHeight": 9915,
+            "innerWidth": 1024
+          },
+          "controls": "flex"
+        },
+        "paso-2": {
+          "scrollY": 5951,
+          "pinned": false,
+          "p": "",
+          "travel": "",
+          "section": {
+            "top": 6039,
+            "height": 666.4
+          },
+          "stageTop": 88,
+          "stageHeight": 666.4,
+          "nav": 88,
+          "track": {
+            "transform": "none",
+            "x": -819.6
+          },
+          "rail": {
+            "contentLeft": 61.4,
+            "contentRight": 962.6,
+            "overflowX": "auto",
+            "snap": "x mandatory",
+            "scrollLeft": 881,
+            "maxScroll": 881
+          },
+          "cards": [
+            {
+              "x": -819.6,
+              "right": -389.5,
+              "width": 430.1,
+              "center": -604.5,
+              "d": -2.181,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x512",
+              "complete": true
+            },
+            {
+              "x": -369,
+              "right": 61.1,
+              "width": 430.1,
+              "center": -154,
+              "d": -1.301,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 81.5,
+              "right": 511.6,
+              "width": 430.1,
+              "center": 296.6,
+              "d": -0.421,
+              "full": true,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 532.1,
+              "right": 962.2,
+              "width": 430.1,
+              "center": 747.1,
+              "d": 0.459,
+              "full": true,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "900x600",
+              "complete": true
+            }
+          ],
+          "doc": {
+            "overflowX": 0,
+            "scrollHeight": 9915,
+            "innerWidth": 1024
+          },
+          "controls": "flex"
+        },
+        "centro": {
+          "scrollY": 5951,
+          "pinned": false,
+          "p": "",
+          "travel": "",
+          "section": {
+            "top": 6039,
+            "height": 666.4
+          },
+          "stageTop": 88,
+          "stageHeight": 666.4,
+          "nav": 88,
+          "track": {
+            "transform": "none",
+            "x": -819.6
+          },
+          "rail": {
+            "contentLeft": 61.4,
+            "contentRight": 962.6,
+            "overflowX": "auto",
+            "snap": "x mandatory",
+            "scrollLeft": 881,
+            "maxScroll": 881
+          },
+          "cards": [
+            {
+              "x": -819.6,
+              "right": -389.5,
+              "width": 430.1,
+              "center": -604.5,
+              "d": -2.181,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x512",
+              "complete": true
+            },
+            {
+              "x": -369,
+              "right": 61.1,
+              "width": 430.1,
+              "center": -154,
+              "d": -1.301,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 81.5,
+              "right": 511.6,
+              "width": 430.1,
+              "center": 296.6,
+              "d": -0.421,
+              "full": true,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 532.1,
+              "right": 962.2,
+              "width": 430.1,
+              "center": 747.1,
+              "d": 0.459,
+              "full": true,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "900x600",
+              "complete": true
+            }
+          ],
+          "doc": {
+            "overflowX": 0,
+            "scrollHeight": 9915,
+            "innerWidth": 1024
+          },
+          "controls": "flex"
+        }
+      },
+      "errors": [],
+      "snap": {
+        "scrollLeft": 0,
+        "snap": "x mandatory"
+      },
+      "swipe": null
+    },
+    "390x844": {
+      "base": {
+        "scrollY": 0,
+        "pinned": false,
+        "p": "",
+        "travel": "",
+        "section": {
+          "top": 6524.7,
+          "height": 671.4
+        },
+        "stageTop": 6524.7,
+        "stageHeight": 671.4,
+        "nav": 64,
+        "track": {
+          "transform": "none",
+          "x": 23.4
+        },
+        "rail": {
+          "contentLeft": 23.4,
+          "contentRight": 366.6,
+          "overflowX": "auto",
+          "snap": "x mandatory",
+          "scrollLeft": 0,
+          "maxScroll": 961
+        },
+        "cards": [
+          {
+            "x": 23.4,
+            "right": 343.4,
+            "width": 320,
+            "center": 183.4,
+            "d": -0.06,
+            "full": true,
+            "ry": "0deg",
+            "sc": "1",
+            "tz": "0px",
+            "offset": "50% 44%",
+            "bodyTransform": "none",
+            "headingTransform": "none",
+            "natural": "768x512",
+            "complete": true
+          },
+          {
+            "x": 351.4,
+            "right": 671.4,
+            "width": 320,
+            "center": 511.4,
+            "d": 1.623,
+            "full": false,
+            "ry": "0deg",
+            "sc": "1",
+            "tz": "0px",
+            "offset": "50% 44%",
+            "bodyTransform": "none",
+            "headingTransform": "none",
+            "natural": "0x0",
+            "complete": false
+          },
+          {
+            "x": 679.4,
+            "right": 999.4,
+            "width": 320,
+            "center": 839.4,
+            "d": 3.305,
+            "full": false,
+            "ry": "0deg",
+            "sc": "1",
+            "tz": "0px",
+            "offset": "50% 44%",
+            "bodyTransform": "none",
+            "headingTransform": "none",
+            "natural": "0x0",
+            "complete": false
+          },
+          {
+            "x": 1007.4,
+            "right": 1327.4,
+            "width": 320,
+            "center": 1167.4,
+            "d": 4.987,
+            "full": false,
+            "ry": "0deg",
+            "sc": "1",
+            "tz": "0px",
+            "offset": "50% 44%",
+            "bodyTransform": "none",
+            "headingTransform": "none",
+            "natural": "0x0",
+            "complete": false
+          }
+        ],
+        "doc": {
+          "overflowX": 0,
+          "scrollHeight": 11422,
+          "innerWidth": 390
+        },
+        "controls": "flex"
+      },
+      "stops": {
+        "inicio": {
+          "scrollY": 6461,
+          "pinned": false,
+          "p": "",
+          "travel": "",
+          "section": {
+            "top": 6524.7,
+            "height": 671.4
+          },
+          "stageTop": 63.7,
+          "stageHeight": 671.4,
+          "nav": 64,
+          "track": {
+            "transform": "none",
+            "x": 23.4
+          },
+          "rail": {
+            "contentLeft": 23.4,
+            "contentRight": 366.6,
+            "overflowX": "auto",
+            "snap": "x mandatory",
+            "scrollLeft": 0,
+            "maxScroll": 961
+          },
+          "cards": [
+            {
+              "x": 23.4,
+              "right": 343.4,
+              "width": 320,
+              "center": 183.4,
+              "d": -0.06,
+              "full": true,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x512",
+              "complete": true
+            },
+            {
+              "x": 351.4,
+              "right": 671.4,
+              "width": 320,
+              "center": 511.4,
+              "d": 1.623,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 679.4,
+              "right": 999.4,
+              "width": 320,
+              "center": 839.4,
+              "d": 3.305,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": false
+            },
+            {
+              "x": 1007.4,
+              "right": 1327.4,
+              "width": 320,
+              "center": 1167.4,
+              "d": 4.987,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "0x0",
+              "complete": false
+            }
+          ],
+          "doc": {
+            "overflowX": 0,
+            "scrollHeight": 11422,
+            "innerWidth": 390
+          },
+          "controls": "flex"
+        },
+        "paso-1": {
+          "scrollY": 6461,
+          "pinned": false,
+          "p": "",
+          "travel": "",
+          "section": {
+            "top": 6524.7,
+            "height": 671.4
+          },
+          "stageTop": 63.7,
+          "stageHeight": 671.4,
+          "nav": 64,
+          "track": {
+            "transform": "none",
+            "x": -304.6
+          },
+          "rail": {
+            "contentLeft": 23.4,
+            "contentRight": 366.6,
+            "overflowX": "auto",
+            "snap": "x mandatory",
+            "scrollLeft": 328,
+            "maxScroll": 961
+          },
+          "cards": [
+            {
+              "x": -304.6,
+              "right": 15.4,
+              "width": 320,
+              "center": -144.6,
+              "d": -1.742,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x512",
+              "complete": true
+            },
+            {
+              "x": 23.4,
+              "right": 343.4,
+              "width": 320,
+              "center": 183.4,
+              "d": -0.06,
+              "full": true,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 351.4,
+              "right": 671.4,
+              "width": 320,
+              "center": 511.4,
+              "d": 1.623,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 679.4,
+              "right": 999.4,
+              "width": 320,
+              "center": 839.4,
+              "d": 3.305,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "0x0",
+              "complete": false
+            }
+          ],
+          "doc": {
+            "overflowX": 0,
+            "scrollHeight": 11422,
+            "innerWidth": 390
+          },
+          "controls": "flex"
+        },
+        "paso-2": {
+          "scrollY": 6461,
+          "pinned": false,
+          "p": "",
+          "travel": "",
+          "section": {
+            "top": 6524.7,
+            "height": 671.4
+          },
+          "stageTop": 63.7,
+          "stageHeight": 671.4,
+          "nav": 64,
+          "track": {
+            "transform": "none",
+            "x": -632.6
+          },
+          "rail": {
+            "contentLeft": 23.4,
+            "contentRight": 366.6,
+            "overflowX": "auto",
+            "snap": "x mandatory",
+            "scrollLeft": 656,
+            "maxScroll": 961
+          },
+          "cards": [
+            {
+              "x": -632.6,
+              "right": -312.6,
+              "width": 320,
+              "center": -472.6,
+              "d": -3.424,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x512",
+              "complete": true
+            },
+            {
+              "x": -304.6,
+              "right": 15.4,
+              "width": 320,
+              "center": -144.6,
+              "d": -1.742,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 23.4,
+              "right": 343.4,
+              "width": 320,
+              "center": 183.4,
+              "d": -0.06,
+              "full": true,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 351.4,
+              "right": 671.4,
+              "width": 320,
+              "center": 511.4,
+              "d": 1.623,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "900x600",
+              "complete": true
+            }
+          ],
+          "doc": {
+            "overflowX": 0,
+            "scrollHeight": 11422,
+            "innerWidth": 390
+          },
+          "controls": "flex"
+        },
+        "centro": {
+          "scrollY": 6461,
+          "pinned": false,
+          "p": "",
+          "travel": "",
+          "section": {
+            "top": 6524.7,
+            "height": 671.4
+          },
+          "stageTop": 63.7,
+          "stageHeight": 671.4,
+          "nav": 64,
+          "track": {
+            "transform": "none",
+            "x": -632.6
+          },
+          "rail": {
+            "contentLeft": 23.4,
+            "contentRight": 366.6,
+            "overflowX": "auto",
+            "snap": "x mandatory",
+            "scrollLeft": 656,
+            "maxScroll": 961
+          },
+          "cards": [
+            {
+              "x": -632.6,
+              "right": -312.6,
+              "width": 320,
+              "center": -472.6,
+              "d": -3.424,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x512",
+              "complete": true
+            },
+            {
+              "x": -304.6,
+              "right": 15.4,
+              "width": 320,
+              "center": -144.6,
+              "d": -1.742,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 23.4,
+              "right": 343.4,
+              "width": 320,
+              "center": 183.4,
+              "d": -0.06,
+              "full": true,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 351.4,
+              "right": 671.4,
+              "width": 320,
+              "center": 511.4,
+              "d": 1.623,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "900x600",
+              "complete": true
+            }
+          ],
+          "doc": {
+            "overflowX": 0,
+            "scrollHeight": 11422,
+            "innerWidth": 390
+          },
+          "controls": "flex"
+        },
+        "paso-3": {
+          "scrollY": 6461,
+          "pinned": false,
+          "p": "",
+          "travel": "",
+          "section": {
+            "top": 6524.7,
+            "height": 671.4
+          },
+          "stageTop": 63.7,
+          "stageHeight": 671.4,
+          "nav": 64,
+          "track": {
+            "transform": "none",
+            "x": -937.6
+          },
+          "rail": {
+            "contentLeft": 23.4,
+            "contentRight": 366.6,
+            "overflowX": "auto",
+            "snap": "x mandatory",
+            "scrollLeft": 961,
+            "maxScroll": 961
+          },
+          "cards": [
+            {
+              "x": -937.6,
+              "right": -617.6,
+              "width": 320,
+              "center": -777.6,
+              "d": -4.988,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x512",
+              "complete": true
+            },
+            {
+              "x": -609.6,
+              "right": -289.6,
+              "width": 320,
+              "center": -449.6,
+              "d": -3.306,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": -281.6,
+              "right": 38.4,
+              "width": 320,
+              "center": -121.6,
+              "d": -1.624,
+              "full": false,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "768x1024",
+              "complete": true
+            },
+            {
+              "x": 46.4,
+              "right": 366.4,
+              "width": 320,
+              "center": 206.4,
+              "d": 0.058,
+              "full": true,
+              "ry": "0deg",
+              "sc": "1",
+              "tz": "0px",
+              "offset": "50% 44%",
+              "bodyTransform": "none",
+              "headingTransform": "none",
+              "natural": "900x600",
+              "complete": true
+            }
+          ],
+          "doc": {
+            "overflowX": 0,
+            "scrollHeight": 11422,
+            "innerWidth": 390
+          },
+          "controls": "flex"
+        }
+      },
+      "errors": [],
+      "snap": {
+        "scrollLeft": 0,
+        "snap": "x mandatory"
+      },
+      "swipe": 328
+    }
+  },
+  "centrado": {
+    "card2": {
+      "scrollY": 7473,
+      "targetShift": 301.6,
+      "p": "0.2437",
+      "centerX": 720.4,
+      "ry": "0.01deg",
+      "sc": "1.000",
+      "tz": "-0.0px",
+      "matrix": {
+        "m11": 1,
+        "m13": -0.0002,
+        "m43": 0
+      },
+      "bodyTransform": "none"
+    },
+    "card3": {
+      "scrollY": 8106,
+      "targetShift": 934.4,
+      "p": "0.7558",
+      "centerX": 720.2,
+      "ry": "0.00deg",
+      "sc": "1.000",
+      "tz": "-0.0px",
+      "matrix": {
+        "m11": 1,
+        "m13": 0,
+        "m43": 0
+      },
+      "bodyTransform": "none"
+    }
+  },
+  "axe": {
+    "1440x900": {
+      "section": [],
+      "full": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 2,
+          "targets": [
+            "#send-title",
+            ".limits__close"
+          ]
+        }
+      ]
+    },
+    "390x844": {
+      "section": [],
+      "full": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 1,
+          "targets": [
+            ".limits__close"
+          ]
+        }
+      ]
+    }
+  },
+  "fallbacks": {
+    "reduced-1440x900": {
+      "jsOk": true,
+      "motion": "reduce",
+      "pinned": false,
+      "sectionHeight": 1272,
+      "stagePosition": "relative",
+      "gridColumns": "621.609px 621.609px",
+      "railOverflow": "visible",
+      "railTabIndex": -1,
+      "controls": "none",
+      "overflowX": 0,
+      "cards": [
+        {
+          "width": 622,
+          "left": 86,
+          "right": 708,
+          "text": "Acuerden el vínculo",
+          "imgNatural": "768x512",
+          "imgComplete": true,
+          "imgTransform": "none"
+        },
+        {
+          "width": 622,
+          "left": 732,
+          "right": 1354,
+          "text": "Lean la señal en contexto",
+          "imgNatural": "768x1024",
+          "imgComplete": true,
+          "imgTransform": "none"
+        },
+        {
+          "width": 622,
+          "left": 86,
+          "right": 708,
+          "text": "Hablen de lo ocurrido",
+          "imgNatural": "768x1024",
+          "imgComplete": true,
+          "imgTransform": "none"
+        },
+        {
+          "width": 622,
+          "left": 732,
+          "right": 1354,
+          "text": "Hagan una pausa",
+          "imgNatural": "900x600",
+          "imgComplete": true,
+          "imgTransform": "none"
+        }
+      ],
+      "errors": []
+    },
+    "reduced-390x844": {
+      "jsOk": true,
+      "motion": "reduce",
+      "pinned": false,
+      "sectionHeight": 1561,
+      "stagePosition": "relative",
+      "gridColumns": "343.219px",
+      "railOverflow": "visible",
+      "railTabIndex": -1,
+      "controls": "none",
+      "overflowX": 0,
+      "cards": [
+        {
+          "width": 343,
+          "left": 23,
+          "right": 367,
+          "text": "Acuerden el vínculo",
+          "imgNatural": "768x512",
+          "imgComplete": true,
+          "imgTransform": "none"
+        },
+        {
+          "width": 343,
+          "left": 23,
+          "right": 367,
+          "text": "Lean la señal en contexto",
+          "imgNatural": "768x1024",
+          "imgComplete": true,
+          "imgTransform": "none"
+        },
+        {
+          "width": 343,
+          "left": 23,
+          "right": 367,
+          "text": "Hablen de lo ocurrido",
+          "imgNatural": "768x1024",
+          "imgComplete": true,
+          "imgTransform": "none"
+        },
+        {
+          "width": 343,
+          "left": 23,
+          "right": 367,
+          "text": "Hagan una pausa",
+          "imgNatural": "900x600",
+          "imgComplete": true,
+          "imgTransform": "none"
+        }
+      ],
+      "errors": []
+    },
+    "nojs-1440x900": {
+      "jsOk": false,
+      "motion": "auto",
+      "pinned": false,
+      "sectionHeight": 1272,
+      "stagePosition": "relative",
+      "gridColumns": "621.609px 621.609px",
+      "railOverflow": "visible",
+      "railTabIndex": -1,
+      "controls": "none",
+      "overflowX": 0,
+      "cards": [
+        {
+          "width": 622,
+          "left": 86,
+          "right": 708,
+          "text": "Acuerden el vínculo",
+          "imgNatural": "768x512",
+          "imgComplete": true,
+          "imgTransform": "none"
+        },
+        {
+          "width": 622,
+          "left": 732,
+          "right": 1354,
+          "text": "Lean la señal en contexto",
+          "imgNatural": "768x1024",
+          "imgComplete": true,
+          "imgTransform": "none"
+        },
+        {
+          "width": 622,
+          "left": 86,
+          "right": 708,
+          "text": "Hablen de lo ocurrido",
+          "imgNatural": "768x1024",
+          "imgComplete": true,
+          "imgTransform": "none"
+        },
+        {
+          "width": 622,
+          "left": 732,
+          "right": 1354,
+          "text": "Hagan una pausa",
+          "imgNatural": "900x600",
+          "imgComplete": true,
+          "imgTransform": "none"
+        }
+      ]
+    },
+    "nojs-390x844": {
+      "jsOk": false,
+      "motion": "auto",
+      "pinned": false,
+      "sectionHeight": 1561,
+      "stagePosition": "relative",
+      "gridColumns": "343.219px",
+      "railOverflow": "visible",
+      "railTabIndex": -1,
+      "controls": "none",
+      "overflowX": 0,
+      "cards": [
+        {
+          "width": 343,
+          "left": 23,
+          "right": 367,
+          "text": "Acuerden el vínculo",
+          "imgNatural": "768x512",
+          "imgComplete": true,
+          "imgTransform": "none"
+        },
+        {
+          "width": 343,
+          "left": 23,
+          "right": 367,
+          "text": "Lean la señal en contexto",
+          "imgNatural": "768x1024",
+          "imgComplete": true,
+          "imgTransform": "none"
+        },
+        {
+          "width": 343,
+          "left": 23,
+          "right": 367,
+          "text": "Hablen de lo ocurrido",
+          "imgNatural": "768x1024",
+          "imgComplete": true,
+          "imgTransform": "none"
+        },
+        {
+          "width": 343,
+          "left": 23,
+          "right": 367,
+          "text": "Hagan una pausa",
+          "imgNatural": "900x600",
+          "imgComplete": true,
+          "imgTransform": "none"
+        }
+      ]
+    },
+    "archivos": [
+      {
+        "mode": "reduce",
+        "vp": "1440x900",
+        "top": 6136,
+        "height": 1272,
+        "nav": 88
+      },
+      {
+        "mode": "reduce",
+        "vp": "390x844",
+        "top": 6525,
+        "height": 1561,
+        "nav": 88
+      },
+      {
+        "mode": "nojs",
+        "vp": "1440x900",
+        "top": 6176,
+        "height": 1272,
+        "nav": 42
+      },
+      {
+        "mode": "nojs",
+        "vp": "390x844",
+        "top": 6525,
+        "height": 1561,
+        "nav": 42
+      }
+    ]
+  },
+  "checks": {
+    "html-validate": "npx --yes html-validate@11.21.1 index.html legal.html -> exit 0",
+    "css-tree": "css-tree 3.2.1 sobre tokens.css, base.css, sections.css y motion.css -> 4/4 OK",
+    "node-check": "node --check scripts/main.js -> exit 0",
+    "consola": "0 errores en 1440x900, 2048x1080, 2560x1440, 1024x768 y 390x844",
+    "requests": "0 solicitudes fallidas en los cinco viewports",
+    "axe-baseline": "La pagina completa conserva la unica violacion preexistente color-contrast (2 nodos a 1440, 1 a 390, fuera de #acompanar); #acompanar queda en 0."
+  },
+  "capturas": {
+    "recorrido": [
+      "1440x900-acompanar-inicio.png",
+      "1440x900-acompanar-centro.png",
+      "1440x900-acompanar-final.png",
+      "2048x1080-acompanar-inicio.png",
+      "2048x1080-acompanar-centro.png",
+      "2048x1080-acompanar-final.png",
+      "390x844-acompanar-inicio.png",
+      "390x844-acompanar-centro.png",
+      "390x844-acompanar-final.png"
+    ],
+    "adicionales": [
+      "1024x768-acompanar-inicio/paso-1/paso-2/final.png",
+      "2560x1440-acompanar-inicio/centro/final.png",
+      "1440x900-acompanar-liberado.png (y versiones 2048/2560)",
+      "1440x900-acompanar-centrada-2.png",
+      "1440x900-acompanar-centrada-3.png",
+      "390x844-acompanar-swipe.png",
+      "390x844-acompanar-rail-scrollbar.png"
+    ],
+    "fallbacks": [
+      "1440x900-acompanar-reduce-section.png",
+      "390x844-acompanar-reduce-section.png",
+      "1440x900-acompanar-nojs-section.png",
+      "390x844-acompanar-nojs-section.png",
+      "1440x900-acompanar-reduce-top.png",
+      "390x844-acompanar-reduce-top.png",
+      "1440x900-acompanar-nojs-top.png",
+      "390x844-acompanar-nojs-top.png"
+    ]
+  }
+}

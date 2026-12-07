@@ -1,0 +1,233 @@
+{
+  "1440x900": {
+    "section": [],
+    "full": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": 2,
+        "targets": [
+          "#send-title",
+          ".limits__close"
+        ]
+      }
+    ]
+  },
+  "390x844": {
+    "section": [],
+    "full": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": 1,
+        "targets": [
+          ".limits__close"
+        ]
+      }
+    ]
+  },
+  "reduced-1440x900": {
+    "jsOk": true,
+    "motion": "reduce",
+    "pinned": false,
+    "sectionHeight": 1272,
+    "stagePosition": "relative",
+    "gridColumns": "621.609px 621.609px",
+    "railOverflow": "visible",
+    "railTabIndex": -1,
+    "controls": "none",
+    "overflowX": 0,
+    "cards": [
+      {
+        "width": 622,
+        "left": 86,
+        "right": 708,
+        "text": "Acuerden el vínculo",
+        "imgNatural": "768x512",
+        "imgComplete": true,
+        "imgTransform": "none"
+      },
+      {
+        "width": 622,
+        "left": 732,
+        "right": 1354,
+        "text": "Lean la señal en contexto",
+        "imgNatural": "768x1024",
+        "imgComplete": true,
+        "imgTransform": "none"
+      },
+      {
+        "width": 622,
+        "left": 86,
+        "right": 708,
+        "text": "Hablen de lo ocurrido",
+        "imgNatural": "768x1024",
+        "imgComplete": true,
+        "imgTransform": "none"
+      },
+      {
+        "width": 622,
+        "left": 732,
+        "right": 1354,
+        "text": "Hagan una pausa",
+        "imgNatural": "900x600",
+        "imgComplete": true,
+        "imgTransform": "none"
+      }
+    ],
+    "errors": []
+  },
+  "reduced-390x844": {
+    "jsOk": true,
+    "motion": "reduce",
+    "pinned": false,
+    "sectionHeight": 1561,
+    "stagePosition": "relative",
+    "gridColumns": "343.219px",
+    "railOverflow": "visible",
+    "railTabIndex": -1,
+    "controls": "none",
+    "overflowX": 0,
+    "cards": [
+      {
+        "width": 343,
+        "left": 23,
+        "right": 367,
+        "text": "Acuerden el vínculo",
+        "imgNatural": "768x512",
+        "imgComplete": true,
+        "imgTransform": "none"
+      },
+      {
+        "width": 343,
+        "left": 23,
+        "right": 367,
+        "text": "Lean la señal en contexto",
+        "imgNatural": "768x1024",
+        "imgComplete": true,
+        "imgTransform": "none"
+      },
+      {
+        "width": 343,
+        "left": 23,
+        "right": 367,
+        "text": "Hablen de lo ocurrido",
+        "imgNatural": "768x1024",
+        "imgComplete": true,
+        "imgTransform": "none"
+      },
+      {
+        "width": 343,
+        "left": 23,
+        "right": 367,
+        "text": "Hagan una pausa",
+        "imgNatural": "900x600",
+        "imgComplete": true,
+        "imgTransform": "none"
+      }
+    ],
+    "errors": []
+  },
+  "nojs-1440x900": {
+    "jsOk": false,
+    "motion": "auto",
+    "pinned": false,
+    "sectionHeight": 1272,
+    "stagePosition": "relative",
+    "gridColumns": "621.609px 621.609px",
+    "railOverflow": "visible",
+    "railTabIndex": -1,
+    "controls": "none",
+    "overflowX": 0,
+    "cards": [
+      {
+        "width": 622,
+        "left": 86,
+        "right": 708,
+        "text": "Acuerden el vínculo",
+        "imgNatural": "768x512",
+        "imgComplete": true,
+        "imgTransform": "none"
+      },
+      {
+        "width": 622,
+        "left": 732,
+        "right": 1354,
+        "text": "Lean la señal en contexto",
+        "imgNatural": "768x1024",
+        "imgComplete": true,
+        "imgTransform": "none"
+      },
+      {
+        "width": 622,
+        "left": 86,
+        "right": 708,
+        "text": "Hablen de lo ocurrido",
+        "imgNatural": "768x1024",
+        "imgComplete": true,
+        "imgTransform": "none"
+      },
+      {
+        "width": 622,
+        "left": 732,
+        "right": 1354,
+        "text": "Hagan una pausa",
+        "imgNatural": "900x600",
+        "imgComplete": true,
+        "imgTransform": "none"
+      }
+    ]
+  },
+  "nojs-390x844": {
+    "jsOk": false,
+    "motion": "auto",
+    "pinned": false,
+    "sectionHeight": 1561,
+    "stagePosition": "relative",
+    "gridColumns": "343.219px",
+    "railOverflow": "visible",
+    "railTabIndex": -1,
+    "controls": "none",
+    "overflowX": 0,
+    "cards": [
+      {
+        "width": 343,
+        "left": 23,
+        "right": 367,
+        "text": "Acuerden el vínculo",
+        "imgNatural": "768x512",
+        "imgComplete": true,
+        "imgTransform": "none"
+      },
+      {
+        "width": 343,
+        "left": 23,
+        "right": 367,
+        "text": "Lean la señal en contexto",
+        "imgNatural": "768x1024",
+        "imgComplete": true,
+        "imgTransform": "none"
+      },
+      {
+        "width": 343,
+        "left": 23,
+        "right": 367,
+        "text": "Hablen de lo ocurrido",
+        "imgNatural": "768x1024",
+        "imgComplete": true,
+        "imgTransform": "none"
+      },
+      {
+        "width": 343,
+        "left": 23,
+        "right": 367,
+        "text": "Hagan una pausa",
+        "imgNatural": "900x600",
+        "imgComplete": true,
+        "imgTransform": "none"
+      }
+    ]
+  }
+}

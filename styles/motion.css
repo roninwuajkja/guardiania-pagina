@@ -72,16 +72,6 @@
   to { translate: 0 calc(-1 * var(--depth)); }
 }
 
-@keyframes landscape-spiral {
-  0% {
-    transform: rotateZ(var(--arc)) translateY(54px) translateZ(-110px) rotateY(-28deg);
-  }
-  36% {
-    transform: rotateZ(calc(-0.38 * var(--arc))) translateY(-12px) translateZ(-30px) rotateY(11deg);
-  }
-  65%, 100% { transform: none; }
-}
-
 @keyframes gallery-bars {
   from { transform: scaleY(0.08); }
   to { transform: scaleY(1); }
@@ -176,26 +166,10 @@
       mask-image: linear-gradient(transparent 60%, black 81%);
     }
 
-    @media (min-width: 900px) and (min-height: 820px) {
-      html[data-motion="auto"] .scroll-landscape {
-        min-height: 116svh;
-      }
-
-      html[data-motion="auto"] .scroll-landscape__stage {
-        position: sticky;
-        top: var(--nav-h);
-        min-height: calc(100svh - var(--nav-h));
-      }
-
-      html[data-motion="auto"] .scroll-landscape__track img {
-        --arc: -9deg;
-        animation: landscape-spiral linear both;
-        animation-timeline: --landscape;
-        animation-range: cover 20% cover 68%;
-      }
-
-      html[data-motion="auto"] .scroll-landscape__track img:nth-child(2) { --arc: 7deg; }
-      html[data-motion="auto"] .scroll-landscape__track img:nth-child(3) { --arc: 14deg; }
+    /* While the rail is pinned, the ridge follows the horizontal journey. */
+    html[data-motion="auto"] .scroll-landscape.is-pinned .scroll-landscape__layer {
+      animation: none;
+      translate: 0 calc((0.5 - var(--lscape-p, 0)) * 2 * var(--depth, 0px));
     }
 
     html[data-motion="auto"] .hero__portrait {

@@ -325,6 +325,130 @@
     });
   });
 
+  /* Acompañar: horizontal journey tied to the page scroll on tall desktops. */
+  const landscape = document.querySelector(".scroll-landscape");
+  const landscapeRail = landscape ? landscape.querySelector(".scroll-landscape__rail") : null;
+  const landscapeTrack = landscape ? landscape.querySelector(".scroll-landscape__track") : null;
+  const landscapeCards = landscapeTrack ? Array.from(landscapeTrack.children) : [];
+  const landscapeMedia = landscapeCards.map((card) => ({
+    center: 0,
+    img: card.querySelector("img")
+  }));
+  const landscapeQuery = window.matchMedia("(min-width: 900px) and (min-height: 820px)");
+  const landscapeAngle = 14;
+  const landscapeFullScale = 0.93;
+  const landscapeDepth = 58;
+  let landscapePinned = false;
+  let landscapeMetrics = null;
+  let landscapeTravel = 0;
+  let landscapeLastP = -1;
+  let landscapePrimed = false;
+  let resyncCarousel = null;
+
+  function primeLandscapeMedia() {
+    if (landscapePrimed) return;
+    landscapePrimed = true;
+    landscapeMedia.forEach(({ img }) => {
+      if (img) img.loading = "eager";
+    });
+  }
+
+  function setLandscapePinned(pinned) {
+    if (!landscape) return;
+    landscapePinned = pinned;
+    landscape.classList.toggle("is-pinned", pinned);
+
+    if (pinned) {
+      if (resyncCarousel) resyncCarousel();
+      return;
+    }
+
+    landscape.style.removeProperty("--lscape-travel");
+    landscape.style.removeProperty("--lscape-p");
+    landscapeMedia.forEach(({ img }) => {
+      if (!img) return;
+      img.style.removeProperty("--lscape-ry");
+      img.style.removeProperty("--lscape-sc");
+      img.style.removeProperty("--lscape-tz");
+    });
+    if (resyncCarousel) resyncCarousel();
+  }
+
+  function measureLandscape() {
+    if (!landscape || !landscapeRail || !landscapeTrack) return;
+
+    const wasPinned = landscapePinned;
+    const pinned = motionEnabled() && landscapeQuery.matches;
+    setLandscapePinned(pinned);
+    landscapeMetrics = null;
+    landscapeLastP = -1;
+
+    if (!pinned) {
+      if (wasPinned) landscapeRail.scrollLeft = 0;
+      return;
+    }
+
+    landscapeRail.scrollLeft = 0;
+    landscape.style.setProperty("--lscape-p", "0");
+
+    const railStyles = window.getComputedStyle(landscapeRail);
+    const padLeft = parseFloat(railStyles.paddingLeft) || 0;
+    const padRight = parseFloat(railStyles.paddingRight) || 0;
+    const visible = Math.max(0, landscapeRail.clientWidth - padLeft - padRight);
+    const trackWidth = landscapeTrack.getBoundingClientRect().width;
+    landscapeTravel = Math.max(0, Math.round(trackWidth - visible));
+
+    if (landscapeTravel < 24) {
+      setLandscapePinned(false);
+      landscapeRail.scrollLeft = 0;
+      return;
+    }
+
+    landscape.style.setProperty("--lscape-travel", `${landscapeTravel}px`);
+
+    const trackRect = landscapeTrack.getBoundingClientRect();
+    const railRect = landscapeRail.getBoundingClientRect();
+    landscapeMedia.forEach((media) => {
+      const card = media.img ? media.img.closest("article") : null;
+      if (!card) {
+        media.center = 0;
+        return;
+      }
+      const rect = card.getBoundingClientRect();
+      media.center = rect.left - trackRect.left + rect.width / 2;
+    });
+
+    landscapeMetrics = {
+      top: landscape.getBoundingClientRect().top + window.scrollY,
+      nav: parseFloat(window.getComputedStyle(doc).getPropertyValue("--nav-h")) || 0,
+      railLeft: railRect.left + padLeft
+    };
+
+    syncLandscape(window.scrollY);
+  }
+
+  function syncLandscape(y) {
+    if (!landscapePinned || !landscapeMetrics || !landscape) return;
+
+    const progress = clamp((y - (landscapeMetrics.top - landscapeMetrics.nav)) / landscapeTravel, 0, 1);
+    if (progress === landscapeLastP) return;
+    landscapeLastP = progress;
+    landscape.style.setProperty("--lscape-p", progress.toFixed(4));
+
+    const viewportCenter = window.innerWidth / 2;
+    const halfViewport = Math.max(1, viewportCenter);
+    const shift = landscapeTravel * progress;
+
+    landscapeMedia.forEach(({ img, center }) => {
+      if (!img) return;
+      const distance = clamp((landscapeMetrics.railLeft + center - shift - viewportCenter) / halfViewport, -1, 1);
+      const depth = Math.abs(distance);
+      img.style.setProperty("--lscape-ry", `${(distance * landscapeAngle).toFixed(2)}deg`);
+      img.style.setProperty("--lscape-sc", (1 - depth * (1 - landscapeFullScale)).toFixed(3));
+      img.style.setProperty("--lscape-tz", `${(-depth * landscapeDepth).toFixed(1)}px`);
+    });
+  }
+
   /* Acompañar carousel: one card per step, buttons mirror the rail position. */
   const carouselRail = document.querySelector("#acompanar-rail");
   const carouselPrev = document.querySelector("[data-carousel-prev]");
@@ -343,11 +467,20 @@
     }
 
     function syncCarousel() {
+      if (landscapePinned) {
+        carouselRail.tabIndex = -1;
+        if (carouselPrev) carouselPrev.disabled = true;
+        if (carouselNext) carouselNext.disabled = true;
+        return;
+      }
       const max = maxScroll();
+      carouselRail.tabIndex = max > 1 ? 0 : -1;
       carouselRail.classList.toggle("is-scrollable", max > 1);
       if (carouselPrev) carouselPrev.disabled = carouselRail.scrollLeft <= 1;
       if (carouselNext) carouselNext.disabled = carouselRail.scrollLeft >= max - 1;
     }
+
+    resyncCarousel = syncCarousel;
 
     function moveCarousel(direction) {
       carouselRail.scrollBy({
@@ -438,6 +571,7 @@
   }
 
   function measure() {
+    measureLandscape();
     const y = window.scrollY;
     sceneMetrics = scenes.map((scene) => {
       const rect = scene.getBoundingClientRect();
@@ -478,6 +612,10 @@
     const viewport = window.innerHeight;
 
     setScrolledState(y);
+    syncLandscape(y);
+    if (landscapeMetrics && !landscapePrimed && y + viewport * 1.75 >= landscapeMetrics.top) {
+      primeLandscapeMedia();
+    }
 
     if (hero) {
       hero.style.setProperty("--hp", clamp(y / (viewport * 0.9), 0, 1).toFixed(3));

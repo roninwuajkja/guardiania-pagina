@@ -1,0 +1,64 @@
+{
+  "centered": {
+    "card2": {
+      "scrollY": 7473,
+      "targetShift": 301.6,
+      "p": "0.2437",
+      "centerX": 720.4,
+      "ry": "0.01deg",
+      "sc": "1.000",
+      "tz": "-0.0px",
+      "matrix": {
+        "m11": 1,
+        "m13": -0.0002,
+        "m43": 0
+      },
+      "bodyTransform": "none"
+    },
+    "card3": {
+      "scrollY": 8106,
+      "targetShift": 934.4,
+      "p": "0.7558",
+      "centerX": 720.2,
+      "ry": "0.00deg",
+      "sc": "1.000",
+      "tz": "-0.0px",
+      "matrix": {
+        "m11": 1,
+        "m13": 0,
+        "m43": 0
+      },
+      "bodyTransform": "none"
+    }
+  },
+  "fallbacks": [
+    {
+      "mode": "reduce",
+      "vp": "1440x900",
+      "top": 6136,
+      "height": 1272,
+      "nav": 88
+    },
+    {
+      "mode": "reduce",
+      "vp": "390x844",
+      "top": 6525,
+      "height": 1561,
+      "nav": 88
+    },
+    {
+      "mode": "nojs",
+      "vp": "1440x900",
+      "top": 6176,
+      "height": 1272,
+      "nav": 42
+    },
+    {
+      "mode": "nojs",
+      "vp": "390x844",
+      "top": 6525,
+      "height": 1561,
+      "nav": 42
+    }
+  ]
+}
