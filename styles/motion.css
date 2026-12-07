@@ -1,5 +1,47 @@
 /* All authored motion is gated by the system preference and the manual switch. */
 
+@keyframes scroll-card-turn {
+  from {
+    transform: perspective(900px) translateX(var(--card-offset, 0px)) rotateY(var(--card-angle, 0deg));
+    translate: 0 36px;
+    scale: 0.94;
+  }
+  to {
+    transform: none;
+    translate: 0 0;
+    scale: 1;
+  }
+}
+
+@keyframes scroll-title-reveal {
+  from { clip-path: inset(0 0 30%); opacity: 0.55; }
+  to { clip-path: inset(0); opacity: 1; }
+}
+
+@keyframes scroll-orbit {
+  from { rotate: 0deg; }
+  to { rotate: var(--orbit-turn); }
+}
+
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    html[data-motion="auto"] body:has(.hero) .ticker .ticker__track {
+      animation: ticker-track linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0px 115vh;
+    }
+
+    html[data-motion="auto"] .hero .hero__ring {
+      animation: scroll-orbit linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0px 100vh;
+    }
+
+    .hero__ring--outer { --orbit-turn: 55deg; }
+    .hero__ring--inner { --orbit-turn: -70deg; }
+  }
+}
+
 @keyframes section-arrival {
   from { opacity: 0.64; }
   to { opacity: 1; }
@@ -62,11 +104,28 @@
 
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
-    html[data-motion="auto"] :is(.product-gallery__art, .signal-card, .promo__body, .limits__grid, .download__row, .download__steps li, .faq__list, .footer__inner) {
+    html[data-motion="auto"] :is(.signal-card, .promo__body, .limits__grid, .download__row, .download__steps li, .faq__list, .footer__inner) {
       animation: scroll-lift linear both;
       animation-timeline: view();
       animation-range: entry 0% entry 85%;
       transform-origin: center bottom;
+    }
+
+    html[data-motion="auto"] .product-gallery__art {
+      animation: scroll-card-turn linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 85%;
+    }
+
+    @media (min-width: 701px) {
+      .product-gallery__item:nth-child(odd) { --card-offset: 22px; --card-angle: 12deg; }
+      .product-gallery__item:nth-child(even) { --card-offset: -22px; --card-angle: -12deg; }
+    }
+
+    html[data-motion="auto"] :is(.product-gallery__head h2, .signals__head h2, .limits__head h2, .faq__title) {
+      animation: scroll-title-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 90%;
     }
 
     html[data-motion="auto"] :is(.product-gallery__head, .signals__head, .limits__head, .download__head, .faq__intro) {
