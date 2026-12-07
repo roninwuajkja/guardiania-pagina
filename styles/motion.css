@@ -78,7 +78,8 @@
 }
 
 @keyframes landscape-track {
-  to { transform: translateX(calc(100cqi - 100%)); }
+  from { translate: -14px 0; }
+  to { translate: 14px 0; }
 }
 
 @keyframes landscape-spiral {
@@ -196,9 +197,9 @@
       mask-image: linear-gradient(transparent 60%, black 81%);
     }
 
-    @media (min-width: 900px) and (min-height: 650px) {
+    @media (min-width: 900px) and (min-height: 820px) {
       html[data-motion="auto"] .scroll-landscape {
-        min-height: 128svh;
+        min-height: 116svh;
       }
 
       html[data-motion="auto"] .scroll-landscape__stage {
@@ -208,7 +209,6 @@
       }
 
       html[data-motion="auto"] .scroll-landscape__track {
-        width: 122%;
         animation: landscape-track linear both;
         animation-timeline: --landscape;
         animation-range: cover 36% cover 62%;

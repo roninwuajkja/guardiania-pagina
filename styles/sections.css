@@ -2282,8 +2282,9 @@ html.is-loading .loader {
 .scroll-landscape__stage {
   position: relative;
   display: grid;
-  min-height: clamp(380px, 70svh, 720px);
-  align-items: end;
+  align-content: center;
+  gap: clamp(24px, 4vh, 48px);
+  padding-block: clamp(40px, 7vh, 82px);
   overflow: clip;
   isolation: isolate;
 }
@@ -2298,7 +2299,30 @@ html.is-loading .loader {
 
 .scroll-landscape__layer {
   object-fit: cover;
-  object-position: center 57%;
+  object-position: center 37%;
+}
+
+.scroll-landscape__scene::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #081b17ed, #081b17a6);
+}
+
+.scroll-landscape__head {
+  position: relative;
+  color: var(--paper);
+}
+
+.scroll-landscape__head h2 {
+  max-width: 21ch;
+  font-size: clamp(2rem, 4vw, 4rem);
+  line-height: 1.05;
+}
+
+.scroll-landscape__head p {
+  max-width: 55ch;
+  margin-top: 14px;
 }
 
 .scroll-landscape__layer--ridge,
@@ -2310,8 +2334,7 @@ html.is-loading .loader {
   z-index: 1;
   width: min(100%, var(--max));
   margin-inline: auto;
-  padding: 24px var(--gutter) clamp(28px, 5vh, 64px);
-  container-type: inline-size;
+  padding: 4px var(--gutter) 12px;
 }
 
 .scroll-landscape__track {
@@ -2322,11 +2345,46 @@ html.is-loading .loader {
 
 .scroll-landscape__track img {
   width: 100%;
-  aspect-ratio: 3 / 2;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
+  object-position: center 44%;
+}
+
+.scroll-landscape__track article {
+  overflow: hidden;
   border: 1px solid var(--line-strong);
   border-radius: clamp(8px, 1.4vw, 20px);
-  box-shadow: var(--shadow-card);
+  background: var(--card-bg);
+  color: var(--ink);
+}
+
+.scroll-landscape__track article > div {
+  padding: clamp(16px, 2vw, 28px);
+}
+
+.scroll-landscape__track p {
+  margin-top: 8px;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 760px) {
+  .scroll-landscape__rail {
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scroll-padding-inline: var(--gutter);
+  }
+
+  .scroll-landscape__track {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: min(80vw, 320px);
+    width: max-content;
+    padding-right: var(--gutter);
+  }
+
+  .scroll-landscape__track article {
+    scroll-snap-align: start;
+  }
 }
 
 .limits {

@@ -17,8 +17,8 @@
 
   <link rel="stylesheet" href="styles/tokens.css?v=scroll-3">
   <link rel="stylesheet" href="styles/base.css">
-  <link rel="stylesheet" href="styles/sections.css?v=scroll-6">
-  <link rel="stylesheet" href="styles/motion.css?v=scroll-6">
+  <link rel="stylesheet" href="styles/sections.css?v=scroll-7">
+  <link rel="stylesheet" href="styles/motion.css?v=scroll-7">
 
   <script>
     (function () {
@@ -580,22 +580,35 @@
       </div>
     </section>
 
-    <div class="scroll-landscape" aria-hidden="true">
+    <section class="scroll-landscape" id="acompanar" aria-labelledby="acompanar-title">
       <div class="scroll-landscape__stage">
-        <div class="scroll-landscape__scene">
+        <div class="scroll-landscape__scene" aria-hidden="true">
           <img class="scroll-landscape__layer scroll-landscape__layer--sky" src="assets/art/cordillera.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async">
           <img class="scroll-landscape__layer scroll-landscape__layer--ridge" src="assets/art/cordillera.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async">
           <img class="scroll-landscape__layer scroll-landscape__layer--trees" src="assets/art/cordillera.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async">
         </div>
-        <div class="scroll-landscape__rail">
+        <header class="scroll-landscape__head container">
+          <h2 id="acompanar-title">Acompañar empieza con una conversación.</h2>
+          <p>Tres momentos para usar las señales de IA Guardian y hablar sobre lo que pasa en el teléfono.</p>
+        </header>
+        <div class="scroll-landscape__rail" role="group" aria-label="Tres momentos para acompañar" tabindex="0">
           <div class="scroll-landscape__track">
-            <img src="assets/art/familia-768.jpg" alt="" width="768" height="512" loading="lazy" decoding="async">
-            <img src="assets/art/panel-tutor.jpg" alt="" width="768" height="1024" loading="lazy" decoding="async">
-            <img src="assets/art/telefono.jpg" alt="" width="768" height="1024" loading="lazy" decoding="async">
+            <article>
+              <img src="assets/art/familia-768.jpg" alt="" width="768" height="512" loading="lazy" decoding="async">
+              <div><h3>Acuerden el vínculo</h3><p>Revisen juntos qué permisos activa el agente y qué señales puede compartir.</p></div>
+            </article>
+            <article>
+              <img src="assets/art/panel-tutor.jpg" alt="" width="768" height="1024" loading="lazy" decoding="async">
+              <div><h3>Lean la señal en contexto</h3><p>El panel explica qué regla se activó y ofrece un siguiente paso.</p></div>
+            </article>
+            <article>
+              <img src="assets/art/telefono.jpg" alt="" width="768" height="1024" loading="lazy" decoding="async">
+              <div><h3>Hablen de lo ocurrido</h3><p>Pregúntale cómo lo vivió y acuerden juntos qué hacer después.</p></div>
+            </article>
           </div>
         </div>
       </div>
-    </div>
+    </section>
 
     <section class="limits" id="privacidad" tabindex="-1" aria-labelledby="limits-title">
       <div class="limits__sheet">
