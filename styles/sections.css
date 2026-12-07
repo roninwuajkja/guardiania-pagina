@@ -1933,7 +1933,7 @@ html.is-loading .loader {
 .product-gallery__grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(28px, 3vw, 48px);
+  gap: clamp(44px, 5vw, 76px) clamp(28px, 3vw, 48px);
   margin-top: clamp(28px, 3vw, 48px);
 }
 
@@ -1949,11 +1949,11 @@ html.is-loading .loader {
 }
 
 .product-gallery__caption {
-  padding-top: 18px;
+  padding: clamp(24px, 2.5vw, 36px) clamp(4px, 1vw, 16px) 4px;
 }
 
 .product-gallery__caption h3 {
-  margin-block: 6px 8px;
+  margin-block: 10px 12px;
   font-size: var(--d-s);
   line-height: 1.1;
 }

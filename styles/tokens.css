@@ -74,7 +74,7 @@
   --gutter: clamp(20px, 6vw, 120px);
   --max: 1760px;
   --edge: max(var(--gutter), calc((100vw - var(--max)) / 2));
-  --section: clamp(48px, 7vw, 96px);
+  --section: clamp(56px, 7vw, 96px);
   --r-card: 28px;
   --r-media: 18px;
   --r-pill: 999px;
