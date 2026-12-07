@@ -10,6 +10,21 @@
   to { translate: 0 0; scale: 1; }
 }
 
+@keyframes scroll-heading {
+  from { translate: 0 24px; }
+  to { translate: 0 0; }
+}
+
+@keyframes scroll-portrait {
+  from { translate: 0 0; scale: 1; }
+  to { translate: 0 9%; scale: 1.2; }
+}
+
+@keyframes scroll-photo {
+  from { scale: 1.1; }
+  to { scale: 1; }
+}
+
 @keyframes gallery-bars {
   from { transform: scaleY(0.08); }
   to { transform: scaleY(1); }
@@ -47,11 +62,33 @@
 
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
-    html[data-motion="auto"] :is(.product-gallery__art, .signals__grid, .promo__body, .limits__grid, .download__row, .faq__list) {
+    html[data-motion="auto"] :is(.product-gallery__art, .signal-card, .promo__body, .limits__grid, .download__row, .download__steps li, .faq__list, .footer__inner) {
       animation: scroll-lift linear both;
       animation-timeline: view();
       animation-range: entry 0% entry 85%;
       transform-origin: center bottom;
+    }
+
+    html[data-motion="auto"] :is(.product-gallery__head, .signals__head, .limits__head, .download__head, .faq__intro) {
+      animation: scroll-heading linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 85%;
+    }
+
+    html[data-motion="auto"] .promo__media img {
+      animation: scroll-photo linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 55%;
+    }
+
+    html[data-motion="auto"] .hero__portrait {
+      view-timeline-name: --portrait;
+    }
+
+    html[data-motion="auto"] .hero .hero__portrait .hero__photo {
+      animation: scroll-portrait linear both;
+      animation-timeline: --portrait;
+      animation-range: exit 0% exit 100%;
     }
 
     html[data-motion="auto"] main > section + section {
@@ -60,7 +97,9 @@
       animation-range: entry 0% entry 38%;
     }
 
-    html[data-motion="auto"] main > section:focus-within {
+    html[data-motion="auto"] main > section:focus-within,
+    html[data-motion="auto"] :is(.signal-card, .promo__body, .download__row, .faq__list):focus-within,
+    html[data-motion="auto"] .footer__inner:focus-within {
       animation: none;
     }
   }
