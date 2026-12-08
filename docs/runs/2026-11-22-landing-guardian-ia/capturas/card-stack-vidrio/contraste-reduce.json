@@ -1,0 +1,94 @@
+{
+  "viewport": "1440x900",
+  "estado": "reduced grid, primer fila, texto oculto",
+  "cards": [
+    {
+      "title": {
+        "background": {
+          "mean": 0.0097,
+          "max": 0.0107,
+          "maxPixel": [
+            11,
+            30,
+            24
+          ]
+        },
+        "contrast": {
+          "paper": {
+            "mean": 15.55,
+            "worst": 15.3
+          },
+          "sage100": {
+            "mean": 14.55,
+            "worst": 14.31
+          }
+        }
+      },
+      "para": {
+        "background": {
+          "mean": 0.0095,
+          "max": 0.0101,
+          "maxPixel": [
+            10,
+            29,
+            24
+          ]
+        },
+        "contrast": {
+          "paper": {
+            "mean": 15.6,
+            "worst": 15.44
+          },
+          "sage100": {
+            "mean": 14.59,
+            "worst": 14.45
+          }
+        }
+      }
+    },
+    {
+      "title": {
+        "background": {
+          "mean": 0.0103,
+          "max": 0.0114,
+          "maxPixel": [
+            14,
+            31,
+            23
+          ]
+        },
+        "contrast": {
+          "paper": {
+            "mean": 15.4,
+            "worst": 15.13
+          },
+          "sage100": {
+            "mean": 14.41,
+            "worst": 14.15
+          }
+        }
+      },
+      "para": {
+        "background": {
+          "mean": 0.0102,
+          "max": 0.0113,
+          "maxPixel": [
+            13,
+            31,
+            23
+          ]
+        },
+        "contrast": {
+          "paper": {
+            "mean": 15.42,
+            "worst": 15.14
+          },
+          "sage100": {
+            "mean": 14.43,
+            "worst": 14.17
+          }
+        }
+      }
+    }
+  ]
+}

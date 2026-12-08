@@ -1,0 +1,66 @@
+{
+  "viewport": "1440x900",
+  "estado": "espera inicial (p=0), texto oculto para muestrear el fondo de vidrio",
+  "textLum": {
+    "paper": 0.8779582897114061,
+    "sage100": 0.8181679914391355
+  },
+  "title": {
+    "box": {
+      "x": 434,
+      "y": 760,
+      "w": 572,
+      "h": 16
+    },
+    "pixels": 9152,
+    "background": {
+      "min": 0.0095,
+      "mean": 0.0114,
+      "max": 0.0188,
+      "maxPixel": [
+        29,
+        40,
+        32
+      ]
+    },
+    "contrast": {
+      "paper": {
+        "mean": 15.12,
+        "worst": 13.48
+      },
+      "sage100": {
+        "mean": 14.15,
+        "worst": 12.61
+      }
+    }
+  },
+  "paragraph": {
+    "box": {
+      "x": 434,
+      "y": 787,
+      "w": 572,
+      "h": 21
+    },
+    "pixels": 12012,
+    "background": {
+      "min": 0.0089,
+      "mean": 0.0092,
+      "max": 0.0107,
+      "maxPixel": [
+        12,
+        30,
+        24
+      ]
+    },
+    "contrast": {
+      "paper": {
+        "mean": 15.68,
+        "worst": 15.28
+      },
+      "sage100": {
+        "mean": 14.67,
+        "worst": 14.3
+      }
+    }
+  }
+}

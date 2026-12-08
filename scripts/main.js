@@ -336,6 +336,7 @@
   const stackTilt = 10;
   const stackBehindTilt = 6;
   const stackEase = 0.55;
+  const stackLeadRatio = 0.72;
   let stackActive = false;
   let stackMetrics = null;
   let stackTravel = 0;
@@ -363,6 +364,7 @@
     }
 
     stackSection.style.removeProperty("--stack-travel");
+    stackSection.style.removeProperty("--stack-lead");
     stackSection.style.removeProperty("--stack-p");
     stackCards.forEach((card) => {
       ["--stack-x", "--stack-y", "--stack-scale", "--stack-opacity", "--stack-body", "--stack-z"].forEach((name) => {
@@ -388,14 +390,17 @@
 
     const stage = stackSection.querySelector(".scroll-landscape__stage");
     const stageHeight = stage ? stage.getBoundingClientRect().height : window.innerHeight;
+    const stackLead = Math.max(0, Math.round(stageHeight * stackLeadRatio));
     stackTravel = Math.max(1, Math.round((stackCards.length - 1) * stageHeight));
+    stackSection.style.setProperty("--stack-lead", `${stackLead}px`);
     stackSection.style.setProperty("--stack-travel", `${stackTravel}px`);
     stackSection.style.setProperty("--stack-p", "0");
 
     stackMetrics = {
       top: stackSection.getBoundingClientRect().top + window.scrollY,
       nav: parseFloat(window.getComputedStyle(doc).getPropertyValue("--nav-h")) || 0,
-      cardWidth: stackCards[0] ? stackCards[0].offsetWidth : 0
+      cardWidth: stackCards[0] ? stackCards[0].offsetWidth : 0,
+      lead: stackLead
     };
 
     syncStack(window.scrollY);
@@ -404,7 +409,8 @@
   function syncStack(y) {
     if (!stackActive || !stackMetrics) return;
 
-    const progress = clamp((y - (stackMetrics.top - stackMetrics.nav)) / stackTravel, 0, 1);
+    const raw = y - (stackMetrics.top - stackMetrics.nav);
+    const progress = clamp((raw - (stackMetrics.lead || 0)) / stackTravel, 0, 1);
     if (progress === stackLastP) return;
     stackLastP = progress;
     stackSection.style.setProperty("--stack-p", progress.toFixed(4));

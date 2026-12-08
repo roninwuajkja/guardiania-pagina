@@ -2343,7 +2343,7 @@ html.is-loading .loader {
   display: none;
 }
 
-/* Static fallback: four paper cards in a readable grid. */
+/* Static fallback: four glass cards in a readable grid. */
 .scroll-landscape__deck {
   position: relative;
   z-index: 1;
@@ -2368,9 +2368,24 @@ html.is-loading .loader {
   --stack-inset: clamp(6px, 0.6vw, 10px);
   padding: var(--stack-inset);
   border: 1px solid var(--line-strong);
+  border-color: color-mix(in srgb, var(--sage-300) 30%, transparent);
   border-radius: clamp(8px, 1.4vw, 20px);
-  background: var(--card-bg);
-  color: var(--ink);
+  background: var(--pine-900);
+  background: color-mix(in srgb, var(--pine-900) 94%, transparent);
+  color: var(--paper);
+  box-shadow: var(--shadow-card);
+}
+
+@supports (backdrop-filter: blur(1px)) {
+  .scroll-landscape__stack article {
+    background: color-mix(in srgb, var(--pine-950) 72%, transparent);
+    -webkit-backdrop-filter: blur(18px) saturate(1.2);
+    backdrop-filter: blur(18px) saturate(1.2);
+  }
+}
+
+.scroll-landscape__stack h3 {
+  color: var(--paper);
 }
 
 .scroll-landscape__stack img {
@@ -2380,7 +2395,8 @@ html.is-loading .loader {
   object-fit: cover;
   object-position: center 44%;
   background: var(--pine-900);
-  box-shadow: 0 0 0 1px var(--card-line);
+  box-shadow: 0 0 0 1px var(--line);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--sage-300) 22%, transparent);
 }
 
 .scroll-landscape__stack article > div {
@@ -2390,11 +2406,12 @@ html.is-loading .loader {
 .scroll-landscape__stack p {
   margin-top: 8px;
   font-size: 0.95rem;
+  color: var(--sage-100);
 }
 
 /* Deck pinned by the page scroll: one card per stage of vertical travel. */
 .scroll-landscape.is-stacked {
-  height: calc(100svh - var(--nav-h) + var(--stack-travel, 0px) + var(--landscape-hold));
+  height: calc(100svh - var(--nav-h) + var(--stack-lead, 0px) + var(--stack-travel, 0px) + var(--landscape-hold));
 }
 
 .scroll-landscape.is-stacked .scroll-landscape__stage {
