@@ -166,10 +166,10 @@
       mask-image: linear-gradient(transparent 60%, black 81%);
     }
 
-    /* While the rail is pinned, the ridge follows the horizontal journey. */
-    html[data-motion="auto"] .scroll-landscape.is-pinned .scroll-landscape__layer {
+    /* While the deck is pinned, the ridge follows the card journey. */
+    html[data-motion="auto"] .scroll-landscape.is-stacked .scroll-landscape__layer {
       animation: none;
-      translate: 0 calc((0.5 - var(--lscape-p, 0)) * 2 * var(--depth, 0px));
+      translate: 0 calc((0.5 - var(--stack-p, 0)) * 2 * var(--depth, 0px));
     }
 
     html[data-motion="auto"] .hero__portrait {
@@ -735,14 +735,6 @@
 
   html[data-motion="auto"] .promo__cta {
     transition: background-color 600ms var(--ease-out), border-color 600ms var(--ease-out), color 600ms var(--ease-out);
-  }
-
-  html[data-motion="auto"] .scroll-landscape__control {
-    transition:
-      background-color var(--t-fast) var(--ease-out),
-      border-color var(--t-fast) var(--ease-out),
-      color var(--t-fast) var(--ease-out),
-      opacity var(--t-fast) var(--ease-out);
   }
 
   html[data-motion="auto"] .promo:hover .promo__cta {

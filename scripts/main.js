@@ -325,185 +325,133 @@
     });
   });
 
-  /* Acompañar: horizontal journey tied to the page scroll on tall desktops. */
-  const landscape = document.querySelector(".scroll-landscape");
-  const landscapeRail = landscape ? landscape.querySelector(".scroll-landscape__rail") : null;
-  const landscapeTrack = landscape ? landscape.querySelector(".scroll-landscape__track") : null;
-  const landscapeCards = landscapeTrack ? Array.from(landscapeTrack.children) : [];
-  const landscapeMedia = landscapeCards.map((card) => ({
-    center: 0,
-    img: card.querySelector("img")
-  }));
-  const landscapeQuery = window.matchMedia("(min-width: 900px) and (min-height: 820px)");
-  const landscapeAngle = 14;
-  const landscapeFullScale = 0.93;
-  const landscapeDepth = 58;
-  let landscapePinned = false;
-  let landscapeMetrics = null;
-  let landscapeTravel = 0;
-  let landscapeLastP = -1;
-  let landscapePrimed = false;
-  let resyncCarousel = null;
+  /* Acompañar: one card at a time, advanced by the page scroll. */
+  const stackSection = document.querySelector(".scroll-landscape");
+  const stackDeck = stackSection ? stackSection.querySelector(".scroll-landscape__deck") : null;
+  const stackTrack = stackSection ? stackSection.querySelector(".scroll-landscape__stack") : null;
+  const stackCards = stackTrack ? Array.from(stackTrack.children) : [];
+  const stackImages = stackCards.map((card) => card.querySelector("img"));
+  const stackQuery = window.matchMedia("(min-height: 740px)");
+  const stackThrow = 0.72;
+  const stackTilt = 10;
+  const stackBehindTilt = 6;
+  const stackEase = 0.55;
+  let stackActive = false;
+  let stackMetrics = null;
+  let stackTravel = 0;
+  let stackLastP = -1;
+  let stackPrimed = false;
 
-  function primeLandscapeMedia() {
-    if (landscapePrimed) return;
-    landscapePrimed = true;
-    landscapeMedia.forEach(({ img }) => {
+  function primeStackImages() {
+    if (stackPrimed) return;
+    stackPrimed = true;
+    stackImages.forEach((img) => {
       if (img) img.loading = "eager";
     });
   }
 
-  function setLandscapePinned(pinned) {
-    if (!landscape) return;
-    landscapePinned = pinned;
-    landscape.classList.toggle("is-pinned", pinned);
+  function setStackActive(active) {
+    if (!stackSection) return;
+    stackActive = active;
+    stackSection.classList.toggle("is-stacked", active);
 
-    if (pinned) {
-      if (resyncCarousel) resyncCarousel();
+    if (active) {
+      stackCards.forEach((card, index) => {
+        card.style.setProperty("--stack-z", String(stackCards.length - index));
+      });
       return;
     }
 
-    landscape.style.removeProperty("--lscape-travel");
-    landscape.style.removeProperty("--lscape-p");
-    landscapeMedia.forEach(({ img }) => {
-      if (!img) return;
-      img.style.removeProperty("--lscape-ry");
-      img.style.removeProperty("--lscape-sc");
-      img.style.removeProperty("--lscape-tz");
+    stackSection.style.removeProperty("--stack-travel");
+    stackSection.style.removeProperty("--stack-p");
+    stackCards.forEach((card) => {
+      ["--stack-x", "--stack-y", "--stack-scale", "--stack-opacity", "--stack-body", "--stack-z"].forEach((name) => {
+        card.style.removeProperty(name);
+      });
     });
-    if (resyncCarousel) resyncCarousel();
+    stackImages.forEach((img) => {
+      if (!img) return;
+      img.style.removeProperty("--stack-ry");
+      img.style.removeProperty("--stack-zi");
+    });
   }
 
-  function measureLandscape() {
-    if (!landscape || !landscapeRail || !landscapeTrack) return;
+  function measureStack() {
+    if (!stackSection || !stackDeck || !stackTrack || stackCards.length < 2) return;
 
-    const wasPinned = landscapePinned;
-    const pinned = motionEnabled() && landscapeQuery.matches;
-    setLandscapePinned(pinned);
-    landscapeMetrics = null;
-    landscapeLastP = -1;
+    const active = motionEnabled() && stackQuery.matches;
+    setStackActive(active);
+    stackMetrics = null;
+    stackLastP = -1;
 
-    if (!pinned) {
-      if (wasPinned) landscapeRail.scrollLeft = 0;
-      return;
-    }
+    if (!active) return;
 
-    landscapeRail.scrollLeft = 0;
-    landscape.style.setProperty("--lscape-p", "0");
+    const stage = stackSection.querySelector(".scroll-landscape__stage");
+    const stageHeight = stage ? stage.getBoundingClientRect().height : window.innerHeight;
+    stackTravel = Math.max(1, Math.round((stackCards.length - 1) * stageHeight));
+    stackSection.style.setProperty("--stack-travel", `${stackTravel}px`);
+    stackSection.style.setProperty("--stack-p", "0");
 
-    const railStyles = window.getComputedStyle(landscapeRail);
-    const padLeft = parseFloat(railStyles.paddingLeft) || 0;
-    const padRight = parseFloat(railStyles.paddingRight) || 0;
-    const visible = Math.max(0, landscapeRail.clientWidth - padLeft - padRight);
-    const trackWidth = landscapeTrack.getBoundingClientRect().width;
-    landscapeTravel = Math.max(0, Math.round(trackWidth - visible));
-
-    if (landscapeTravel < 24) {
-      setLandscapePinned(false);
-      landscapeRail.scrollLeft = 0;
-      return;
-    }
-
-    landscape.style.setProperty("--lscape-travel", `${landscapeTravel}px`);
-
-    const trackRect = landscapeTrack.getBoundingClientRect();
-    const railRect = landscapeRail.getBoundingClientRect();
-    landscapeMedia.forEach((media) => {
-      const card = media.img ? media.img.closest("article") : null;
-      if (!card) {
-        media.center = 0;
-        return;
-      }
-      const rect = card.getBoundingClientRect();
-      media.center = rect.left - trackRect.left + rect.width / 2;
-    });
-
-    landscapeMetrics = {
-      top: landscape.getBoundingClientRect().top + window.scrollY,
+    stackMetrics = {
+      top: stackSection.getBoundingClientRect().top + window.scrollY,
       nav: parseFloat(window.getComputedStyle(doc).getPropertyValue("--nav-h")) || 0,
-      railLeft: railRect.left + padLeft
+      cardWidth: stackCards[0] ? stackCards[0].offsetWidth : 0
     };
 
-    syncLandscape(window.scrollY);
+    syncStack(window.scrollY);
   }
 
-  function syncLandscape(y) {
-    if (!landscapePinned || !landscapeMetrics || !landscape) return;
+  function syncStack(y) {
+    if (!stackActive || !stackMetrics) return;
 
-    const progress = clamp((y - (landscapeMetrics.top - landscapeMetrics.nav)) / landscapeTravel, 0, 1);
-    if (progress === landscapeLastP) return;
-    landscapeLastP = progress;
-    landscape.style.setProperty("--lscape-p", progress.toFixed(4));
+    const progress = clamp((y - (stackMetrics.top - stackMetrics.nav)) / stackTravel, 0, 1);
+    if (progress === stackLastP) return;
+    stackLastP = progress;
+    stackSection.style.setProperty("--stack-p", progress.toFixed(4));
 
-    const viewportCenter = window.innerWidth / 2;
-    const halfViewport = Math.max(1, viewportCenter);
-    const shift = landscapeTravel * progress;
+    const steps = stackCards.length - 1;
+    const t = progress * steps;
+    const eased = t - (stackEase * Math.sin(2 * Math.PI * t)) / (2 * Math.PI);
+    const viewport = window.innerWidth;
+    const throwDistance = Math.max(viewport * stackThrow, (stackMetrics.cardWidth || 0) + 32);
 
-    landscapeMedia.forEach(({ img, center }) => {
-      if (!img) return;
-      const distance = clamp((landscapeMetrics.railLeft + center - shift - viewportCenter) / halfViewport, -1, 1);
-      const depth = Math.abs(distance);
-      img.style.setProperty("--lscape-ry", `${(distance * landscapeAngle).toFixed(2)}deg`);
-      img.style.setProperty("--lscape-sc", (1 - depth * (1 - landscapeFullScale)).toFixed(3));
-      img.style.setProperty("--lscape-tz", `${(-depth * landscapeDepth).toFixed(1)}px`);
-    });
-  }
+    stackCards.forEach((card, index) => {
+      const offset = index - eased;
+      let x = 0;
+      let stackY = 0;
+      let scale = 1;
+      let opacity = 1;
+      let tilt = 0;
+      let depth = 0;
 
-  /* Acompañar carousel: one card per step, buttons mirror the rail position. */
-  const carouselRail = document.querySelector("#acompanar-rail");
-  const carouselPrev = document.querySelector("[data-carousel-prev]");
-  const carouselNext = document.querySelector("[data-carousel-next]");
-
-  if (carouselRail) {
-    const carouselTrack = carouselRail.querySelector(".scroll-landscape__track");
-    const carouselCards = carouselTrack ? Array.from(carouselTrack.children) : [];
-    const maxScroll = () => Math.max(0, carouselRail.scrollWidth - carouselRail.clientWidth);
-
-    function carouselStep() {
-      if (!carouselCards.length) return carouselRail.clientWidth;
-      const styles = window.getComputedStyle(carouselTrack);
-      const gap = parseFloat(styles.columnGap) || parseFloat(styles.gap) || 0;
-      return carouselCards[0].getBoundingClientRect().width + gap;
-    }
-
-    function syncCarousel() {
-      if (landscapePinned) {
-        carouselRail.tabIndex = -1;
-        if (carouselPrev) carouselPrev.disabled = true;
-        if (carouselNext) carouselNext.disabled = true;
-        return;
+      if (offset >= 0) {
+        const behind = Math.min(offset, 3);
+        stackY = behind * 24;
+        scale = 1 - behind * 0.025;
+        opacity = 1 - stepValue(behind, 1, 3) * 0.48;
+        tilt = -Math.min(behind, 1) * stackBehindTilt;
+        depth = -Math.min(behind, 1) * 18;
+      } else {
+        const exit = Math.min(-offset, 1);
+        x = (1 - Math.pow(1 - exit, 2)) * throwDistance;
+        scale = 1 - exit * 0.03;
+        opacity = 1 - stepValue(exit, 0.4, 0.95);
+        tilt = exit * stackTilt;
+        depth = -exit * 30;
       }
-      const max = maxScroll();
-      carouselRail.tabIndex = max > 1 ? 0 : -1;
-      carouselRail.classList.toggle("is-scrollable", max > 1);
-      if (carouselPrev) carouselPrev.disabled = carouselRail.scrollLeft <= 1;
-      if (carouselNext) carouselNext.disabled = carouselRail.scrollLeft >= max - 1;
-    }
 
-    resyncCarousel = syncCarousel;
+      card.style.setProperty("--stack-x", `${x.toFixed(1)}px`);
+      card.style.setProperty("--stack-y", `${stackY.toFixed(1)}px`);
+      card.style.setProperty("--stack-scale", scale.toFixed(3));
+      const bodyOpacity = offset >= 0 ? 1 - stepValue(offset, 0.5, 1) : 1;
+      card.style.setProperty("--stack-opacity", opacity.toFixed(3));
+      card.style.setProperty("--stack-body", bodyOpacity.toFixed(3));
 
-    function moveCarousel(direction) {
-      carouselRail.scrollBy({
-        left: direction * carouselStep(),
-        behavior: motionEnabled() ? "smooth" : "auto"
-      });
-    }
-
-    if (carouselPrev) carouselPrev.addEventListener("click", () => moveCarousel(-1));
-    if (carouselNext) carouselNext.addEventListener("click", () => moveCarousel(1));
-
-    carouselRail.addEventListener("keydown", (event) => {
-      if (event.altKey || event.ctrlKey || event.metaKey) return;
-      if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
-      event.preventDefault();
-      moveCarousel(event.key === "ArrowRight" ? 1 : -1);
+      const img = stackImages[index];
+      if (!img) return;
+      img.style.setProperty("--stack-ry", `${tilt.toFixed(2)}deg`);
+      img.style.setProperty("--stack-zi", `${depth.toFixed(1)}px`);
     });
-
-    carouselRail.addEventListener("scroll", syncCarousel, { passive: true });
-    window.addEventListener("resize", syncCarousel, { passive: true });
-    window.addEventListener("load", syncCarousel, { once: true });
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(syncCarousel);
-    syncCarousel();
   }
 
   /* Scene progress, counters and promo parallax. */
@@ -571,7 +519,7 @@
   }
 
   function measure() {
-    measureLandscape();
+    measureStack();
     const y = window.scrollY;
     sceneMetrics = scenes.map((scene) => {
       const rect = scene.getBoundingClientRect();
@@ -612,9 +560,9 @@
     const viewport = window.innerHeight;
 
     setScrolledState(y);
-    syncLandscape(y);
-    if (landscapeMetrics && !landscapePrimed && y + viewport * 1.75 >= landscapeMetrics.top) {
-      primeLandscapeMedia();
+    syncStack(y);
+    if (stackMetrics && !stackPrimed && y + viewport * 1.75 >= stackMetrics.top) {
+      primeStackImages();
     }
 
     if (hero) {
