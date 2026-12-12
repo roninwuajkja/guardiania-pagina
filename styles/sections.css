@@ -3261,7 +3261,7 @@ main {
 .signals__grid { margin-top: clamp(36px, 4vw, 60px); }
 .signal-card:nth-child(2) { background: #fbf1db; }
 .signal-card:nth-child(3) { background: #c6e2d3; }
-.promos { background: linear-gradient(var(--pine-900), var(--pine-950)); }
+
 
 .limits {
   background: var(--pine-950);
@@ -3414,8 +3414,35 @@ main {
   .tour-stage { padding-block: 36px; }
 }
 
-.promos { padding-top: 0; }
-.promos > .container {
+.promos {
+  padding-block: clamp(44px, 5vw, 84px) var(--section);
+  background: var(--ivory);
+}
+
+.roles-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: clamp(28px, 3.6vw, 64px);
+  color: var(--pine-950);
+}
+
+.roles-heading h2 {
+  font-size: clamp(2rem, 5.3vw, 6rem);
+  line-height: 1.02;
+  letter-spacing: -.045em;
+}
+
+.roles-heading em { color: var(--pine-600); font-style: normal; }
+.roles-heading svg { flex: none; width: clamp(70px, 10vw, 154px); height: auto; }
+
+@media (max-width: 640px) {
+  .roles-heading { flex-direction: column-reverse; align-items: start; }
+  .roles-heading em { display: block; }
+}
+
+.promos > div.container {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(20px, 2vw, 36px);
@@ -3492,7 +3519,7 @@ main {
 .tour-nav button { scroll-margin-top: 28px; }
 
 @media (max-width: 800px) {
-  .promos > .container { grid-template-columns: 1fr; }
+  .promos > div.container { grid-template-columns: 1fr; }
   .promo__body .eyebrow { margin-bottom: clamp(170px, 40vw, 260px); }
   .promo__media::after { background: linear-gradient(transparent 15%, #071915ee 48%, #071915); }
 }

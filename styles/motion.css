@@ -114,7 +114,7 @@
 
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
-    html[data-motion="auto"] :is(.signal-card, .promo__body, .limits__grid, .download__row, .download__steps li, .faq__list, .footer__inner) {
+    html[data-motion="auto"] :is(.signal-card, .limits__grid, .download__row, .download__steps li, .faq__list, .footer__inner) {
       animation: scroll-lift linear both;
       animation-timeline: view();
       animation-range: entry 0% entry 85%;
@@ -176,14 +176,14 @@
       animation-range: exit 0% exit 100%;
     }
 
-    html[data-motion="auto"] main > section + section {
+    html[data-motion="auto"] main > section + section:where(:not(.promos)) {
       animation: section-arrival linear both;
       animation-timeline: view();
       animation-range: entry 0% entry 38%;
     }
 
     html[data-motion="auto"] main > section:focus-within,
-    html[data-motion="auto"] :is(.signal-card, .promo__body, .download__row, .faq__list):focus-within,
+    html[data-motion="auto"] :is(.signal-card, .download__row, .faq__list):focus-within,
     html[data-motion="auto"] .footer__inner:focus-within {
       animation: none;
     }
@@ -1430,11 +1430,13 @@ html.js-fallback .faq__trigger {
       animation-timeline: view();
     }
 
-    html[data-motion="auto"] .promo__media {
-      animation: unfold-photo linear both;
-      animation-timeline: view();
-      animation-range: entry 0% cover 42%;
+    .roles-heading { view-timeline-name: --roles; }
+    html[data-motion="auto"] .roles-heading circle {
+      animation: join-roles linear both;
+      animation-timeline: --roles;
+      animation-range: entry 0% cover 32%;
     }
+    .roles-heading circle:last-child { --ring-start: 10px; }
 
     html[data-motion="auto"] .limits__sheet {
       animation: open-chapter linear both;
@@ -1485,4 +1487,9 @@ html.js-fallback .faq__trigger {
 
 @keyframes tour-focus {
   from { opacity: 0; transform: translateY(20px) rotate(-3deg) scale(.94); }
+}
+
+@keyframes join-roles {
+  from { translate: var(--ring-start, -10px) 0; }
+  to { translate: 0 0; }
 }
