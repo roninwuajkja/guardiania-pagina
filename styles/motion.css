@@ -1,5 +1,52 @@
 /* All authored motion is gated by the system preference and the manual switch. */
 
+@keyframes ink-stroke {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes reading-progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@keyframes photo-arrival {
+  from { clip-path: inset(0 0 12% 0 round 32px); }
+  to { clip-path: inset(0 round 0); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html[data-motion="auto"].is-ready .hero__intro h1 path {
+    stroke-dasharray: 1;
+    animation: ink-stroke 640ms var(--ease-out) 300ms backwards;
+  }
+
+  html[data-motion="auto"] .hero__portrait {
+    animation: photo-arrival 680ms var(--ease-out);
+  }
+
+  html[data-motion="auto"] .signal-ring g {
+    transition: translate 300ms var(--ease-out);
+  }
+
+  html[data-motion="auto"] .signal-card:is(:hover, :focus-within) .signal-ring g {
+    translate: 0 -5px;
+  }
+
+  @supports (animation-timeline: scroll()) {
+    html[data-motion="auto"] .nav::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      height: 2px;
+      background: var(--amber-on-dark);
+      transform-origin: left;
+      animation: reading-progress linear both;
+      animation-timeline: scroll(root block);
+    }
+  }
+}
+
 @keyframes scroll-card-turn {
   from {
     transform: perspective(900px) translateX(var(--card-offset, 0px)) rotateY(var(--card-angle, 0deg));
@@ -314,11 +361,11 @@
   }
 
   html[data-motion="auto"] .loader__fill {
-    animation: loader-fill 900ms var(--ease-out) both;
+    animation: loader-fill 360ms var(--ease-out) both;
   }
 
   html[data-motion="auto"] .loader__panel {
-    transition: transform 800ms var(--ease-out);
+    transition: transform 480ms var(--ease-out);
   }
 
   html[data-motion="auto"] .loader__core {

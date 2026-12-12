@@ -34,7 +34,7 @@
     }
   };
 
-  /* Loader: one visit per session, bounded between 900 ms and 1500 ms. */
+  /* Show the intro once per session. */
   const loader = document.querySelector(".loader");
   let loaderStarted = performance.now();
 
@@ -52,13 +52,13 @@
     window.setTimeout(() => {
       if (loader.parentNode) loader.remove();
       doc.classList.remove("is-loading");
-    }, 800);
+    }, 480);
   }
 
   if (loader && doc.classList.contains("is-loading") && motionEnabled()) {
     const minimum = new Promise((resolve) => {
       const elapsed = performance.now() - loaderStarted;
-      window.setTimeout(resolve, Math.max(0, 900 - elapsed));
+      window.setTimeout(resolve, Math.max(0, 360 - elapsed));
     });
 
     const loaded = new Promise((resolve) => {
@@ -67,7 +67,7 @@
         return;
       }
       window.addEventListener("load", resolve, { once: true });
-      window.setTimeout(resolve, Math.max(0, 1500 - (performance.now() - loaderStarted)));
+      window.setTimeout(resolve, Math.max(0, 950 - (performance.now() - loaderStarted)));
     });
 
     Promise.all([minimum, loaded]).then(finishLoader);

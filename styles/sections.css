@@ -96,11 +96,11 @@ html.is-scrolled .nav {
 }
 
 .nav .brand-lockup {
-  display: none;
+  display: block;
 }
 
 .nav .brand-symbol {
-  display: block;
+  display: none;
 }
 
 .nav__actions {
@@ -601,9 +601,20 @@ html.is-loading .loader {
 }
 
 .hero__intro h1 em {
+  position: relative;
+  width: fit-content;
   display: block;
   color: var(--sage-300);
   font-style: normal;
+}
+
+.hero__intro h1 svg {
+  position: absolute;
+  top: 96%;
+  left: 0;
+  width: 100%;
+  color: var(--amber-on-dark);
+  pointer-events: none;
 }
 
 .hero__lead {
@@ -651,7 +662,7 @@ html.is-loading .loader {
 .hero__portrait {
   isolation: isolate;
   overflow: hidden;
-  border-radius: 3px clamp(42px, 6vw, 96px) 3px 3px;
+  border-radius: clamp(20px, 3vw, 50px) clamp(64px, 10vw, 148px) clamp(20px, 3vw, 50px) clamp(64px, 10vw, 148px);
   box-shadow: 0 18px 60px -30px rgba(0, 0, 0, 0.5);
 }
 
@@ -668,7 +679,7 @@ html.is-loading .loader {
   content: "";
   position: absolute;
   inset: 55% 0 0;
-  background: linear-gradient(transparent, rgba(7, 22, 16, 0.55));
+  background: linear-gradient(transparent, rgba(7, 22, 16, 0.16));
   pointer-events: none;
 }
 
@@ -686,7 +697,7 @@ html.is-loading .loader {
   }
 
   .hero__intro h1 em {
-    display: inline;
+    display: inline-block;
   }
 
   .hero__inner .hero__poster {
@@ -1954,7 +1965,7 @@ html.is-loading .loader {
 
 .product-gallery__caption h3 {
   margin-block: 10px 12px;
-  font-size: var(--d-s);
+  font-size: clamp(1.55rem, 2.3vw, 2.3rem);
   line-height: 1.1;
 }
 
@@ -1997,6 +2008,7 @@ html.is-loading .loader {
 }
 
 .signal-card h3 {
+  font-variation-settings: "wdth" 92, "wght" 650;
   line-height: 1.12;
   font-size: var(--d-s);
   text-transform: uppercase;
@@ -2234,7 +2246,7 @@ html.is-loading .loader {
 
 .promo__body h3 {
   font-size: clamp(2rem, 3.4vw, 3.2rem);
-  line-height: 0.94;
+  line-height: 1.04;
   text-transform: uppercase;
   color: var(--ink);
 }
@@ -3477,11 +3489,7 @@ html.is-loading .loader {
 
 @media (max-width: 639px) {
   .nav .brand-lockup {
-    display: none;
-  }
-
-  .nav .brand-symbol {
-    display: block;
+    width: min(128px, 39vw);
   }
 
   .brand {

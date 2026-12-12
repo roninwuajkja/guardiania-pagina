@@ -15,10 +15,10 @@
   <link rel="preload" href="assets/fonts/R70BjzAei_CDNLfgZxrW6wrZOF2WX5KZmA.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="assets/brand/b-vinculo-horizontal-reverse.svg" type="image/svg+xml">
 
-  <link rel="stylesheet" href="styles/tokens.css?v=scroll-3">
+  <link rel="stylesheet" href="styles/tokens.css?v=visual-12">
   <link rel="stylesheet" href="styles/base.css">
-  <link rel="stylesheet" href="styles/sections.css?v=scroll-11">
-  <link rel="stylesheet" href="styles/motion.css?v=scroll-11">
+  <link rel="stylesheet" href="styles/sections.css?v=visual-12">
+  <link rel="stylesheet" href="styles/motion.css?v=visual-12">
 
   <script>
     (function () {
@@ -185,7 +185,7 @@
       <div class="hero__inner container">
         <div class="hero__intro">
           <p class="eyebrow hero__eyebrow">Control parental para Android</p>
-          <h1 id="hero-title">Entiende las <em>señales.</em></h1>
+          <h1 id="hero-title">Entiende las <em>señales.<svg viewBox="0 0 310 22" fill="none" aria-hidden="true"><path pathLength="1" d="M4 17Q139 -4 305 9" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></em></h1>
           <p class="hero__lead">IA Guardian te ayuda a reconocer patrones en el uso del teléfono de tu hijo. El texto de sus notificaciones se queda en su dispositivo.</p>
           <div class="hero__actions">
             <a class="btn btn--primary hero__download" href="https://github.com/roninwuajkja/guardiania/releases/download/v1.7.17/app-release.apk" rel="noopener" data-download>
@@ -198,11 +198,10 @@
         </div>
 
         <div class="hero__poster hero__portrait">
-          <img class="hero__photo" src="assets/art/familia.jpg"
-               srcset="assets/art/familia-768.jpg 768w, assets/art/familia.jpg 1536w"
-               sizes="(max-width: 840px) 92vw, 48vw" width="1536" height="1024"
-               alt="Una madre y su hijo conversan con el teléfono en la mano." fetchpriority="high">
-          <img class="hero__signature" src="assets/brand/b-vinculo-horizontal-reverse.svg" alt="IA Guardian" width="700" height="256">
+          <img class="hero__photo" src="assets/art/conversacion-1440.jpg"
+               srcset="assets/art/conversacion-768.jpg 768w, assets/art/conversacion-1440.jpg 1440w"
+               sizes="(max-width: 840px) 92vw, 48vw" width="1440" height="960"
+               alt="Un padre y su hija miran juntos el teléfono." fetchpriority="high">
         </div>
       </div>
 
@@ -528,13 +527,17 @@
           <article class="signal-card" data-reveal style="--d: 180ms">
             <div class="signal-visual signal-visual--revoke" aria-hidden="true">
               <svg class="signal-ring" viewBox="0 0 120 120" fill="none">
+                <g stroke="currentColor" stroke-width="3" stroke-linecap="round">
+                  <rect x="39" y="52" width="42" height="33" rx="8"/>
+                  <path d="M47 52V43a13 13 0 0 1 26 0v9M60 66v7"/>
+                </g>
                 <path class="signal-ring__arc signal-ring__arc--a" d="M60 10a50 50 0 0 1 0 100" stroke="currentColor" stroke-width="1.5"/>
                 <path class="signal-ring__arc signal-ring__arc--b" d="M60 10a50 50 0 0 0 0 100" stroke="currentColor" stroke-width="1.5"/>
                 <circle class="signal-ring__dot signal-ring__dot--a" cx="60" cy="10" r="3.5" fill="currentColor"/>
                 <circle class="signal-ring__dot signal-ring__dot--b" cx="60" cy="110" r="3.5" fill="currentColor"/>
               </svg>
             </div>
-            <h3>Revocable.</h3>
+            <h3>PIN opcional.</h3>
             <p>El tutor puede proteger la desvinculación con un PIN de seis dígitos. Si lo activa, el menor necesita el código para desvincularse.</p>
             <a class="link-arrow" href="#producto">
               Ver el detalle
@@ -861,6 +864,6 @@
     </div>
   </footer>
 
-  <script src="scripts/main.js?v=scroll-11" defer></script>
+  <script src="scripts/main.js?v=visual-12" defer></script>
 </body>
 </html>
