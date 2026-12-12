@@ -376,12 +376,9 @@
   const stackTrack = stackSection ? stackSection.querySelector(".scroll-landscape__stack") : null;
   const stackCards = stackTrack ? Array.from(stackTrack.children) : [];
   const stackImages = stackCards.map((card) => card.querySelector("img"));
-  const stackQuery = window.matchMedia("(min-height: 740px)");
-  const stackThrow = 0.72;
-  const stackTilt = 10;
-  const stackBehindTilt = 6;
-  const stackEase = 0.55;
-  const stackLeadRatio = 0.72;
+  const stackQuery = window.matchMedia("(min-height: 740px), (min-width: 920px) and (min-height: 680px)");
+  const guideSteps = Array.from(document.querySelectorAll(".guide-steps button"));
+  const stackLeadRatio = 0.22;
   let stackActive = false;
   let stackMetrics = null;
   let stackTravel = 0;
@@ -401,27 +398,21 @@
     stackActive = active;
     stackSection.classList.toggle("is-stacked", active);
 
-    if (active) {
-      stackCards.forEach((card, index) => {
-        card.style.setProperty("--stack-z", String(stackCards.length - index));
-      });
-      return;
-    }
-
-    stackSection.style.removeProperty("--stack-travel");
-    stackSection.style.removeProperty("--stack-lead");
-    stackSection.style.removeProperty("--stack-p");
-    stackCards.forEach((card) => {
-      ["--stack-x", "--stack-y", "--stack-scale", "--stack-opacity", "--stack-body", "--stack-z"].forEach((name) => {
-        card.style.removeProperty(name);
-      });
-    });
-    stackImages.forEach((img) => {
-      if (!img) return;
-      img.style.removeProperty("--stack-ry");
-      img.style.removeProperty("--stack-zi");
+    if (active) return;
+    ["--stack-travel", "--stack-lead", "--stack-p"].forEach(name => stackSection.style.removeProperty(name));
+    stackCards.forEach(card => {
+      card.style.removeProperty("--reveal");
+      card.removeAttribute("aria-hidden");
     });
   }
+
+  guideSteps.forEach((button, index) => {
+    button.addEventListener("click", () => {
+      if (!stackMetrics) return;
+      const {top, nav, lead} = stackMetrics;
+      window.scrollTo({top: top - nav + lead + stackTravel * index / (stackCards.length - 1), behavior: "smooth"});
+    });
+  });
 
   function measureStack() {
     if (!stackSection || !stackDeck || !stackTrack || stackCards.length < 2) return;
@@ -436,7 +427,7 @@
     const stage = stackSection.querySelector(".scroll-landscape__stage");
     const stageHeight = stage ? stage.getBoundingClientRect().height : window.innerHeight;
     const stackLead = Math.max(0, Math.round(stageHeight * stackLeadRatio));
-    stackTravel = Math.max(1, Math.round((stackCards.length - 1) * stageHeight));
+    stackTravel = Math.max(1, Math.round((stackCards.length - 1) * stageHeight * 0.76));
     stackSection.style.setProperty("--stack-lead", `${stackLead}px`);
     stackSection.style.setProperty("--stack-travel", `${stackTravel}px`);
     stackSection.style.setProperty("--stack-p", "0");
@@ -444,7 +435,6 @@
     stackMetrics = {
       top: stackSection.getBoundingClientRect().top + window.scrollY,
       nav: parseFloat(window.getComputedStyle(doc).getPropertyValue("--nav-h")) || 0,
-      cardWidth: stackCards[0] ? stackCards[0].offsetWidth : 0,
       lead: stackLead
     };
 
@@ -462,46 +452,12 @@
 
     const steps = stackCards.length - 1;
     const t = progress * steps;
-    const eased = t - (stackEase * Math.sin(2 * Math.PI * t)) / (2 * Math.PI);
-    const viewport = window.innerWidth;
-    const throwDistance = Math.max(viewport * stackThrow, (stackMetrics.cardWidth || 0) + 32);
-
+    const current = Math.round(t);
     stackCards.forEach((card, index) => {
-      const offset = index - eased;
-      let x = 0;
-      let stackY = 0;
-      let scale = 1;
-      let opacity = 1;
-      let tilt = 0;
-      let depth = 0;
-
-      if (offset >= 0) {
-        const behind = Math.min(offset, 3);
-        stackY = behind * 24;
-        scale = 1 - behind * 0.025;
-        opacity = 1 - stepValue(behind, 1, 3) * 0.48;
-        tilt = -Math.min(behind, 1) * stackBehindTilt;
-        depth = -Math.min(behind, 1) * 18;
-      } else {
-        const exit = Math.min(-offset, 1);
-        x = (1 - Math.pow(1 - exit, 2)) * throwDistance;
-        scale = 1 - exit * 0.03;
-        opacity = 1 - stepValue(exit, 0.4, 0.95);
-        tilt = exit * stackTilt;
-        depth = -exit * 30;
-      }
-
-      card.style.setProperty("--stack-x", `${x.toFixed(1)}px`);
-      card.style.setProperty("--stack-y", `${stackY.toFixed(1)}px`);
-      card.style.setProperty("--stack-scale", scale.toFixed(3));
-      const bodyOpacity = offset >= 0 ? 1 - stepValue(offset, 0.5, 1) : 1;
-      card.style.setProperty("--stack-opacity", opacity.toFixed(3));
-      card.style.setProperty("--stack-body", bodyOpacity.toFixed(3));
-
-      const img = stackImages[index];
-      if (!img) return;
-      img.style.setProperty("--stack-ry", `${tilt.toFixed(2)}deg`);
-      img.style.setProperty("--stack-zi", `${depth.toFixed(1)}px`);
+      const reveal = index === 0 ? 1 : stepValue(t - index, -0.76, -0.24);
+      card.style.setProperty("--reveal", reveal.toFixed(4));
+      card.setAttribute("aria-hidden", String(index !== current));
+      guideSteps[index].setAttribute("aria-current", index === current ? "step" : "false");
     });
   }
 

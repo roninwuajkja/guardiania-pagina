@@ -17,8 +17,8 @@
 
   <link rel="stylesheet" href="styles/tokens.css?v=roles-16">
   <link rel="stylesheet" href="styles/base.css">
-  <link rel="stylesheet" href="styles/sections.css?v=sage-19">
-  <link rel="stylesheet" href="styles/motion.css?v=fade-18">
+  <link rel="stylesheet" href="styles/sections.css?v=guide-20">
+  <link rel="stylesheet" href="styles/motion.css?v=guide-20">
 
   <script>
     (function () {
@@ -454,8 +454,14 @@
           <img class="scroll-landscape__layer scroll-landscape__layer--trees" src="assets/art/cordillera.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async">
         </div>
         <header class="scroll-landscape__head container">
-          <h2 id="acompanar-title">Acompañar empieza con una conversación.</h2>
-          <p>Cuatro momentos para usar las señales de IA Guardian y hablar sobre lo que pasa en el teléfono.</p>
+          <h2 id="acompanar-title">Acompañar empieza con <em>una conversación.</em></h2>
+          <p>Cuatro pasos para hablar en familia sobre lo que pasa en el teléfono.</p>
+          <div class="guide-steps" role="group" aria-label="Ir a un paso de la conversación">
+            <button type="button">01 <span>Acuerdo</span></button>
+            <button type="button">02 <span>Contexto</span></button>
+            <button type="button">03 <span>Diálogo</span></button>
+            <button type="button">04 <span>Pausa</span></button>
+          </div>
         </header>
         <div class="scroll-landscape__deck" role="group" aria-label="Cuatro momentos para acompañar">
           <div class="scroll-landscape__stack">
@@ -728,6 +734,6 @@
     </div>
   </footer>
 
-  <script src="scripts/main.js?v=roles-16" defer></script>
+  <script src="scripts/main.js?v=guide-20" defer></script>
 </body>
 </html>
