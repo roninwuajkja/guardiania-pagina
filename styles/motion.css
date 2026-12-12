@@ -1414,3 +1414,104 @@ html.js-fallback .faq__trigger {
     cursor: default;
   }
 }
+
+/* Scroll-linked details use individual transforms to preserve reveal effects. */
+@keyframes draw-thread {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes portrait-depth {
+  to { border-radius: 48px; }
+}
+
+@keyframes unfold-photo {
+  from { clip-path: inset(9% 8% round 64px); }
+  to { clip-path: inset(0 round 0); }
+}
+
+@keyframes caption-rise {
+  from { translate: 0 22px; opacity: .45; }
+  to { translate: 0 0; opacity: 1; }
+}
+
+@keyframes diagram-drift {
+  from { translate: 0 16px; scale: .91; }
+  50% { translate: 0 0; scale: 1; }
+  to { translate: 0 -12px; scale: .98; }
+}
+
+@keyframes reveal-line {
+  from { scale: 0 1; }
+  to { scale: 1 1; }
+}
+
+@keyframes seal-turn {
+  from { rotate: -18deg; scale: .86; }
+  to { rotate: 18deg; scale: 1.08; }
+}
+
+@keyframes open-chapter {
+  from { border-top-right-radius: 28vw; }
+  to { border-top-right-radius: var(--chapter-edge); }
+}
+
+@supports (animation-timeline: view()) and (animation-range: entry 0% cover 40%) {
+  @media (prefers-reduced-motion: no-preference) {
+    html[data-motion="auto"] .hero__portrait {
+      animation: portrait-depth linear both;
+      animation-timeline: view();
+      animation-range: exit 0% exit 100%;
+    }
+
+    html[data-motion="auto"] .thread { view-timeline-name: --thread; }
+    html[data-motion="auto"] .thread path {
+      stroke-dasharray: 1;
+      animation: draw-thread linear both;
+      animation-timeline: --thread;
+      animation-range: entry 0% cover 52%;
+    }
+
+    html[data-motion="auto"] :is(.product-gallery__caption, .faq__item, .limits__row, .download__qr) {
+      animation: caption-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 22%;
+    }
+
+    html[data-motion="auto"] .signal-visual {
+      animation: diagram-drift linear both;
+      animation-timeline: view();
+    }
+
+    html[data-motion="auto"] .promo__media {
+      animation: unfold-photo linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 42%;
+    }
+
+    html[data-motion="auto"] .limits__sheet {
+      animation: open-chapter linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 65%;
+    }
+
+    html[data-motion="auto"] .download__watermark {
+      animation: seal-turn linear both;
+      animation-timeline: view();
+    }
+
+    html[data-motion="auto"] .signals__head::after {
+      content: "";
+      display: block;
+      width: 100%;
+      height: 2px;
+      margin-top: 28px;
+      background: var(--amber-on-dark);
+      transform-origin: left;
+      animation: reveal-line linear both;
+      animation-timeline: --signals;
+      animation-range: entry 25% exit 5%;
+    }
+    .signals { view-timeline-name: --signals; }
+  }
+}
