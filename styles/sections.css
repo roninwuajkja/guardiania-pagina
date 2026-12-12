@@ -1587,6 +1587,7 @@ html.is-loading .loader {
    -------------------------------------------------------------------------- */
 
 main {
+  --roles-bg: #c3dace;
   --landscape-fade: clamp(76px, 10vw, 160px);
 }
 
@@ -1643,9 +1644,9 @@ main {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(var(--ivory),
-      color-mix(in srgb, var(--ivory) 16%, transparent) calc(var(--landscape-fade) * .75),
-      color-mix(in srgb, var(--ivory) 3%, transparent) calc(var(--landscape-fade) * .9),
+    linear-gradient(var(--roles-bg),
+      color-mix(in srgb, var(--roles-bg) 16%, transparent) calc(var(--landscape-fade) * .75),
+      color-mix(in srgb, var(--roles-bg) 3%, transparent) calc(var(--landscape-fade) * .9),
       transparent var(--landscape-fade)),
     linear-gradient(90deg, #081b17ed, #081b17a6);
 }
@@ -3434,7 +3435,7 @@ main {
 .promos {
   --intro-fade: clamp(80px, 10vw, 164px);
   padding-block: calc(var(--intro-fade) + 24px) calc(var(--landscape-fade) + 32px);
-  background: linear-gradient(var(--pine-900), var(--ivory) var(--intro-fade));
+  background: linear-gradient(var(--pine-900), var(--roles-bg) var(--intro-fade));
 }
 
 .roles-heading {
