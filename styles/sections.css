@@ -1643,7 +1643,10 @@ main {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(var(--ivory), transparent var(--landscape-fade)),
+    linear-gradient(var(--ivory),
+      color-mix(in srgb, var(--ivory) 16%, transparent) calc(var(--landscape-fade) * .75),
+      color-mix(in srgb, var(--ivory) 3%, transparent) calc(var(--landscape-fade) * .9),
+      transparent var(--landscape-fade)),
     linear-gradient(90deg, #081b17ed, #081b17a6);
 }
 

@@ -176,7 +176,7 @@
       animation-range: exit 0% exit 100%;
     }
 
-    html[data-motion="auto"] main > section + section:where(:not(.promos)) {
+    html[data-motion="auto"] main > section + section:where(:not(.promos, .scroll-landscape)) {
       animation: section-arrival linear both;
       animation-timeline: view();
       animation-range: entry 0% entry 38%;
