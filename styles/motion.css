@@ -47,18 +47,6 @@
   }
 }
 
-@keyframes scroll-card-turn {
-  from {
-    transform: perspective(900px) translateX(var(--card-offset, 0px)) rotateY(var(--card-angle, 0deg));
-    translate: 0 36px;
-    scale: 0.94;
-  }
-  to {
-    transform: none;
-    translate: 0 0;
-    scale: 1;
-  }
-}
 
 @keyframes scroll-title-reveal {
   from { clip-path: inset(0 0 30%); opacity: 0.55; }
@@ -124,36 +112,6 @@
   to { transform: scaleY(1); }
 }
 
-@keyframes gallery-connect {
-  from { scale: 1 0; }
-  to { scale: 1 1; }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  html[data-motion="auto"] .product-gallery__item.will-reveal {
-    transition-duration: 460ms;
-  }
-
-  html[data-motion="auto"] .product-gallery__item.will-reveal.is-in {
-    & .fic-bars span {
-      transform-origin: bottom;
-      animation: gallery-bars 620ms var(--ease-out) 140ms backwards;
-    }
-    & :is(.fic-chip, .fic-alert__rule, .fic-evidence, .fic-perm) {
-      animation: hero-intro-in 420ms var(--ease-out) 120ms backwards;
-    }
-    & :is(.fic-alert__rule, .fic-perm:nth-child(2)) { animation-delay: 200ms; }
-    & :is(.fic-evidence, .fic-perm:nth-child(3)) { animation-delay: 280ms; }
-    & .fic-pair__link {
-      transform-origin: center top;
-      animation: gallery-connect 480ms var(--ease-out) 140ms backwards;
-    }
-    & .fic-pair__status {
-      animation: hero-intro-in 360ms var(--ease-out) 340ms backwards;
-    }
-  }
-}
-
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
     html[data-motion="auto"] :is(.signal-card, .promo__body, .limits__grid, .download__row, .download__steps li, .faq__list, .footer__inner) {
@@ -161,17 +119,6 @@
       animation-timeline: view();
       animation-range: entry 0% entry 85%;
       transform-origin: center bottom;
-    }
-
-    html[data-motion="auto"] .product-gallery__art {
-      animation: scroll-card-turn linear both;
-      animation-timeline: view();
-      animation-range: entry 0% entry 85%;
-    }
-
-    @media (min-width: 701px) {
-      .product-gallery__item:nth-child(odd) { --card-offset: 22px; --card-angle: 12deg; }
-      .product-gallery__item:nth-child(even) { --card-offset: -22px; --card-angle: -12deg; }
     }
 
     html[data-motion="auto"] :is(.product-gallery__head h2, .signals__head h2, .limits__head h2, .faq__title) {
@@ -1469,10 +1416,10 @@ html.js-fallback .faq__trigger {
       stroke-dasharray: 1;
       animation: draw-thread linear both;
       animation-timeline: --thread;
-      animation-range: entry 0% cover 52%;
+      animation-range: entry 0% cover 24%;
     }
 
-    html[data-motion="auto"] :is(.product-gallery__caption, .faq__item, .limits__row, .download__qr) {
+    html[data-motion="auto"] :is(.faq__item, .limits__row, .download__qr) {
       animation: caption-rise linear both;
       animation-timeline: view();
       animation-range: entry 0% cover 22%;
@@ -1514,4 +1461,28 @@ html.js-fallback .faq__trigger {
     }
     .signals { view-timeline-name: --signals; }
   }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html[data-motion="auto"] .tour-scene[aria-hidden=false] .tour-copy {
+    animation: hero-intro-in 360ms var(--ease-out) backwards;
+  }
+  html[data-motion="auto"] .tour-scene[aria-hidden=false] .demo {
+    animation: tour-focus 460ms var(--ease-out) backwards;
+  }
+  html[data-motion="auto"] .tour-scene[aria-hidden=false] .demo-bars i {
+    transform-origin: bottom;
+    animation: gallery-bars 620ms var(--ease-out) 140ms backwards;
+  }
+  @supports (animation-timeline: view()) {
+    html[data-motion="auto"] .tour-stage {
+      animation: unfold-photo linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 38%;
+    }
+  }
+}
+
+@keyframes tour-focus {
+  from { opacity: 0; transform: translateY(20px) rotate(-3deg) scale(.94); }
 }

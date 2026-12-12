@@ -1,3 +1,36 @@
+{
+  const nav = document.querySelector(".tour-nav");
+  if (nav) {
+    const tabs = Array.from(nav.querySelectorAll("button"));
+    const panels = tabs.map(tab => document.getElementById(tab.getAttribute("aria-controls")));
+    function selectScene(index) {
+      tabs.forEach((tab, i) => {
+        tab.tabIndex = i === index ? 0 : -1;
+        tab.setAttribute("aria-selected", String(i === index));
+        panels[i].setAttribute("aria-hidden", String(i !== index));
+      });
+    }
+
+    nav.setAttribute("role", "tablist");
+    tabs.forEach((tab, i) => {
+      tab.setAttribute("role", "tab");
+      panels[i].setAttribute("role", "tabpanel");
+      panels[i].setAttribute("aria-labelledby", tab.id);
+      tab.addEventListener("click", () => selectScene(i));
+      tab.addEventListener("keydown", event => {
+        const next = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[event.key];
+        if (next === undefined) return;
+        event.preventDefault();
+        const index = (next + tabs.length) % tabs.length;
+        selectScene(index);
+        tabs[index].focus();
+      });
+    });
+    selectScene(0);
+    nav.hidden = false;
+  }
+}
+
 (() => {
   "use strict";
 
