@@ -26,7 +26,19 @@
         tabs[index].focus();
       });
     });
+    function syncTourLink() {
+      const index = tabs.findIndex(tab => location.hash === "#" + tab.id);
+      if (index >= 0) selectScene(index);
+    }
+    document.querySelectorAll(".promo__cta").forEach(link => {
+      link.addEventListener("click", () => {
+        const index = tabs.findIndex(tab => link.hash === "#" + tab.id);
+        if (index >= 0) selectScene(index);
+      });
+    });
+    window.addEventListener("hashchange", syncTourLink);
     selectScene(0);
+    syncTourLink();
     nav.hidden = false;
   }
 }
